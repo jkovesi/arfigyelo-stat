@@ -1,0 +1,71 @@
+name: Napi árgyűjtés
+
+on:
+  schedule:
+    # UTC idő! 04:17 UTC = 05:17 télen / 06:17 nyáron Budapesten.
+    # A kereskedők éjfélig töltenek fel; nem egész órára tesszük,
+    # mert az egész órás ütemezések a GitHubon gyakran késnek.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Nap (ÉÉÉÉ-HH-NN), üresen a mai budapesti dátum"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: napi-gyujtes
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Függőségek
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Tesztek
+        run: python -m pytest -q
+
+      - name: Gyűjtés (3 próbálkozás, 5 perc szünettel)
+        env:
+          DAY: ${{ inputs.date }}
+        run: |
+          ARGS=""
+          if [ -n "$DAY" ]; then ARGS="--date $DAY"; fi
+          for i in 1 2 3; do
+            python -m arfigyelo.collect $ARGS && exit 0
+            echo "::warning::A(z) $i. próbálkozás nem sikerült"
+            [ $i -lt 3 ] && sleep 300
+          done
+          echo "::error::A gyűjtés háromszor sem sikerült"
+          exit 1
+
+      - name: Statisztika
+        env:
+          DAY: ${{ inputs.date }}
+        run: |
+          if [ -n "$DAY" ]; then python -m arfigyelo.stats --date "$DAY"
+          else python -m arfigyelo.stats; fi
+
+      - name: Mentés a repóba
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nincs változás."
+          else
+            git commit -m "adat: $(TZ=Europe/Budapest date +%F)"
+            git push
+          fi

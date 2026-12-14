@@ -1,0 +1,462 @@
+{
+ "products": [
+  {
+   "id": "5998200564338",
+   "name": "Riska UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 199.0,
+       "unitAmount": 199.0
+      }
+     ]
+    },
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 199.0,
+       "unitAmount": 199.0
+      }
+     ]
+    },
+    {
+     "name": "Tesco",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 289.0,
+       "unitAmount": 289.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998200572111",
+   "name": "I Love UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 269.0,
+       "unitAmount": 269.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5999086453136",
+   "name": "Auchan Kedvenc UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 277.0,
+       "unitAmount": 277.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998200466700",
+   "name": "Hazai UHT tej 2,8% , 1l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Lidl",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 285.0,
+       "unitAmount": 285.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998207700050",
+   "name": "Dunatej UHT tej 2,8% 1l ",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Penny",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 285.0,
+       "unitAmount": 285.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998207700425",
+   "name": "Dunatej UHT tej 2,8% 1l ",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Penny",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 285.0,
+       "unitAmount": 285.0
+      }
+     ]
+    },
+    {
+     "name": "Lidl",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 285.0,
+       "unitAmount": 285.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5999139404290",
+   "name": "S-Budget UHT félzsíros tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 285.0,
+       "unitAmount": 285.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5051007118187",
+   "name": "Tesco UHT tej 2.8% 1 L QQ",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Tesco",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998207772118",
+   "name": "Puszta UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5999033894678",
+   "name": "SPAR UHT félzsíros tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aldi-320455",
+   "name": "Milsani UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Aldi",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lidl-0002501",
+   "name": "Pilos UHT tej 2,8%, 1l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Lidl",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penny-20149",
+   "name": "Sissy UHT tej 2,8% 1l ",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Penny",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 315.0,
+       "unitAmount": 315.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998201215505",
+   "name": "Cirmi UHT félzsíros tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 339.0,
+       "unitAmount": 339.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998200140181",
+   "name": "Mizo UHT félzsíros tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 379.0,
+       "unitAmount": 379.0
+      }
+     ]
+    },
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 399.0,
+       "unitAmount": 399.0
+      }
+     ]
+    },
+    {
+     "name": "Lidl",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 399.0,
+       "unitAmount": 399.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998207700555",
+   "name": "Vedd a hazait! Védd a hazait! UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 381.0,
+       "unitAmount": 381.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998200557033",
+   "name": "Magyar Tej UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 399.0,
+       "unitAmount": 399.0
+      }
+     ]
+    },
+    {
+     "name": "Tesco",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 399.0,
+       "unitAmount": 399.0
+      }
+     ]
+    },
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 429.0,
+       "unitAmount": 429.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998201214515",
+   "name": "Tolle UHT félzsíros tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Spar",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 419.0,
+       "unitAmount": 419.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5998207721826",
+   "name": "Naszálytej UHT tej 2,8% 1 l",
+   "unit": "l",
+   "packaging": "1",
+   "categoryPath": "tejtermek_sajt_tojas/tej/uht_28",
+   "pricesOfChainStores": [
+    {
+     "name": "Auchan",
+     "priceSameEverywhere": true,
+     "prices": [
+      {
+       "type": "NORMAL",
+       "amount": 451.0,
+       "unitAmount": 451.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "count": 19
+}
