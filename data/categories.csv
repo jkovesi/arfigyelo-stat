@@ -1,0 +1,162 @@
+id,top,name,path
+1,"Tejtermék, sajt, tojás","Pasztőrözött ESL tej, 2,8% zsírtart.",tejtermek_sajt_tojas/tej/esl_28
+2,"Tejtermék, sajt, tojás","Pasztőrözött ESL tej, 1,5% zsírtart.",tejtermek_sajt_tojas/tej/esl_15
+3,"Tejtermék, sajt, tojás","UHT tej dobozban, 2,8% zsírtart.",tejtermek_sajt_tojas/tej/uht_28
+4,"Tejtermék, sajt, tojás","UHT tej dobozban, 1,5% zsírtart.",tejtermek_sajt_tojas/tej/uht_15
+5,"Tejtermék, sajt, tojás",Tejföl 20% zsírtart.,tejtermek_sajt_tojas/tejfol/tejfol_20
+6,"Tejtermék, sajt, tojás",Tejföl 12% zsírtart.,tejtermek_sajt_tojas/tejfol/tejfol_12
+7,"Tejtermék, sajt, tojás",Natúr joghurt,tejtermek_sajt_tojas/joghurt_turo_kefir/natur_joghurt
+8,"Tejtermék, sajt, tojás",Kefir és kaukázusi kefir,tejtermek_sajt_tojas/joghurt_turo_kefir/kefir
+9,"Tejtermék, sajt, tojás",Tehéntúró,tejtermek_sajt_tojas/joghurt_turo_kefir/tehenturo
+84,"Tejtermék, sajt, tojás",Gyümölcsjoghurt,tejtermek_sajt_tojas/joghurt_turo_kefir/gyumolcsjoghurt
+10,"Tejtermék, sajt, tojás",Trappista tömbsajt,tejtermek_sajt_tojas/sajt/trappista_tombsajt
+105,"Tejtermék, sajt, tojás",Trappista darabolt sajt,tejtermek_sajt_tojas/sajt/trappista_darabolt_sajt
+106,"Tejtermék, sajt, tojás",Trappista szeletelt sajt,tejtermek_sajt_tojas/sajt/trappista_szeletelt_sajt
+107,"Tejtermék, sajt, tojás",Ementáli,tejtermek_sajt_tojas/sajt/ementali
+108,"Tejtermék, sajt, tojás",Cheddar,tejtermek_sajt_tojas/sajt/cheddar
+109,"Tejtermék, sajt, tojás",Gouda,tejtermek_sajt_tojas/sajt/gouda
+110,"Tejtermék, sajt, tojás",Edami,tejtermek_sajt_tojas/sajt/edami
+111,"Tejtermék, sajt, tojás",Camambert,tejtermek_sajt_tojas/sajt/camambert
+112,"Tejtermék, sajt, tojás",Brie,tejtermek_sajt_tojas/sajt/brie
+113,"Tejtermék, sajt, tojás",Feta,tejtermek_sajt_tojas/sajt/feta
+114,"Tejtermék, sajt, tojás",Mozzarella,tejtermek_sajt_tojas/sajt/mozzarella
+115,"Tejtermék, sajt, tojás",Ömlesztett sajtok,tejtermek_sajt_tojas/sajt/omlesztettsajtok
+11,"Tejtermék, sajt, tojás",Margarin,tejtermek_sajt_tojas/vaj_vajkrem_margarin/margarin
+12,"Tejtermék, sajt, tojás",Vaj,tejtermek_sajt_tojas/vaj_vajkrem_margarin/vaj
+13,"Tejtermék, sajt, tojás",Vajkrém,tejtermek_sajt_tojas/vaj_vajkrem_margarin/vajkrem
+63,"Tejtermék, sajt, tojás",Sütőmargarin,tejtermek_sajt_tojas/vaj_vajkrem_margarin/sutomargarin
+14,"Tejtermék, sajt, tojás",Tojás,tejtermek_sajt_tojas/tojasok/tojas
+81,"Tejtermék, sajt, tojás",Főzőtejszín,tejtermek_sajt_tojas/tejszin/fozotejszin
+82,"Tejtermék, sajt, tojás",Habtejszín,tejtermek_sajt_tojas/tejszin/habtejszin
+116,"Tejtermék, sajt, tojás",Túródesszert,tejtermek_sajt_tojas/tejdesszert/turodesszert
+15,"Hús, hal, felvágott",Sertéscomb,hus_hal_felvagott/sertes/sertes_comb
+16,"Hús, hal, felvágott",Sertéskaraj,hus_hal_felvagott/sertes/sertes_karaj
+85,"Hús, hal, felvágott",Darált sertéshús,hus_hal_felvagott/sertes/daralt_serteshus
+118,"Hús, hal, felvágott",Sertésoldalas,hus_hal_felvagott/sertes/sertesoldalas
+119,"Hús, hal, felvágott",Sertéstarja,hus_hal_felvagott/sertes/sertestarja
+17,"Hús, hal, felvágott",Egész csirke és tyúk,hus_hal_felvagott/szarnyas/csirke_egesz
+18,"Hús, hal, felvágott",Csirkemellfilé,hus_hal_felvagott/szarnyas/csirkemell
+19,"Hús, hal, felvágott",Csirkecomb,hus_hal_felvagott/szarnyas/csirkecomb
+20,"Hús, hal, felvágott",Csirkeszárny,hus_hal_felvagott/szarnyas/csirkeszarny
+21,"Hús, hal, felvágott",Pulykamellfilé,hus_hal_felvagott/szarnyas/pulykamell
+64,"Hús, hal, felvágott",Marhalábszár,hus_hal_felvagott/marha/marhalabszar
+86,"Hús, hal, felvágott",Darált marhahús,hus_hal_felvagott/marha/daralt_marhahus
+87,"Hús, hal, felvágott",Fehérpecsenye,hus_hal_felvagott/marha/feherpecsenye
+22,"Hús, hal, felvágott",Sertészsír,hus_hal_felvagott/egyeb_huskeszitmeny/sertes_zsir
+23,"Hús, hal, felvágott",Virsli,hus_hal_felvagott/egyeb_huskeszitmeny/virsli
+24,"Hús, hal, felvágott",Párizsi,hus_hal_felvagott/felvagott/parizsi
+25,"Hús, hal, felvágott",Téliszalámi,hus_hal_felvagott/felvagott/teliszalami
+26,"Hús, hal, felvágott",Pulykamell sonka,hus_hal_felvagott/felvagott/sonka_pulykamell
+27,"Hús, hal, felvágott","Sonka, sertéscombból",hus_hal_felvagott/felvagott/sonka_sertescomb
+88,"Hús, hal, felvágott",Szárazkolbász,hus_hal_felvagott/kolbasz/szarazkolbasz
+89,"Hús, hal, felvágott",Császárszalonna,hus_hal_felvagott/szalonna/csaszarszalonna
+90,"Hús, hal, felvágott",Kolozsvári szalonna,hus_hal_felvagott/szalonna/kolozsvariszalonna
+91,"Hús, hal, felvágott",Pontyszelet,hus_hal_felvagott/hal/pontyszelet
+92,"Hús, hal, felvágott",Harcsafilé,hus_hal_felvagott/hal/harcsafile
+93,"Hús, hal, felvágott",Tengeri halfilé,hus_hal_felvagott/hal/tengeri_halfile
+28,"Zöldség, gyümölcs",Alma,zoldseg_gyumolcs/gyumolcs/alma
+29,"Zöldség, gyümölcs",Körte,zoldseg_gyumolcs/gyumolcs/korte
+30,"Zöldség, gyümölcs",Földieper,zoldseg_gyumolcs/gyumolcs/foldieper
+31,"Zöldség, gyümölcs",Banán,zoldseg_gyumolcs/gyumolcs/banan
+32,"Zöldség, gyümölcs",Citrom,zoldseg_gyumolcs/gyumolcs/citrom
+33,"Zöldség, gyümölcs",Narancs,zoldseg_gyumolcs/gyumolcs/narancs
+34,"Zöldség, gyümölcs",Paradicsom,zoldseg_gyumolcs/zoldseg/paradicsom
+35,"Zöldség, gyümölcs",Zöldpaprika,zoldseg_gyumolcs/zoldseg/zoldpaprika
+36,"Zöldség, gyümölcs",Sárgarépa,zoldseg_gyumolcs/zoldseg/sargarepa
+37,"Zöldség, gyümölcs",Petrezselyemgyökér,zoldseg_gyumolcs/zoldseg/petrezselyemgyoker
+38,"Zöldség, gyümölcs",Uborka,zoldseg_gyumolcs/zoldseg/uborka
+39,"Zöldség, gyümölcs",Fokhagyma,zoldseg_gyumolcs/zoldseg/fokhagyma
+40,"Zöldség, gyümölcs",Vöröshagyma,zoldseg_gyumolcs/zoldseg/voroshagyma
+41,"Zöldség, gyümölcs",Étkezési burgonya,zoldseg_gyumolcs/zoldseg/burgonya
+42,"Zöldség, gyümölcs",Étkezési újburgonya,zoldseg_gyumolcs/zoldseg/ujburgonya
+43,"Zöldség, gyümölcs",Fejes káposzta,zoldseg_gyumolcs/zoldseg/fejeskaposzta
+44,"Zöldség, gyümölcs",Kelkáposzta,zoldseg_gyumolcs/zoldseg/kelkaposzta
+45,"Zöldség, gyümölcs",Karfiol,zoldseg_gyumolcs/zoldseg/karfiol
+97,"Zöldség, gyümölcs",Brokkoli,zoldseg_gyumolcs/zoldseg/brokkoli
+59,"Zöldség, gyümölcs",Gyorsfagyasztott zöldborsó,zoldseg_gyumolcs/fagyasztott_zoldseg/gyorsfagyasztott_zoldborso
+60,"Zöldség, gyümölcs",Hasábburgonya,zoldseg_gyumolcs/fagyasztott_zoldseg/hasabburgonya
+98,"Zöldség, gyümölcs",Fagyasztott brokkoli,zoldseg_gyumolcs/fagyasztott_zoldseg/fagyasztott_brokkoli
+46,Pékáru,"Fehér kenyér, cipó és vekni",pekaru/kenyerfelek/feherkenyer_cipo
+47,Pékáru,"Félbarna kenyér, cipó és vekni",pekaru/kenyerfelek/felbarnakenyer_cipo
+48,Pékáru,"Teljes kiőrlésű kenyér, cipó és vekni",pekaru/kenyerfelek/teljeskiorlesu_kenyer_cipo
+49,Pékáru,"Rozsos kenyér, cipó és vekni",pekaru/kenyerfelek/rozskenyer_cipo
+94,Pékáru,Zsemle,pekaru/zsemle/zsemle
+50,"Tartós élelmiszerek, italok",Száraztészta,tartos_elelmiszer_ital/teszta_haztartasikeksz/szarazteszta
+58,"Tartós élelmiszerek, italok",Háztartási keksz,tartos_elelmiszer_ital/teszta_haztartasikeksz/haztartasikeksz
+51,"Tartós élelmiszerek, italok","Étolaj, napraforgó",tartos_elelmiszer_ital/liszt_cukor_olaj/etolaj
+52,"Tartós élelmiszerek, italok",Finomliszt,tartos_elelmiszer_ital/liszt_cukor_olaj/finomliszt
+53,"Tartós élelmiszerek, italok",Rétesliszt,tartos_elelmiszer_ital/liszt_cukor_olaj/retesliszt
+54,"Tartós élelmiszerek, italok",Kristálycukor,tartos_elelmiszer_ital/liszt_cukor_olaj/kristalycukor
+55,"Tartós élelmiszerek, italok",Porcukor,tartos_elelmiszer_ital/liszt_cukor_olaj/porcukor
+120,"Tartós élelmiszerek, italok",Extra szűz olívaolaj,tartos_elelmiszer_ital/liszt_cukor_olaj/extraszuzolivaolaj
+121,"Tartós élelmiszerek, italok",Olívapogácsa olaj,tartos_elelmiszer_ital/liszt_cukor_olaj/olivapogacsaolaj
+56,"Tartós élelmiszerek, italok",Csemegekukorica-konzerv,tartos_elelmiszer_ital/konzerv_savanyusag/csemegekukoricakonzerv
+57,"Tartós élelmiszerek, italok",Csemegeuborka,tartos_elelmiszer_ital/konzerv_savanyusag/csemegeuborka
+61,"Tartós élelmiszerek, italok",Narancslé,tartos_elelmiszer_ital/viz_gyumolcsle/narancsle
+62,"Tartós élelmiszerek, italok",Almalé,tartos_elelmiszer_ital/viz_gyumolcsle/almale
+67,"Tartós élelmiszerek, italok",Ásványvíz,tartos_elelmiszer_ital/viz_gyumolcsle/asvanyviz
+95,"Tartós élelmiszerek, italok",Rizs,tartos_elelmiszer_ital/rizs/rizs
+96,"Tartós élelmiszerek, italok",Lencse,tartos_elelmiszer_ital/huvelyesek_magvak/lencse
+100,"Tartós élelmiszerek, italok",Földimogyoró,tartos_elelmiszer_ital/huvelyesek_magvak/foldimogyoro
+101,"Tartós élelmiszerek, italok",Őrölt kávé,tartos_elelmiszer_ital/tea_kave/orolt_kave
+102,"Tartós élelmiszerek, italok",Tea,tartos_elelmiszer_ital/tea_kave/tea
+122,"Tartós élelmiszerek, italok",Szemes kávé,tartos_elelmiszer_ital/tea_kave/szemeskave
+103,"Tartós élelmiszerek, italok",Kakaópor 10-12% kakaóvajjal,tartos_elelmiszer_ital/kakao/kakaopor_10_12
+104,"Tartós élelmiszerek, italok",Kakaópor 20-22% kakaóvajjal,tartos_elelmiszer_ital/kakao/kakaopor_20_22
+68,Speciális étrend,Növényi italok,specialis_etrend/novenyi_termekek/novenyi_italok
+78,Speciális étrend,Tejföl helyettesítésére szolgáló vegán növényi krém,specialis_etrend/novenyi_termekek/vegan_novenyi_krem_tejfol
+83,Speciális étrend,Tejszín helyettesítésére szolgáló növényi krém,specialis_etrend/novenyi_termekek/vegan_novenyi_krem_tejszin
+69,Speciális étrend,Laktózmentes tej,specialis_etrend/laktozmentes_termekek/laktozmentes_tej
+70,Speciális étrend,Laktózmentes tejföl,specialis_etrend/laktozmentes_termekek/laktozmentes_tejfol
+71,Speciális étrend,Laktózmentes natúr joghurt,specialis_etrend/laktozmentes_termekek/laktozmentes_natur_joghurt
+72,Speciális étrend,Laktózmentes kefir,specialis_etrend/laktozmentes_termekek/laktozmentes_kefir
+73,Speciális étrend,Laktózmentes túró,specialis_etrend/laktozmentes_termekek/laktozmentes_turo
+74,Speciális étrend,Laktózmentes trappista sajt,specialis_etrend/laktozmentes_termekek/laktozmentes_trappista_sajt
+75,Speciális étrend,Laktózmentes margarin és sütőmargarin,specialis_etrend/laktozmentes_termekek/laktozmentes_margarin_sutomargarin
+76,Speciális étrend,Laktózmentes vaj,specialis_etrend/laktozmentes_termekek/laktozmentes_vaj
+77,Speciális étrend,Laktózmentes vajkrém,specialis_etrend/laktozmentes_termekek/laktozmentes_vajkrem
+79,Speciális étrend,"Gluténmentes kenyér, cipó és vekni",specialis_etrend/glutenmentes_termekek/glutenmentes_kenyer_cipo_vekni
+80,Speciális étrend,Gluténmentes száraztészta,specialis_etrend/glutenmentes_termekek/glutozmentes_szarazteszta
+99,Speciális étrend,Gluténmentes liszt,specialis_etrend/glutenmentes_termekek/glutenmentes_liszt
+117,Speciális étrend,Laktózmentes túródesszert,specialis_etrend/laktozmentestejdesszert/laktozmentesturodesszert
+123,Baba,Pépes bébiétel,baba/bebietel_tapszer/pepesbebietel
+124,Baba,Tej- és gabonapép,baba/bebietel_tapszer/tej_gabonapep
+125,Baba,Tápszer,baba/bebietel_tapszer/tapszer
+142,Baba,Babasampon,baba/babaapolas/babasampon
+144,Baba,Babatusfürdő és fürdető,baba/babaapolas/babatusfurdo_furdeto
+150,Baba,Babatestápló,baba/babaapolas/babatestaplo
+163,Baba,Hintőpor,baba/babaapolas/hintopor
+161,Baba,Nadrágpelenka,baba/eldobhatopelenka/nadragpelenka
+162,Baba,Bugyipelenka,baba/eldobhatopelenka/bugyipelenka
+126,Háztartás,Toalettpapír,haztartas/haztartasi_papiraru_csomagolo/toalettpapir
+127,Háztartás,Papír kéztörlő henger,haztartas/haztartasi_papiraru_csomagolo/papirkeztorlohenger
+128,Háztartás,Papír zsebkendő,haztartas/haztartasi_papiraru_csomagolo/papirzsebkendo
+129,Háztartás,Alufólia,haztartas/haztartasi_papiraru_csomagolo/alufolia
+130,Háztartás,Mosópor,haztartas/ruhatisztitas/mosopor
+131,Háztartás,Folyékony mosószer,haztartas/ruhatisztitas/folyekonymososzer
+132,Háztartás,Mosókapszula,haztartas/ruhatisztitas/mosokapszula
+133,Háztartás,Öblítő,haztartas/ruhatisztitas/oblito
+134,Háztartás,Mosogatószer,haztartas/tisztitoszer/mosogatoszer
+135,Háztartás,Gépi mosogató tabletta,haztartas/tisztitoszer/gepimosogatotabletta
+136,Háztartás,Folyékony súrolószer,haztartas/tisztitoszer/folyekonysuroloszer
+137,Háztartás,Általános tisztítószer,haztartas/tisztitoszer/altalanostisztitoszer
+138,Szépség és higiénia,Folyékony szappan,szepseg_higienia/tisztalkodas/folyekonyszappan
+139,Szépség és higiénia,Szappan,szepseg_higienia/tisztalkodas/szappan
+140,Szépség és higiénia,Kézfertőtlenítő gél,szepseg_higienia/tisztalkodas/kezfertotlenitogel
+141,Szépség és higiénia,Sampon,szepseg_higienia/tisztalkodas/sampon
+143,Szépség és higiénia,Tusfürdő,szepseg_higienia/tisztalkodas/tusfurdo
+145,Szépség és higiénia,Fogkrém,szepseg_higienia/tisztalkodas/fogkrem
+146,Szépség és higiénia,Gyermek fogkrém,szepseg_higienia/tisztalkodas/gyermekfogkrem
+147,Szépség és higiénia,Fogkefe,szepseg_higienia/tisztalkodas/fogkefe
+148,Szépség és higiénia,Gyermek fogkefe,szepseg_higienia/tisztalkodas/gyermekfogkefe
+149,Szépség és higiénia,Testápoló,szepseg_higienia/szepsegapolas/testapolo
+151,Szépség és higiénia,Golyós dezodor,szepseg_higienia/szepsegapolas/golyosdezodor
+152,Szépség és higiénia,Izzadásgátló stift,szepseg_higienia/szepsegapolas/izzadasgatlostift
+153,Szépség és higiénia,Dezodor,szepseg_higienia/szepsegapolas/dezodor
+154,Szépség és higiénia,Eldobható borotva,szepseg_higienia/szepsegapolas/eldobhatoborotva
+155,Szépség és higiénia,Utántöltő borotvafej,szepseg_higienia/szepsegapolas/utantoltoborotvafej
+156,Szépség és higiénia,Borotvahab,szepseg_higienia/szepsegapolas/borotvahab
+157,Szépség és higiénia,Borotvazselé,szepseg_higienia/szepsegapolas/borotvazsele
+158,Szépség és higiénia,Egészségügyi betét,szepseg_higienia/intimhigienia/egeszsegugyibetet
+159,Szépség és higiénia,Tisztasági betét,szepseg_higienia/intimhigienia/tisztasagibetet
+160,Szépség és higiénia,Tampon,szepseg_higienia/intimhigienia/tampon
