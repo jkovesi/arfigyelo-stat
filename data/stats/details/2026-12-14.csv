@@ -1,1 +1,1 @@
-date,prev_date,category_id,status,chain,ean,name,prev_price,price,change_pct,prev_discounted,discounted
+date,prev_date,category_id,status,chain,ean,name,prev_price,price,change_pct,prev_discounted,discounted,prev_normal,normal,normal_change_pct
