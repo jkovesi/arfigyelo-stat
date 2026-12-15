@@ -160,3 +160,37 @@ def test_rerun_same_day_is_idempotent(tmp_path, loose_limits):
     assert (tmp_path / "raw/2026/12/2026-12-14.csv.gz").read_bytes() == first
     lines = (tmp_path / "stats/category_daily.csv").read_text(encoding="utf-8").splitlines()
     assert len(lines) == 1 + 2
+
+
+def test_details_explain_the_change(tmp_path, loose_limits):
+    turo = [fake_product(i) for i in range(3)]
+    collect.collect(make_client({3: MILK["products"], 9: turo}), "2026-12-14", tmp_path)
+    stats.run("2026-12-14", tmp_path)
+    assert (tmp_path / "stats/details/2026-12-14.csv").read_text(encoding="utf-8").count("\n") == 1  # csak fejléc
+
+    day2 = copy.deepcopy(MILK["products"])
+    day2[0]["pricesOfChainStores"][0]["prices"][0].update(amount=219.0, unitAmount=219.0)  # Riska @ Spar
+    day2 = [p for p in day2 if p["id"] != "5998207721826"]                              # Naszálytej eltűnik
+    new = copy.deepcopy(day2[1]); new["id"] = "NEW1"; new["name"] = "Új tej"
+    new["pricesOfChainStores"][0]["prices"].append({"type": "DISCOUNTED", "amount": 189.0, "unitAmount": 189.0})
+    day2.append(new)
+    collect.collect(make_client({3: day2, 9: turo}), "2026-12-15", tmp_path)
+    stats.run("2026-12-15", tmp_path)
+
+    rows = stats.read_csv(tmp_path / "stats/details/2026-12-15.csv")
+    milk = [r for r in rows if r["category_id"] == "3"]
+    assert [r["status"] for r in milk] == ["changed", "gone", "new"]
+    ch, gone, new_r = milk
+    assert (ch["chain"], ch["ean"], ch["prev_price"], ch["price"]) == ("Spar", "5998200564338", "199.0", "219.0")
+    assert float(ch["change_pct"]) == pytest.approx(10.050, abs=1e-3)
+    assert ch["name"] == "Riska UHT tej 2,8% 1 l"
+    assert (gone["ean"], gone["prev_price"], gone["price"]) == ("5998207721826", "451.0", "")
+    assert (new_r["ean"], new_r["price"], new_r["discounted"]) == ("NEW1", "189.0", "1")
+    assert not [r for r in rows if r["category_id"] == "9"]   # változatlan kategória: nincs sor
+
+    # --details-only ugyanazt állítja elő, a statisztikához nem nyúl
+    before = (tmp_path / "stats/category_daily.csv").read_bytes()
+    (tmp_path / "stats/details/2026-12-15.csv").unlink()
+    assert stats.main(["--date", "2026-12-15", "--data-dir", str(tmp_path), "--details-only"]) == 0
+    assert stats.read_csv(tmp_path / "stats/details/2026-12-15.csv") == rows
+    assert (tmp_path / "stats/category_daily.csv").read_bytes() == before

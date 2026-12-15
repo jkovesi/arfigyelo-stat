@@ -13,7 +13,9 @@ A törzsvásárlói (LOYALTY) ár csak --with-loyalty esetén számít bele.
 Kimenet:
   data/stats/category_daily.csv
   data/stats/chain_daily.csv
-Futtatás:  python -m arfigyelo.stats [--date 2026-12-14] [--data-dir data]
+  data/stats/details/ÉÉÉÉ-HH-NN.csv  - a nap részletei: mely ajánlatok ára változott,
+                                     melyek tűntek el és melyek újak (az előző mentett naphoz)
+Futtatás:  python -m arfigyelo.stats [--date 2026-12-14] [--data-dir data] [--details-only]
 """
 from __future__ import annotations
 
@@ -35,6 +37,9 @@ CAT_FIELDS = ["date", "category_id", "category", "unit", "products", "offers",
               "loyalty_share", "matched_pairs", "change_pct", "index",
               "prev_date"]
 CHAIN_FIELDS = ["date", "category_id", "chain", "offers", "min", "median"]
+DETAIL_FIELDS = ["date", "prev_date", "category_id", "status", "chain", "ean", "name",
+                 "prev_price", "price", "change_pct", "prev_discounted", "discounted"]
+STATUS_ORDER = {"changed": 0, "gone": 1, "new": 2}
 
 
 def quantile(values: list[float], q: float) -> float:
@@ -154,6 +159,62 @@ def compute_day(today: list[dict], prev: list[dict] | None,
     return cat_rows, chain_rows
 
 
+def compute_details(today: list[dict], prev: list[dict] | None, names: dict[str, str],
+                    day: str, prev_day: str | None, with_loyalty: bool = False) -> list[dict]:
+    """Ajánlatszintű részletek: ami az árváltozás-számításba és a sorrend
+    (P25/medián/P75) mozgásába beleszólt. Változatlan ár nem kerül bele."""
+    if prev is None:
+        return []
+
+    def index(rows):
+        out = {}
+        for r in rows:
+            p = effective_price(r, with_loyalty)
+            if p is not None:
+                out[(r["category_id"], r["ean"], r["chain"])] = (p, r)
+        return out
+
+    t, y = index(today), index(prev)
+    disc = lambda r: int(_num(r["discounted_unit"]) is not None)
+    rows = []
+    for k in t.keys() | y.keys():
+        cid, ean, chain = k
+        base = {"date": day, "prev_date": prev_day, "category_id": cid, "chain": chain,
+                "ean": ean, "name": names.get(ean, ""), "prev_price": "", "price": "",
+                "change_pct": "", "prev_discounted": "", "discounted": ""}
+        if k in t and k in y:
+            (p, r), (q, rq) = t[k], y[k]
+            if p == q:
+                continue
+            base.update(status="changed", prev_price=r2(q), price=r2(p),
+                        change_pct=round((p / q - 1) * 100, 3),
+                        prev_discounted=disc(rq), discounted=disc(r))
+        elif k in t:
+            p, r = t[k]
+            base.update(status="new", price=r2(p), discounted=disc(r))
+        else:
+            q, rq = y[k]
+            base.update(status="gone", prev_price=r2(q), prev_discounted=disc(rq))
+        rows.append(base)
+    rows.sort(key=lambda r: (int(r["category_id"]), STATUS_ORDER[r["status"]],
+                             -abs(float(r["change_pct"] or 0)), r["chain"], r["ean"]))
+    return rows
+
+
+def write_details(day: str, data_dir: Path, with_loyalty: bool = False) -> int:
+    files = raw_files(data_dir)
+    if day not in files:
+        raise SystemExit(f"Nincs nyers adat erre a napra: {day}")
+    earlier = [d for d in files if d < day]
+    prev_day = earlier[-1] if earlier else None
+    names = {r["ean"]: r["name"] for r in read_csv(data_dir / "products.csv")}
+    rows = compute_details(read_raw(files[day]),
+                           read_raw(files[prev_day]) if prev_day else None,
+                           names, day, prev_day, with_loyalty)
+    write_csv(data_dir / "stats" / "details" / f"{day}.csv", DETAIL_FIELDS, rows)
+    return len(rows)
+
+
 def run(day: str, data_dir: Path, with_loyalty: bool = False) -> list[dict]:
     files = raw_files(data_dir)
     if day not in files:
@@ -178,6 +239,7 @@ def run(day: str, data_dir: Path, with_loyalty: bool = False) -> list[dict]:
     write_csv(cat_path, CAT_FIELDS, sorted(old_cat + cat_rows, key=key))
     write_csv(chain_path, CHAIN_FIELDS,
               sorted(old_chain + chain_rows, key=lambda r: (*key(r), r["chain"])))
+    write_details(day, data_dir, with_loyalty)
     return cat_rows
 
 
@@ -187,7 +249,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--data-dir", default="data", type=Path)
     ap.add_argument("--with-loyalty", action="store_true",
                     help="a törzsvásárlói ár is számítson az effektív árba")
+    ap.add_argument("--details-only", action="store_true",
+                    help="csak a napi részletező fájlt készíti el (pl. régebbi napokra utólag)")
     args = ap.parse_args(argv)
+    if args.details_only:
+        n = write_details(args.date, args.data_dir, args.with_loyalty)
+        print(f"{args.date}: {n} részletsor elkészült")
+        return 0
     rows = run(args.date, args.data_dir, args.with_loyalty)
     print(f"{args.date}: {len(rows)} kategória statisztikája elkészült")
     return 0

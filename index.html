@@ -129,6 +129,20 @@
   .mover b { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .movers .none { color: var(--ink-2); font-size: 13px; padding: 6px 4px; }
   .mover.up b { color: var(--up); } .mover.down b { color: var(--down); }
+  details.explain { margin: 8px 0 4px; border: 1px solid var(--border); border-radius: 8px; padding: 0 10px; }
+  details.explain > summary { cursor: pointer; padding: 7px 0; font-size: 13px; font-weight: 600; color: var(--accent); }
+  details.explain[open] > summary { border-bottom: 1px solid var(--grid); margin-bottom: 8px; }
+  .explain-body { font-size: 12.5px; padding-bottom: 10px; }
+  .explain-body p { margin: 0 0 8px; }
+  .explain-body h4 { font-size: 12.5px; margin: 12px 0 4px; font-weight: 650; }
+  .explain-body .up { color: var(--up); font-weight: 600; } .explain-body .down { color: var(--down); font-weight: 600; }
+  .explain-body table td:nth-child(2) { white-space: normal; text-align: left; min-width: 140px; }
+  .explain-body th:nth-child(2) { text-align: left; }
+  .explain-body select { font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--border);
+                         background: var(--plane); color: var(--ink); }
+  .badge { display: inline-block; font-size: 10.5px; padding: 0 5px; border-radius: 4px; margin-left: 4px;
+           border: 1px solid var(--border); color: var(--ink-2); }
+  .formula { background: var(--plane); border-radius: 6px; padding: 6px 8px; font-variant-numeric: tabular-nums; }
   .card.flash { outline: 2px solid var(--accent); outline-offset: 2px; }
   .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex: none; }
   .seg button { border: none; border-radius: 0; background: var(--plane); padding: 5px 11px; font-size: 13px; }
@@ -211,6 +225,13 @@
   const slotColor = (id) => { const s = state.slots.get(id); return css(s ? `--s${s}` : "--s0"); };
   const fmtDate = d3.timeFormat("%Y. %m. %d.");
   const fmtShort = d3.timeFormat("%m.%d.");
+  const fmtYmd = d3.timeFormat("%Y-%m-%d");
+  const detailsCache = new Map();
+  function loadDetails(date) {
+    const k = fmtYmd(date);
+    if (!detailsCache.has(k)) detailsCache.set(k, loadCsv(`data/stats/details/${k}.csv`).catch(() => null));
+    return detailsCache.get(k);
+  }
   const nf0 = new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 0 });
   const nf1 = new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 1 });
   const nf2 = new Intl.NumberFormat("hu-HU", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -487,6 +508,8 @@
       meta.append("b").text(`${money(last.min)} ${unit}`);
       meta.append("span").text(` (${last.cheapest_chain}) · ${last.products} termék · első nap óta ${pct(last.index - 100)}`);
 
+      if (rows.length > 1) addExplain(card, id, rows, unit);
+
       const legend = card.append("div").attr("class", "legend");
       const c = slotColor(id);
       const l1 = legend.append("span"); l1.append("i").style("color", c); l1.append("span").text("medián");
@@ -517,6 +540,133 @@
       tbl.append("thead").append("tr").selectAll("th").data(cols).join("th").text(d => d[0]);
       tbl.append("tbody").selectAll("tr").data([...rows].reverse()).join("tr")
         .selectAll("td").data(r => cols.map(cc => cc[1](r))).join("td").text(d => d);
+    }
+  }
+
+  // ---------- "Hogyan jött ki?" – a számítás részletei ----------
+  function addExplain(card, id, rows, unit) {
+    const det = card.append("details").attr("class", "explain");
+    det.append("summary").text("Hogyan jött ki? – a számítás részletei");
+    const body = det.append("div").attr("class", "explain-body");
+    const days = rows.slice(1);                 // az első napnak nincs előzménye
+    let current = days[days.length - 1];
+    det.on("toggle", () => { if (det.property("open")) renderExplain(body, id, rows, current, unit, (d) => { current = d; }); });
+  }
+
+  async function renderExplain(body, id, rows, cur, unit, setCur) {
+    body.selectAll("*").remove();
+    const i = rows.indexOf(cur), prev = rows[i - 1];
+    const days = rows.slice(1);
+    const top = body.append("p");
+    if (days.length > 1) {
+      top.append("span").text("Nap: ");
+      const sel = top.append("select").attr("aria-label", "Melyik nap részletei");
+      sel.selectAll("option").data([...days].reverse()).join("option")
+        .attr("value", d => fmtYmd(d.date)).property("selected", d => d === cur).text(d => fmtDate(d.date));
+      sel.on("change", (ev) => {
+        const d = days.find(x => fmtYmd(x.date) === ev.target.value);
+        setCur(d); renderExplain(body, id, rows, d, unit, setCur);
+      });
+      top.append("span").text(" ");
+    }
+    top.append("span").text(`${fmtDate(prev.date)} → ${fmtDate(cur.date)}`);
+    const loading = body.append("p").text("Részletek betöltése…");
+    const all = await loadDetails(cur.date);
+    loading.remove();
+    if (!all) { body.append("p").text("Ehhez a naphoz még nincs részletező adat (a funkció bevezetése előtti nap)."); return; }
+    const det = all.filter(r => +r.category_id === id).map(r => ({
+      ...r, prev_price: r.prev_price === "" ? null : +r.prev_price, price: r.price === "" ? null : +r.price,
+      change_pct: r.change_pct === "" ? null : +r.change_pct }));
+    const changed = det.filter(r => r.status === "changed");
+    const gone = det.filter(r => r.status === "gone");
+    const fresh = det.filter(r => r.status === "new");
+    const up = changed.filter(r => r.change_pct > 0).length, down = changed.length - up;
+
+    // 1) Árváltozás
+    body.append("h4").text(`Árváltozás: ${pct(cur.change)}`);
+    const p1 = body.append("p");
+    p1.append("span").text(`${cur.matched} ajánlat (termék × lánc) szerepelt mindkét napon. Ebből `);
+    p1.append("b").text(`${changed.length} ára változott`);
+    if (changed.length) {
+      p1.append("span").text(" (");
+      p1.append("span").attr("class", "up").text(`▲ ${up}`);
+      p1.append("span").text(", ");
+      p1.append("span").attr("class", "down").text(`▼ ${down}`);
+      p1.append("span").text(")");
+    }
+    p1.append("span").text(`, ${cur.matched - changed.length} változatlan.`);
+    if (cur.matched) {
+      const f = body.append("p").attr("class", "formula");
+      f.text(changed.length
+        ? `A ${cur.matched} ajánlat egyenkénti változásának mértani átlaga = ${pct(cur.change)}. A változatlan árak 0%-kal számítanak, ezért néhány nagyobb drágulás is csak kis kategóriaszintű változást ad.`
+        : "Egyik közös ajánlat ára sem változott, ezért 0,0%.");
+    }
+    if (changed.length) detailTable(body, changed, unit, "changed");
+
+    // 2) Sorrendi mutatók (P25 / medián / P75 / legolcsóbb)
+    const moves = [["P25", "p25"], ["Medián", "median"], ["P75", "p75"], ["Legolcsóbb", "min"]]
+      .filter(([, k]) => Math.round(prev[k] * 10) !== Math.round(cur[k] * 10));
+    body.append("h4").text("Miért mozdult a medián, a P25, a P75?");
+    const p2 = body.append("p");
+    if (!moves.length) p2.text("Egyik sem változott.");
+    else {
+      p2.text(moves.map(([n, k]) => `${n}: ${money(prev[k])} → ${money(cur[k])}`).join(" · ") + ".");
+      body.append("p").text("Ezek nem termékeket követnek, hanem a sorba rendezett ajánlatok adott helyén álló árat. "
+        + "Mozgatja őket, ha ajánlat kerül ki vagy be (lent), és ha egy árváltozás miatt egy ajánlat átlép egy határon. "
+        + "Ezért a medián akkor is elmozdulhat, ha egyetlen ár sem változott.");
+    }
+    if (gone.length) {
+      body.append("h4").text(`Kikerült ajánlatok (${gone.length})`);
+      detailTable(body, gone, unit, "gone", prev.median);
+    }
+    if (fresh.length) {
+      body.append("h4").text(`Új ajánlatok (${fresh.length})`);
+      detailTable(body, fresh, unit, "new", cur.median);
+    }
+    if (!gone.length && !fresh.length) body.append("p").text("Nem került ki és nem jelent meg új ajánlat.");
+
+    // 3) Halmozott
+    body.append("h4").text(`Első nap óta: ${pct(cur.index - 100)}`);
+    body.append("p").text("A napi árváltozások összeszorozva az első gyűjtési naptól (index: "
+      + `${nf2.format(cur.index)}, az első nap = 100).`);
+  }
+
+  function detailTable(body, items, unit, kind, refMedian) {
+    const LIMIT = 12;
+    const wrap = body.append("div").attr("class", "tblwrap");
+    const tbl = wrap.append("table");
+    const heads = kind === "changed" ? ["Lánc", "Termék", "Előző", "Mai", "Változás"]
+      : kind === "gone" ? ["Lánc", "Termék", "Utolsó ár", "Medián"]
+      : ["Lánc", "Termék", "Ár", "Medián"];
+    tbl.append("thead").append("tr").selectAll("th").data(heads).join("th").text(d => d);
+    const tb = tbl.append("tbody");
+    const draw = (list) => {
+      tb.selectAll("*").remove();
+      for (const r of list) {
+        const tr = tb.append("tr");
+        tr.append("td").text(r.chain);
+        const name = tr.append("td");
+        name.append("span").text(r.name || r.ean);
+        if (kind === "changed" && r.discounted !== r.prev_discounted)
+          name.append("span").attr("class", "badge").text(r.discounted === "1" ? "akció indult" : "akció véget ért");
+        else if (r.discounted === "1" || (kind === "gone" && r.prev_discounted === "1"))
+          name.append("span").attr("class", "badge").text("akciós");
+        if (kind === "changed") {
+          tr.append("td").text(nf1.format(r.prev_price));   // itt tizedessel: a kis változás is látsszon
+          tr.append("td").text(nf1.format(r.price));
+          tr.append("td").attr("class", r.change_pct > 0 ? "up" : "down").text(pct(r.change_pct));
+        } else {
+          const v = kind === "gone" ? r.prev_price : r.price;
+          tr.append("td").text(`${nf1.format(v)} ${unit}`);
+          tr.append("td").text(v > refMedian ? "fölött" : v < refMedian ? "alatt" : "pont rajta");
+        }
+      }
+    };
+    draw(items.slice(0, LIMIT));
+    if (items.length > LIMIT) {
+      const more = body.append("button").attr("type", "button").style("margin-top", "6px")
+        .text(`Mind a ${items.length} mutatása`);
+      more.on("click", () => { draw(items); more.remove(); });
     }
   }
 
@@ -667,7 +817,7 @@
       date: parseDate(r.date), id: +r.category_id, name: r.category, unit: r.unit,
       products: +r.products, offers: +r.offers, min: num(r.min), p25: num(r.p25), median: num(r.median),
       p75: num(r.p75), max: num(r.max), mean: num(r.mean), cheapest_chain: r.cheapest_chain,
-      index: num(r.index), change: num(r.change_pct),
+      index: num(r.index), change: num(r.change_pct), matched: +r.matched_pairs || 0,
     })).filter(r => r.date && r.median != null);
     for (const [id, rs] of d3.group(rows, r => r.id)) {
       rs.sort((a, b) => a.date - b.date);
