@@ -1,11 +1,13 @@
 """Napi kategória-statisztika a nyers árakból.
 
-Két különböző mutatót számol kategóriánként:
+Három mutatót számol kategóriánként:
   * árszint: min / P25 / medián / P75 / max egységár (Ft/l, Ft/kg, Ft/db)
     - "mennyibe kerül ma egy liter UHT tej?"
   * árindex: láncolt Jevons-index (mértani átlag) csak azokon a (termék, lánc)
     párokon, amelyek az előző mentett napon és ma is szerepelnek
     - a választék változása (kivezetett olcsó termék) nem torzítja.
+  * ugyanez akciók nélkül (normal_change_pct, normal_index): csak a normál
+    árakkal, így látszik, mennyi a valódi átárazás és mennyi az akciók hatása.
 
 Az "effektív ár" a normál és az akciós egységár közül a kisebb.
 A törzsvásárlói (LOYALTY) ár csak --with-loyalty esetén számít bele.
@@ -35,10 +37,11 @@ CAT_FIELDS = ["date", "category_id", "category", "unit", "products", "offers",
               "min", "p25", "median", "p75", "max", "mean",
               "cheapest_chain", "cheapest_ean", "discounted_share",
               "loyalty_share", "matched_pairs", "change_pct", "index",
-              "prev_date"]
+              "prev_date", "normal_matched_pairs", "normal_change_pct", "normal_index"]
 CHAIN_FIELDS = ["date", "category_id", "chain", "offers", "min", "median"]
 DETAIL_FIELDS = ["date", "prev_date", "category_id", "status", "chain", "ean", "name",
-                 "prev_price", "price", "change_pct", "prev_discounted", "discounted"]
+                 "prev_price", "price", "change_pct", "prev_discounted", "discounted",
+                 "prev_normal", "normal", "normal_change_pct"]
 STATUS_ORDER = {"changed": 0, "gone": 1, "new": 2}
 
 
@@ -64,6 +67,22 @@ def effective_price(row: dict, with_loyalty: bool = False) -> float | None:
         cands.append(_num(row["loyalty_unit"]))
     cands = [c for c in cands if c is not None]
     return min(cands) if cands else None
+
+
+def normal_price(row: dict) -> float | None:
+    return _num(row["normal_unit"])
+
+
+def chained(today: dict[tuple, float], prev: dict[tuple, float],
+            prev_index: float | None, first_day: bool):
+    """Láncolt Jevons-lépés: (változás %, új index, közös párok száma)."""
+    logs = [math.log(p / prev[k]) for k, p in today.items() if k in prev]
+    if first_day or prev_index is None:
+        return None, 100.0, len(logs)          # első nap (vagy új mutató): bázis
+    if not logs:
+        return None, prev_index, 0             # nincs közös pár: marad
+    ratio = math.exp(sum(logs) / len(logs))
+    return (ratio - 1) * 100, prev_index * ratio, len(logs)
 
 
 def read_raw(path: Path) -> list[dict]:
@@ -97,18 +116,26 @@ def r2(x: float) -> float:
 
 def compute_day(today: list[dict], prev: list[dict] | None,
                 prev_index: dict[str, float], categories: dict[str, dict],
-                day: str, prev_day: str | None, with_loyalty: bool = False):
+                day: str, prev_day: str | None, with_loyalty: bool = False,
+                prev_normal_index: dict[str, float] | None = None):
     by_cat: dict[str, list[tuple[dict, float]]] = defaultdict(list)
     for r in today:
         p = effective_price(r, with_loyalty)
         if p is not None:
             by_cat[r["category_id"]].append((r, p))
 
-    prev_price: dict[tuple, float] = {}
-    for r in prev or []:
-        p = effective_price(r, with_loyalty)
-        if p is not None:
-            prev_price[(r["category_id"], r["ean"], r["chain"])] = p
+    def price_map(rows, fn):
+        out: dict[str, dict[tuple, float]] = defaultdict(dict)
+        for r in rows or []:
+            v = fn(r)
+            if v is not None:
+                out[r["category_id"]][(r["ean"], r["chain"])] = v
+        return out
+
+    eff = lambda r: effective_price(r, with_loyalty)
+    eff_t, eff_y = price_map(today, eff), price_map(prev, eff)
+    nor_t, nor_y = price_map(today, normal_price), price_map(prev, normal_price)
+    prev_normal_index = prev_normal_index or {}
 
     cat_rows, chain_rows = [], []
     for cid in sorted(by_cat, key=int):
@@ -116,18 +143,10 @@ def compute_day(today: list[dict], prev: list[dict] | None,
         prices = [p for _, p in items]
         cheapest_row, cheapest = min(items, key=lambda t: t[1])
 
-        logs = []
-        for r, p in items:
-            q = prev_price.get((cid, r["ean"], r["chain"]))
-            if q is not None:
-                logs.append(math.log(p / q))
-        if prev is None or cid not in prev_index:
-            change, index = None, 100.0          # első nap: bázis
-        elif logs:
-            ratio = math.exp(sum(logs) / len(logs))
-            change, index = (ratio - 1) * 100, prev_index[cid] * ratio
-        else:
-            change, index = None, prev_index[cid]  # nincs közös pár: marad
+        change, index, matched = chained(eff_t[cid], eff_y.get(cid, {}),
+                                         prev_index.get(cid), prev is None)
+        n_change, n_index, n_matched = chained(nor_t.get(cid, {}), nor_y.get(cid, {}),
+                                               prev_normal_index.get(cid), prev is None)
 
         units = sorted({r["unit"] for r, _ in items})
         cat_rows.append({
@@ -142,10 +161,13 @@ def compute_day(today: list[dict], prev: list[dict] | None,
             "cheapest_chain": cheapest_row["chain"], "cheapest_ean": cheapest_row["ean"],
             "discounted_share": r2(sum(1 for r, _ in items if _num(r["discounted_unit"])) / len(items)),
             "loyalty_share": r2(sum(1 for r, _ in items if _num(r["loyalty_unit"])) / len(items)),
-            "matched_pairs": len(logs),
+            "matched_pairs": matched,
             "change_pct": "" if change is None else round(change, 3),
             "index": round(index, 3),
             "prev_date": prev_day or "",
+            "normal_matched_pairs": n_matched,
+            "normal_change_pct": "" if n_change is None else round(n_change, 3),
+            "normal_index": round(n_index, 3),
         })
 
         per_chain: dict[str, list[float]] = defaultdict(list)
@@ -176,25 +198,30 @@ def compute_details(today: list[dict], prev: list[dict] | None, names: dict[str,
 
     t, y = index(today), index(prev)
     disc = lambda r: int(_num(r["discounted_unit"]) is not None)
+    nor = lambda r: "" if normal_price(r) is None else r2(normal_price(r))
     rows = []
     for k in t.keys() | y.keys():
         cid, ean, chain = k
         base = {"date": day, "prev_date": prev_day, "category_id": cid, "chain": chain,
                 "ean": ean, "name": names.get(ean, ""), "prev_price": "", "price": "",
-                "change_pct": "", "prev_discounted": "", "discounted": ""}
+                "change_pct": "", "prev_discounted": "", "discounted": "",
+                "prev_normal": "", "normal": "", "normal_change_pct": ""}
         if k in t and k in y:
             (p, r), (q, rq) = t[k], y[k]
-            if p == q:
+            n, nq = normal_price(r), normal_price(rq)
+            if p == q and n == nq:
                 continue
             base.update(status="changed", prev_price=r2(q), price=r2(p),
                         change_pct=round((p / q - 1) * 100, 3),
-                        prev_discounted=disc(rq), discounted=disc(r))
+                        prev_discounted=disc(rq), discounted=disc(r),
+                        prev_normal=nor(rq), normal=nor(r),
+                        normal_change_pct="" if n is None or nq is None else round((n / nq - 1) * 100, 3))
         elif k in t:
             p, r = t[k]
-            base.update(status="new", price=r2(p), discounted=disc(r))
+            base.update(status="new", price=r2(p), discounted=disc(r), normal=nor(r))
         else:
             q, rq = y[k]
-            base.update(status="gone", prev_price=r2(q), prev_discounted=disc(rq))
+            base.update(status="gone", prev_price=r2(q), prev_discounted=disc(rq), prev_normal=nor(rq))
         rows.append(base)
     rows.sort(key=lambda r: (int(r["category_id"]), STATUS_ORDER[r["status"]],
                              -abs(float(r["change_pct"] or 0)), r["chain"], r["ean"]))
@@ -229,11 +256,13 @@ def run(day: str, data_dir: Path, with_loyalty: bool = False) -> list[dict]:
 
     prev_index = {r["category_id"]: float(r["index"])
                   for r in old_cat if r["date"] == prev_day}
+    prev_normal_index = {r["category_id"]: float(r["normal_index"])
+                         for r in old_cat if r["date"] == prev_day and r.get("normal_index")}
     categories = {r["id"]: r for r in read_csv(data_dir / "categories.csv")}
 
     cat_rows, chain_rows = compute_day(
         read_raw(files[day]), read_raw(files[prev_day]) if prev_day else None,
-        prev_index, categories, day, prev_day, with_loyalty)
+        prev_index, categories, day, prev_day, with_loyalty, prev_normal_index)
 
     key = lambda r: (r["date"], int(r["category_id"]))
     write_csv(cat_path, CAT_FIELDS, sorted(old_cat + cat_rows, key=key))

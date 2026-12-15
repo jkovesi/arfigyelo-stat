@@ -194,3 +194,49 @@ def test_details_explain_the_change(tmp_path, loose_limits):
     assert stats.main(["--date", "2026-12-15", "--data-dir", str(tmp_path), "--details-only"]) == 0
     assert stats.read_csv(tmp_path / "stats/details/2026-12-15.csv") == rows
     assert (tmp_path / "stats/category_daily.csv").read_bytes() == before
+
+
+def test_promotion_change_is_separated_from_list_price(tmp_path, loose_limits):
+    """A Penny-brokkoli eset: a normál ár marad, csak az akciós ár nő."""
+    def broc(normal_y, disc_y):
+        prices = [{"type": "NORMAL", "amount": normal_y / 2, "unitAmount": normal_y}]
+        if disc_y:
+            prices.append({"type": "DISCOUNTED", "amount": disc_y / 2, "unitAmount": disc_y})
+        return prices
+    def products(penny, tesco):
+        return [{"id": "penny-290", "name": "Brokkoli 500g", "unit": "kg", "packaging": "0.5",
+                 "pricesOfChainStores": [{"name": "Penny", "prices": broc(*penny)}]},
+                {"id": "8433262103066", "name": "TS BROCCOLI 500 G", "unit": "kg", "packaging": "0.5",
+                 "pricesOfChainStores": [{"name": "Tesco", "prices": broc(*tesco)}]}]
+    collect.collect(make_client({3: products((1398, 798), (1198, None))}), "2026-12-14", tmp_path)
+    stats.run("2026-12-14", tmp_path)
+    collect.collect(make_client({3: products((1398, 1198), (1398, None))}), "2026-12-15", tmp_path)
+    row = {r["category_id"]: r for r in stats.run("2026-12-15", tmp_path)}["3"]
+
+    eff = (math.exp((math.log(1198 / 798) + math.log(1398 / 1198)) / 2) - 1) * 100
+    nor = (math.exp((math.log(1) + math.log(1398 / 1198)) / 2) - 1) * 100
+    assert row["change_pct"] == pytest.approx(eff, abs=1e-3)          # fizetendő ár: +32,4%
+    assert row["normal_change_pct"] == pytest.approx(nor, abs=1e-3)   # akciók nélkül: csak a Tesco
+    assert row["normal_index"] == pytest.approx(100 + nor, abs=1e-3)
+
+    d = {r["chain"]: r for r in stats.read_csv(tmp_path / "stats/details/2026-12-15.csv")}
+    assert (d["Penny"]["prev_normal"], d["Penny"]["normal"], d["Penny"]["normal_change_pct"]) == ("1398.0", "1398.0", "0.0")
+    assert (d["Penny"]["prev_discounted"], d["Penny"]["discounted"]) == ("1", "1")
+    assert float(d["Tesco"]["normal_change_pct"]) == pytest.approx(16.694, abs=1e-3)
+
+
+def test_old_stats_without_normal_columns_start_a_new_base(tmp_path, loose_limits):
+    """Régebbi category_daily.csv (normal_* oszlopok nélkül): az akció nélküli index 100-ról indul."""
+    c = lambda: make_client({3: MILK["products"]})
+    collect.collect(c(), "2026-12-14", tmp_path)
+    stats.run("2026-12-14", tmp_path)
+    path = tmp_path / "stats/category_daily.csv"
+    rows = stats.read_csv(path)
+    for r in rows:
+        for k in ("normal_matched_pairs", "normal_change_pct", "normal_index"):
+            r.pop(k)
+    stats.write_csv(path, [f for f in stats.CAT_FIELDS if not f.startswith("normal_")], rows)
+    collect.collect(c(), "2026-12-15", tmp_path)
+    row = {r["category_id"]: r for r in stats.run("2026-12-15", tmp_path)}["3"]
+    assert row["index"] == 100.0 and row["change_pct"] == 0
+    assert row["normal_index"] == 100.0 and row["normal_change_pct"] == ""
