@@ -112,6 +112,17 @@
   .tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; }
   .empty { color: var(--ink-2); padding: 24px 4px; text-align: center; }
   .panel-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-start; justify-content: space-between; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button.primary.on { background: var(--plane); color: var(--ink); border-color: var(--accent); }
+  #changes { display: none; }
+  #changes.show { display: block; }
+  .changes-sum { margin: 0 0 10px; }
+  .changes-sum .up { color: var(--up); font-weight: 600; } .changes-sum .down { color: var(--down); font-weight: 600; }
+  .mover { display: inline-flex; gap: 6px; align-items: baseline; padding: 4px 10px; margin: 0 6px 6px 0;
+           border-radius: 999px; border: 1px solid var(--border); background: var(--plane); cursor: pointer; font-size: 13px; }
+  .mover b { font-variant-numeric: tabular-nums; }
+  .mover.up b { color: var(--up); } .mover.down b { color: var(--down); }
+  .card.flash { outline: 2px solid var(--accent); outline-offset: 2px; }
   .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex: none; }
   .seg button { border: none; border-radius: 0; background: var(--plane); padding: 5px 11px; font-size: 13px; }
   .seg button + button { border-left: 1px solid var(--border); }
@@ -133,11 +144,21 @@
       <p class="hint">Nyiss le egy csoportot, és kapcsold be vagy ki, melyik kategória grafikonja látsszon. A választást a böngésző megjegyzi, és a link is tartalmazza.</p>
       <div class="toolbar">
         <input type="search" id="q" placeholder="Keresés: tej, kenyér, tojás…" aria-label="Kategória keresése">
+        <button id="btn-changes" class="primary" type="button">Mi változott?</button>
         <button id="btn-default" type="button">Alapkészlet</button>
         <button id="btn-none" type="button">Mind ki</button>
         <span class="count" id="count"></span>
       </div>
       <div class="groups" id="groups"></div>
+    </section>
+
+    <section class="panel" id="changes" aria-live="polite">
+      <div class="panel-head">
+        <h2 id="changes-title">Változások</h2>
+        <button id="btn-back" type="button">Vissza a saját válogatásomhoz</button>
+      </div>
+      <p class="hint changes-sum" id="changes-sum"></p>
+      <div id="movers"></div>
     </section>
 
     <section class="panel" id="index-panel">
@@ -177,7 +198,7 @@
   const MODE_KEY = "arfigyelo-stat:mode";
   const MAX_LINES = 8;
 
-  const state = { cats: [], byCat: new Map(), chains: new Map(), dates: [], selected: [], slots: new Map(), query: "", openGroups: new Set(), mode: "change" };
+  const state = { cats: [], byCat: new Map(), chains: new Map(), dates: [], selected: [], slots: new Map(), query: "", openGroups: new Set(), mode: "change", changesView: false, savedSelection: null };
 
   const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   const slotColor = (id) => { const s = state.slots.get(id); return css(s ? `--s${s}` : "--s0"); };
@@ -214,6 +235,7 @@
 
   // ---------- állapot mentése ----------
   function saveSelection() {
+    if (state.changesView) return;   // a "Mi változott?" nézet nem írja felül a saját válogatást
     const ids = state.selected.join(",");
     try { localStorage.setItem(STORE_KEY, ids); } catch (e) { /* nincs tárhely: nem baj */ }
     history.replaceState(null, "", ids ? `#c=${ids}` : location.pathname + location.search);
@@ -533,7 +555,74 @@
     });
   }
 
-  function renderAll() { renderPicker(); renderIndex(); renderCards(); }
+  // ---------- "Mi változott?" ----------
+  // A legutóbbi napon változott kategóriák (azonos termékek árváltozása alapján),
+  // a legnagyobb abszolút változással kezdve.
+  function changedCategories() {
+    const lastD = state.dates[state.dates.length - 1];
+    const out = [];
+    for (const c of state.cats) {
+      const rs = state.byCat.get(c.id) || [];
+      const r = rs[rs.length - 1];
+      if (!r || +r.date !== +lastD || r.change == null) continue;
+      if (Math.round(r.change * 10) / 10 === 0) continue;
+      out.push({ cat: c, change: r.change });
+    }
+    return out.sort((a, b) => Math.abs(b.change) - Math.abs(a.change));
+  }
+  function enterChanges() {
+    const ch = changedCategories();
+    state.savedSelection = [...state.selected];
+    state.changesView = true;
+    state.selected = ch.map(x => x.cat.id);
+    state.slots.clear(); assignSlots();       // a vonalak színe a legnagyobb mozgókhoz kerül
+    renderAll();
+    document.getElementById("changes").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function exitChanges() {
+    state.changesView = false;
+    state.selected = state.savedSelection || [];
+    state.savedSelection = null;
+    state.slots.clear(); assignSlots(); saveSelection(); renderAll();
+  }
+  function renderChanges() {
+    const btn = document.getElementById("btn-changes");
+    const ch = changedCategories();
+    btn.textContent = state.changesView ? "Változások elrejtése" : `Mi változott? (${ch.length})`;
+    btn.classList.toggle("on", state.changesView);
+    btn.setAttribute("aria-pressed", state.changesView);
+    const panel = document.getElementById("changes");
+    panel.classList.toggle("show", state.changesView);
+    if (!state.changesView) return;
+    const lastD = state.dates[state.dates.length - 1];
+    const up = ch.filter(x => x.change > 0).length, down = ch.length - up;
+    document.getElementById("changes-title").textContent = `Változások – ${fmtDate(lastD)}`;
+    const sum = d3.select("#changes-sum"); sum.selectAll("*").remove();
+    if (state.dates.length < 2) { sum.text("Még csak egy nap adata van, nincs mihez viszonyítani."); }
+    else if (!ch.length) { sum.text("Az előző naphoz képest egyik kategóriában sem változott az ár."); }
+    else {
+      sum.append("span").text(`${ch.length} kategóriában változott az ár az előző naphoz képest: `);
+      sum.append("span").attr("class", "up").text(`▲ ${up} drágult`);
+      sum.append("span").text(", ");
+      sum.append("span").attr("class", "down").text(`▼ ${down} olcsóbb lett`);
+      sum.append("span").text(". Kattints egy kategóriára, hogy a grafikonjához ugorj.");
+    }
+    const movers = d3.select("#movers"); movers.selectAll("*").remove();
+    for (const x of ch) {
+      const b = movers.append("button").attr("type", "button")
+        .attr("class", "mover " + (x.change > 0 ? "up" : "down"))
+        .on("click", () => {
+          const card = document.getElementById(`cat-${x.cat.id}`);
+          if (!card) return;
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+          card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 1400);
+        });
+      b.append("span").text(x.cat.name);
+      b.append("b").text(`${x.change > 0 ? "▲" : "▼"} ${pct(x.change)}`);
+    }
+  }
+
+  function renderAll() { renderChanges(); renderPicker(); renderIndex(); renderCards(); }
 
   // Átméretezésnél és sötét/világos váltásnál újrarajzol
   let rt;
@@ -588,11 +677,14 @@
     document.getElementById("app").hidden = false;
     d3.select("#q").on("input", (ev) => { state.query = ev.target.value; renderPicker(); });
     d3.select("#btn-default").on("click", () => {
+      state.changesView = false; state.savedSelection = null;
       const known = new Set(state.cats.map(c => c.id));
       state.selected = DEFAULT_IDS.filter(id => known.has(id)); state.slots.clear();
       assignSlots(); saveSelection(); renderAll();
     });
-    d3.select("#btn-none").on("click", () => { state.selected = []; assignSlots(); saveSelection(); renderAll(); });
+    d3.select("#btn-changes").on("click", () => state.changesView ? exitChanges() : enterChanges());
+    d3.select("#btn-back").on("click", exitChanges);
+    d3.select("#btn-none").on("click", () => { state.changesView = false; state.savedSelection = null; state.selected = []; assignSlots(); saveSelection(); renderAll(); });
     renderAll();
   }).catch((e) => {
     document.getElementById("status").textContent = "Nem sikerült betölteni az adatokat: " + e.message;
