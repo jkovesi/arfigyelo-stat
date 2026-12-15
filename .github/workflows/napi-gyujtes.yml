@@ -6,6 +6,9 @@ on:
     # A kereskedők éjfélig töltenek fel; nem egész órára tesszük,
     # mert az egész órás ütemezések a GitHubon gyakran késnek.
     - cron: "17 4 * * *"
+    # Tartalék: a GitHub néha késleltet vagy kihagy ütemezett futást.
+    # Ugyanaz a nap újrafuttatva ugyanazt adja, így a dupla futás nem árt.
+    - cron: "47 9 * * *"    # 10:47 Budapest (télen)
   workflow_dispatch:
     inputs:
       date:
