@@ -136,8 +136,7 @@
   .explain-body p { margin: 0 0 8px; }
   .explain-body h4 { font-size: 12.5px; margin: 12px 0 4px; font-weight: 650; }
   .explain-body .up { color: var(--up); font-weight: 600; } .explain-body .down { color: var(--down); font-weight: 600; }
-  .explain-body table td:nth-child(2) { white-space: normal; text-align: left; min-width: 140px; }
-  .explain-body th:nth-child(2) { text-align: left; }
+  .explain-body table td:first-child { white-space: normal; min-width: 120px; }
   .explain-body select { font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--border);
                          background: var(--plane); color: var(--ink); }
   .badge { display: inline-block; white-space: nowrap; font-size: 10.5px; padding: 0 5px; border-radius: 4px; margin-left: 4px;
@@ -688,18 +687,18 @@
     const LIMIT = 12;
     const wrap = body.append("div").attr("class", "tblwrap");
     const tbl = wrap.append("table");
-    const heads = kind === "changed" ? ["Lánc", "Termék", "Fizetendő ár", "Normál ár"]
-      : kind === "gone" ? ["Lánc", "Termék", "Utolsó ár", "Medián"]
-      : ["Lánc", "Termék", "Ár", "Medián"];
+    const heads = kind === "changed" ? ["Termék / lánc", "Fizetendő ár", "Normál ár"]
+      : kind === "gone" ? ["Termék / lánc", "Utolsó ár", "Medián"]
+      : ["Termék / lánc", "Ár", "Medián"];
     tbl.append("thead").append("tr").selectAll("th").data(heads).join("th").text(d => d);
     const tb = tbl.append("tbody");
     const draw = (list) => {
       tb.selectAll("*").remove();
       for (const r of list) {
         const tr = tb.append("tr");
-        tr.append("td").text(r.chain);
         const name = tr.append("td");
         name.append("span").text(r.name || r.ean);
+        name.append("div").attr("class", "muted").text(r.chain);
         let badge = null;
         if (kind === "changed" && r.discounted !== r.prev_discounted)
           badge = r.discounted === "1" ? "akció indult" : "akció véget ért";
