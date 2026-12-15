@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Árfigyelő – kategória-statisztika</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+  :root {
+    color-scheme: light;
+    --plane: #f9f9f9; --surface: #ffffff;
+    --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2;
+    --border: rgba(11,11,11,0.10);
+    --up: #b42318; --down: #006c10;
+    --accent: #257de0;
+    --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600;
+    --s5:#ee7fac; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647; --s0:#8a8a8a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --plane: #0b0b0b; --surface: #191919;
+      --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747;
+      --border: rgba(255,255,255,0.10);
+      --up: #f97066; --down: #53c556;
+      --accent: #338ced;
+      --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05;
+      --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263; --s0:#7a7a7a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--plane); color: var(--ink);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 20px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 2px; font-weight: 650; }
+  .sub { color: var(--ink-2); margin: 0 0 18px; }
+  .panel { background: var(--surface); border: 1px solid var(--border);
+           border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+  .panel h2 { font-size: 15px; margin: 0 0 2px; font-weight: 620; }
+  .panel .hint { color: var(--ink-2); font-size: 12.5px; margin: 0 0 10px; }
+
+  /* Kategóriaválasztó */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  .toolbar input[type=search] { flex: 1 1 220px; min-width: 0; padding: 7px 10px; border-radius: 8px;
+           border: 1px solid var(--border); background: var(--plane); color: var(--ink); font: inherit; }
+  button { font: inherit; padding: 6px 11px; border-radius: 8px; border: 1px solid var(--border);
+           background: var(--plane); color: var(--ink); cursor: pointer; }
+  button:hover { border-color: var(--axis); }
+  .count { color: var(--ink-2); font-size: 12.5px; }
+  .groups { display: grid; gap: 4px; }
+  details.group > summary { cursor: pointer; padding: 5px 2px; font-weight: 600; list-style: none; }
+  details.group > summary::-webkit-details-marker { display: none; }
+  details.group > summary::before { content: "▸"; display: inline-block; width: 16px; color: var(--ink-2); }
+  details.group[open] > summary::before { content: "▾"; }
+  details.group > summary .n { color: var(--ink-2); font-weight: 400; font-size: 12.5px; margin-left: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px 16px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px;
+          border: 1px solid var(--border); background: var(--plane); cursor: pointer; user-select: none;
+          font-size: 13px; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip .dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--axis); flex: none; }
+  .chip.on { border-color: var(--accent); }
+  .chip.on .dot { border: none; }
+  .chip:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* Kártyák */
+  .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+          padding: 14px 14px 10px; position: relative; min-width: 0; }
+  .card-head { display: flex; gap: 8px; align-items: flex-start; padding-right: 28px; }
+  .card-head .swatch { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; flex: none; }
+  .card-head h3 { font-size: 14.5px; margin: 0; font-weight: 620; }
+  .card-head .top { color: var(--ink-2); font-size: 12px; }
+  .close { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; padding: 0;
+           border: none; background: transparent; color: var(--ink-2); font-size: 18px; line-height: 1; }
+  .close:hover { color: var(--ink); }
+  .hero { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 8px 0 2px; }
+  .hero .val { font-size: 26px; font-weight: 650; }
+  .hero .unit { color: var(--ink-2); }
+  .delta { font-size: 13px; font-weight: 600; }
+  .delta.up { color: var(--up); } .delta.down { color: var(--down); } .delta.flat { color: var(--ink-2); }
+  .meta { color: var(--ink-2); font-size: 12.5px; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .chart { width: 100%; margin-top: 6px; position: relative; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--ink-2); font-size: 12px; margin: 2px 0 6px; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .legend i { display: inline-block; width: 16px; height: 0; border-top: 2px solid currentColor; }
+  .legend i.band { height: 9px; border: none; border-radius: 2px; }
+  .legend i.dash { border-top-style: dashed; }
+  .chains { font-size: 12.5px; color: var(--ink-2); margin: 4px 0 2px; }
+  .chains b { color: var(--ink); font-weight: 600; }
+  details.tbl summary { cursor: pointer; color: var(--ink-2); font-size: 12.5px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 6px;
+          font-variant-numeric: tabular-nums; }
+  th, td { padding: 4px 6px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--ink-2); font-weight: 600; }
+  .tblwrap { overflow-x: auto; }
+
+  /* Diagram */
+  svg text { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .gridline { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: var(--axis); }
+  .tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--ink);
+         border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px; font-size: 12px;
+         box-shadow: 0 4px 14px rgba(0,0,0,.12); white-space: nowrap; z-index: 5; display: none; }
+  .tip .d { color: var(--ink-2); margin-bottom: 3px; }
+  .tip .row { display: flex; gap: 10px; justify-content: space-between; }
+  .tip .row i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+  .tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .empty { color: var(--ink-2); padding: 24px 4px; text-align: center; }
+  .status { color: var(--ink-2); padding: 40px 0; text-align: center; }
+  .note { color: var(--ink-2); font-size: 12px; margin-top: 4px; }
+  footer { color: var(--ink-2); font-size: 12px; margin-top: 24px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Árfigyelő – kategória-statisztika</h1>
+  <p class="sub" id="sub">Adatok betöltése…</p>
+
+  <div id="app" hidden>
+    <section class="panel" id="picker">
+      <h2>Kategóriák</h2>
+      <p class="hint">Nyiss le egy csoportot, és kapcsold be vagy ki, melyik kategória grafikonja látsszon. A választást a böngésző megjegyzi, és a link is tartalmazza.</p>
+      <div class="toolbar">
+        <input type="search" id="q" placeholder="Keresés: tej, kenyér, tojás…" aria-label="Kategória keresése">
+        <button id="btn-default" type="button">Alapkészlet</button>
+        <button id="btn-none" type="button">Mind ki</button>
+        <span class="count" id="count"></span>
+      </div>
+      <div class="groups" id="groups"></div>
+    </section>
+
+    <section class="panel" id="index-panel">
+      <h2>Árindex (100 = a kategória első napja)</h2>
+      <p class="hint">Csak a két egymást követő napon is kapható termékek árváltozását méri, így egy termék kivezetése vagy megjelenése nem torzítja.</p>
+      <div class="legend" id="index-legend"></div>
+      <div class="chart" id="index-chart"></div>
+      <p class="note" id="index-note"></p>
+    </section>
+
+    <div class="cards" id="cards"></div>
+  </div>
+  <div class="status" id="status">Adatok betöltése…</div>
+
+  <footer>
+    Forrás: <a href="https://arfigyelo.gvh.hu" target="_blank" rel="noopener">GVH Árfigyelő</a>, napi gyűjtés.
+    Egységárak (Ft/l, Ft/kg, Ft/db); az effektív ár a normál és az akciós ár közül a kisebb.
+    A kiírt ár az, amelyet a lánc üzleteinek 80%-ában alkalmaznak.
+  </footer>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  // Az adatok helye: GitHub Pages-en a repó saját fájljai, máshol (pl. helyben
+  // megnyitva) a nyilvános repó nyers fájljai.
+  const SOURCES = ["", "https://raw.githubusercontent.com/jkovesi/arfigyelo-stat/main/"];
+  const DEFAULT_IDS = [3, 46, 14, 18, 12, 51];
+  const STORE_KEY = "arfigyelo-stat:selected";
+  const MAX_LINES = 8;
+
+  const state = { cats: [], byCat: new Map(), chains: new Map(), dates: [], selected: [], slots: new Map(), query: "", openGroups: new Set() };
+
+  const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const slotColor = (id) => { const s = state.slots.get(id); return css(s ? `--s${s}` : "--s0"); };
+  const fmtDate = d3.timeFormat("%Y. %m. %d.");
+  const fmtShort = d3.timeFormat("%m.%d.");
+  const nf0 = new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 0 });
+  const nf1 = new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 1 });
+  const nf2 = new Intl.NumberFormat("hu-HU", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const money = (v) => v == null || isNaN(v) ? "–" : (v < 100 ? nf1 : nf0).format(v);
+  const unitLabel = (u) => ({ l: "Ft/l", kg: "Ft/kg", db: "Ft/db", g: "Ft/g", m: "Ft/m", ml: "Ft/ml" }[u] || "Ft/egység");
+
+  async function loadCsv(path) {
+    let lastErr;
+    for (const base of SOURCES) {
+      try {
+        const r = await fetch(base + path, { cache: "no-cache" });
+        if (!r.ok) throw new Error(`${r.status} ${base + path}`);
+        return d3.csvParse(await r.text());
+      } catch (e) { lastErr = e; }
+    }
+    throw lastErr;
+  }
+
+  // ---------- állapot mentése ----------
+  function saveSelection() {
+    const ids = state.selected.join(",");
+    try { localStorage.setItem(STORE_KEY, ids); } catch (e) { /* nincs tárhely: nem baj */ }
+    history.replaceState(null, "", ids ? `#c=${ids}` : location.pathname + location.search);
+  }
+  function initialSelection() {
+    const m = location.hash.match(/c=([\d,]+)/);
+    let raw = m ? m[1] : null;
+    if (!raw) { try { raw = localStorage.getItem(STORE_KEY); } catch (e) { raw = null; } }
+    const known = new Set(state.cats.map(c => c.id));
+    const ids = raw != null ? raw.split(",").map(Number) : DEFAULT_IDS;
+    return ids.filter(id => known.has(id));
+  }
+  function assignSlots() {
+    // A szín a kategóriához tartozik, nem a sorrendhez: aki már kapott színt,
+    // megtartja; a felszabadult helyet az újonnan bekapcsolt kapja.
+    for (const id of [...state.slots.keys()]) if (!state.selected.includes(id)) state.slots.delete(id);
+    const used = new Set(state.slots.values());
+    for (const id of state.selected) {
+      if (state.slots.has(id)) continue;
+      const free = d3.range(1, MAX_LINES + 1).find(s => !used.has(s));
+      if (free == null) break;
+      state.slots.set(id, free); used.add(free);
+    }
+  }
+  function toggle(id, on) {
+    const i = state.selected.indexOf(id);
+    if (on && i < 0) state.selected.push(id);
+    if (!on && i >= 0) state.selected.splice(i, 1);
+    assignSlots(); saveSelection(); renderAll();
+  }
+
+  // ---------- választó ----------
+  function renderPicker() {
+    const q = state.query.trim().toLowerCase();
+    const groups = d3.groups(state.cats, c => c.top);
+    const root = d3.select("#groups");
+    root.selectAll("*").remove();
+    for (const [top, cats] of groups) {
+      const shown = q ? cats.filter(c => c.name.toLowerCase().includes(q)) : cats;
+      if (!shown.length) continue;
+      const on = cats.filter(c => state.selected.includes(c.id)).length;
+      const det = root.append("details").attr("class", "group");
+      if (q || state.openGroups.has(top)) det.attr("open", "");
+      det.on("toggle", () => { det.property("open") ? state.openGroups.add(top) : state.openGroups.delete(top); });
+      const sum = det.append("summary").text(top);
+      sum.append("span").attr("class", "n").text(on ? `${on} / ${cats.length} bekapcsolva` : `${cats.length} kategória`);
+      const chips = det.append("div").attr("class", "chips");
+      for (const c of shown) {
+        const isOn = state.selected.includes(c.id);
+        const lab = chips.append("label").attr("class", "chip" + (isOn ? " on" : ""));
+        lab.append("input").attr("type", "checkbox").property("checked", isOn)
+          .on("change", (ev) => toggle(c.id, ev.target.checked));
+        lab.append("span").attr("class", "dot").style("background", isOn ? slotColor(c.id) : null);
+        lab.append("span").text(c.name);
+      }
+    }
+    d3.select("#count").text(`${state.selected.length} bekapcsolva`);
+  }
+
+  // ---------- közös diagram-segédek ----------
+  function xScaleFor(dates, w) {
+    let [a, b] = d3.extent(dates);
+    if (+a === +b) { a = d3.timeHour.offset(a, -12); b = d3.timeHour.offset(b, 12); }
+    return d3.scaleTime().domain([a, b]).range([0, w]);
+  }
+  function xTicks(dates, w) {
+    const uniq = [...new Set(dates.map(d => +d))].map(t => new Date(t));
+    const max = Math.max(2, Math.floor(w / 64));
+    if (uniq.length <= max) return uniq;
+    const step = Math.ceil(uniq.length / max);
+    return uniq.filter((_, i) => i % step === 0);
+  }
+  function frame(el, h, margin) {
+    const width = Math.max(240, el.clientWidth);
+    const w = width - margin.l - margin.r, ih = h - margin.t - margin.b;
+    d3.select(el).selectAll("svg").remove();
+    const svg = d3.select(el).append("svg").attr("width", width).attr("height", h)
+      .attr("role", "img");
+    const g = svg.append("g").attr("transform", `translate(${margin.l},${margin.t})`);
+    return { svg, g, w, ih, width };
+  }
+  function axes(g, x, y, w, ih, dates, yFmt) {
+    g.append("g").selectAll("line").data(y.ticks(4)).join("line")
+      .attr("class", "gridline").attr("x1", 0).attr("x2", w).attr("y1", y).attr("y2", y);
+    g.append("g").selectAll("text").data(y.ticks(4)).join("text")
+      .attr("x", -6).attr("y", d => y(d)).attr("dy", "0.32em").attr("text-anchor", "end").text(yFmt);
+    g.append("line").attr("class", "baseline").attr("x1", 0).attr("x2", w).attr("y1", ih).attr("y2", ih);
+    g.append("g").selectAll("text").data(xTicks(dates, w)).join("text")
+      .attr("x", x).attr("y", ih + 16).text(fmtShort)
+      .attr("text-anchor", d => x(d) < 24 ? "start" : x(d) > w - 24 ? "end" : "middle");
+  }
+  function tooltipLayer(el, g, x, w, ih, dates, margin, html) {
+    let tip = el.querySelector(".tip");
+    if (!tip) { tip = document.createElement("div"); tip.className = "tip"; el.appendChild(tip); }
+    const uniq = [...new Set(dates.map(d => +d))].sort((a, b) => a - b).map(t => new Date(t));
+    const cross = g.append("line").attr("y1", 0).attr("y2", ih).attr("stroke", css("--axis"))
+      .attr("stroke-width", 1).style("display", "none");
+    const dotsG = g.append("g");
+    const hide = () => { tip.style.display = "none"; cross.style("display", "none"); dotsG.selectAll("*").remove(); };
+    g.append("rect").attr("width", w).attr("height", ih).attr("fill", "transparent")
+      .style("cursor", "crosshair")
+      .on("pointermove", (ev) => {
+        const [mx] = d3.pointer(ev);
+        const t = x.invert(mx);
+        const d = uniq[d3.minIndex(uniq, u => Math.abs(u - t))];
+        if (!d) return;
+        const px = x(d);
+        cross.attr("x1", px).attr("x2", px).style("display", null);
+        const { body, points } = html(d);
+        tip.innerHTML = "";
+        tip.appendChild(body);
+        dotsG.selectAll("circle").data(points).join("circle")
+          .attr("cx", px).attr("cy", p => p.y).attr("r", 4.5)
+          .attr("fill", p => p.color).attr("stroke", css("--surface")).attr("stroke-width", 2);
+        tip.style.display = "block";
+        const tw = tip.offsetWidth, cw = el.clientWidth;
+        let left = margin.l + px + 12;
+        if (left + tw > cw) left = margin.l + px - tw - 12;
+        tip.style.left = Math.max(0, left) + "px";
+        tip.style.top = (margin.t + 4) + "px";
+      })
+      .on("pointerleave", hide);
+  }
+  function tipBody(dateText, rows) {
+    // rows: [{color, label, value}] - szövegként építve (textContent), nem innerHTML-lel
+    const box = document.createElement("div");
+    const d = document.createElement("div"); d.className = "d"; d.textContent = dateText; box.appendChild(d);
+    for (const r of rows) {
+      const row = document.createElement("div"); row.className = "row";
+      const l = document.createElement("span");
+      if (r.color) { const i = document.createElement("i"); i.style.background = r.color; l.appendChild(i); }
+      l.appendChild(document.createTextNode(r.label));
+      const b = document.createElement("b"); b.textContent = r.value;
+      row.append(l, b); box.appendChild(row);
+    }
+    return box;
+  }
+
+  // ---------- összesített index ----------
+  function renderIndex() {
+    const el = document.getElementById("index-chart");
+    const ids = state.selected.filter(id => state.slots.has(id));
+    const leg = d3.select("#index-legend"); leg.selectAll("*").remove();
+    const note = document.getElementById("index-note");
+    d3.select(el).selectAll("*").remove();
+    if (!ids.length) {
+      d3.select(el).append("div").attr("class", "empty").text("Kapcsolj be legalább egy kategóriát.");
+      note.textContent = ""; return;
+    }
+    const series = ids.map(id => ({ id, cat: state.cats.find(c => c.id === id), rows: state.byCat.get(id) || [] }))
+      .filter(s => s.rows.length);
+    for (const s of series) {
+      const sp = leg.append("span");
+      sp.append("i").style("color", slotColor(s.id));
+      sp.append("span").text(s.cat.name);
+    }
+    const extra = state.selected.length - ids.length;
+    note.textContent = (extra > 0 ? `Egyszerre legfeljebb ${MAX_LINES} vonal fér az indexre; ${extra} további kategória csak a kártyáján látszik. ` : "")
+      + (state.dates.length < 3 ? "Kevés még az adat: az index néhány nap gyűjtés után lesz beszédes." : "");
+
+    const margin = { t: 10, r: 14, b: 24, l: 44 };
+    const { g, w, ih } = frame(el, 240, margin);
+    const all = series.flatMap(s => s.rows);
+    const dates = all.map(r => r.date);
+    const x = xScaleFor(dates, w);
+    let [lo, hi] = d3.extent([100, ...all.map(r => r.index)]);
+    const pad = Math.max(0.5, (hi - lo) * 0.15);
+    const y = d3.scaleLinear().domain([lo - pad, hi + pad]).nice().range([ih, 0]);
+    axes(g, x, y, w, ih, dates, d => nf1.format(d));
+    g.append("line").attr("x1", 0).attr("x2", w).attr("y1", y(100)).attr("y2", y(100))
+      .attr("stroke", css("--axis")).attr("stroke-dasharray", "3 3");
+    const line = d3.line().x(r => x(r.date)).y(r => y(r.index));
+    for (const s of series) {
+      const c = slotColor(s.id);
+      g.append("path").datum(s.rows).attr("fill", "none").attr("stroke", c).attr("stroke-width", 2)
+        .attr("stroke-linejoin", "round").attr("stroke-linecap", "round").attr("d", line);
+      if (s.rows.length <= 31) g.append("g").selectAll("circle").data(s.rows).join("circle")
+        .attr("cx", r => x(r.date)).attr("cy", r => y(r.index)).attr("r", 4)
+        .attr("fill", c).attr("stroke", css("--surface")).attr("stroke-width", 2);
+    }
+    tooltipLayer(el, g, x, w, ih, dates, margin, (d) => {
+      const rows = [], points = [];
+      for (const s of series) {
+        const r = s.rows.find(r => +r.date === +d); if (!r) continue;
+        const c = slotColor(s.id);
+        rows.push({ color: c, label: s.cat.name, value: nf2.format(r.index) });
+        points.push({ y: y(r.index), color: c });
+      }
+      rows.sort((a, b) => parseFloat(b.value.replace(",", ".")) - parseFloat(a.value.replace(",", ".")));
+      return { body: tipBody(fmtDate(d), rows), points };
+    });
+  }
+
+  // ---------- kategóriakártyák ----------
+  function renderCards() {
+    const root = d3.select("#cards"); root.selectAll("*").remove();
+    if (!state.selected.length) {
+      root.append("div").attr("class", "empty").text("Nincs bekapcsolt kategória. Válassz fent a listából, vagy kattints az „Alapkészlet” gombra.");
+      return;
+    }
+    for (const id of state.selected) {
+      const cat = state.cats.find(c => c.id === id);
+      const rows = state.byCat.get(id) || [];
+      const card = root.append("article").attr("class", "card").attr("id", `cat-${id}`);
+      card.append("button").attr("class", "close").attr("type", "button")
+        .attr("aria-label", `${cat.name} grafikon kikapcsolása`).attr("title", "Kikapcsolás").text("×")
+        .on("click", () => toggle(id, false));
+      const head = card.append("div").attr("class", "card-head");
+      head.append("span").attr("class", "swatch").style("background", slotColor(id));
+      const ht = head.append("div");
+      ht.append("h3").text(cat.name);
+      ht.append("div").attr("class", "top").text(cat.top);
+      if (!rows.length) { card.append("div").attr("class", "empty").text("Ehhez a kategóriához nincs adat."); continue; }
+
+      const last = rows[rows.length - 1], prev = rows.length > 1 ? rows[rows.length - 2] : null;
+      const unit = unitLabel(last.unit);
+      const hero = card.append("div").attr("class", "hero");
+      hero.append("span").attr("class", "val").text(money(last.median));
+      hero.append("span").attr("class", "unit").text(`${unit} medián`);
+      if (prev) {
+        const ch = (last.median / prev.median - 1) * 100;
+        const cls = Math.abs(ch) < 0.05 ? "flat" : ch > 0 ? "up" : "down";
+        const arrow = cls === "flat" ? "→" : ch > 0 ? "▲" : "▼";
+        hero.append("span").attr("class", `delta ${cls}`)
+          .text(`${arrow} ${ch > 0 ? "+" : ""}${nf1.format(ch)}% előző naphoz`);
+      }
+      const meta = card.append("div").attr("class", "meta");
+      meta.append("span").text("Legolcsóbb: ");
+      meta.append("b").text(`${money(last.min)} ${unit}`);
+      meta.append("span").text(` (${last.cheapest_chain}) · ${last.products} termék · index ${nf2.format(last.index)}`);
+
+      const legend = card.append("div").attr("class", "legend");
+      const c = slotColor(id);
+      const l1 = legend.append("span"); l1.append("i").style("color", c); l1.append("span").text("medián");
+      const l2 = legend.append("span"); l2.append("i").attr("class", "band").style("background", c).style("opacity", .22); l2.append("span").text("P25–P75 sáv");
+      const l3 = legend.append("span"); l3.append("i").attr("class", "dash").style("color", c); l3.append("span").text("legolcsóbb");
+
+      const chartEl = card.append("div").attr("class", "chart").node();
+      chartEl.__draw = () => drawCategoryChart(chartEl, rows, c, unit);
+      chartEl.__draw();
+
+      const ch = (state.chains.get(id) || []).filter(r => +r.date === +last.date).sort((a, b) => a.min - b.min);
+      if (ch.length) {
+        const p = card.append("div").attr("class", "chains");
+        p.append("span").text("Láncok ma (legolcsóbb): ");
+        ch.forEach((r, i) => {
+          if (i) p.append("span").text(" · ");
+          p.append("b").text(r.chain);
+          p.append("span").text(` ${money(r.min)}`);
+        });
+      }
+
+      const det = card.append("details").attr("class", "tbl");
+      det.append("summary").text("Táblázat");
+      const tbl = det.append("div").attr("class", "tblwrap").append("table");
+      const cols = [["Nap", r => fmtShort(r.date)], ["Medián", r => money(r.median)], ["P25", r => money(r.p25)],
+        ["P75", r => money(r.p75)], ["Legolcsóbb", r => money(r.min)], ["Index", r => nf2.format(r.index)],
+        ["Termék", r => r.products]];
+      tbl.append("thead").append("tr").selectAll("th").data(cols).join("th").text(d => d[0]);
+      tbl.append("tbody").selectAll("tr").data([...rows].reverse()).join("tr")
+        .selectAll("td").data(r => cols.map(cc => cc[1](r))).join("td").text(d => d);
+    }
+  }
+
+  function drawCategoryChart(el, rows, color, unit) {
+    const margin = { t: 8, r: 12, b: 24, l: 46 };
+    const { g, w, ih, svg } = frame(el, 190, margin);
+    svg.attr("aria-label", `Medián, P25–P75 és legolcsóbb egységár, ${unit}`);
+    const dates = rows.map(r => r.date);
+    const x = xScaleFor(dates, w);
+    const lo = d3.min(rows, r => r.min), hi = d3.max(rows, r => r.p75);
+    const pad = Math.max(1, (hi - lo) * 0.08);
+    const y = d3.scaleLinear().domain([Math.max(0, lo - pad), hi + pad]).nice().range([ih, 0]);
+    axes(g, x, y, w, ih, dates, d => money(d));
+    const one = rows.length === 1;
+    if (!one) {
+      g.append("path").datum(rows).attr("fill", color).attr("fill-opacity", 0.16)
+        .attr("d", d3.area().x(r => x(r.date)).y0(r => y(r.p25)).y1(r => y(r.p75)));
+    } else {
+      const r = rows[0];
+      g.append("rect").attr("x", x(r.date) - 10).attr("width", 20).attr("y", y(r.p75))
+        .attr("height", Math.max(1, y(r.p25) - y(r.p75))).attr("rx", 4).attr("fill", color).attr("fill-opacity", 0.16);
+    }
+    g.append("path").datum(rows).attr("fill", "none").attr("stroke", color).attr("stroke-width", 2)
+      .attr("stroke-dasharray", "4 4").attr("d", d3.line().x(r => x(r.date)).y(r => y(r.min)));
+    g.append("path").datum(rows).attr("fill", "none").attr("stroke", color).attr("stroke-width", 2)
+      .attr("stroke-linejoin", "round").attr("d", d3.line().x(r => x(r.date)).y(r => y(r.median)));
+    if (rows.length <= 31) g.append("g").selectAll("circle").data(rows).join("circle")
+      .attr("cx", r => x(r.date)).attr("cy", r => y(r.median)).attr("r", 4)
+      .attr("fill", color).attr("stroke", css("--surface")).attr("stroke-width", 2);
+    tooltipLayer(el, g, x, w, ih, dates, margin, (d) => {
+      const r = rows.find(r => +r.date === +d);
+      return {
+        body: tipBody(fmtDate(d), [
+          { label: "Medián", value: `${money(r.median)} ${unit}` },
+          { label: "P25 – P75", value: `${money(r.p25)} – ${money(r.p75)}` },
+          { label: `Legolcsóbb (${r.cheapest_chain})`, value: `${money(r.min)} ${unit}` },
+          { label: "Termékek / ajánlatok", value: `${r.products} / ${r.offers}` },
+          { label: "Index", value: nf2.format(r.index) },
+        ]),
+        points: [{ y: y(r.median), color }, { y: y(r.min), color }],
+      };
+    });
+  }
+
+  function renderAll() { renderPicker(); renderIndex(); renderCards(); }
+
+  // Átméretezésnél és sötét/világos váltásnál újrarajzol
+  let rt;
+  const redraw = () => { clearTimeout(rt); rt = setTimeout(() => {
+    renderIndex();
+    document.querySelectorAll(".card .chart").forEach(el => el.__draw && el.__draw());
+  }, 120); };
+  window.addEventListener("resize", redraw);
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
+
+  // ---------- betöltés ----------
+  Promise.all([
+    loadCsv("data/stats/category_daily.csv"),
+    loadCsv("data/stats/chain_daily.csv"),
+    loadCsv("data/categories.csv").catch(() => []),
+  ]).then(([cat, chain, cats]) => {
+    const parseDate = d3.timeParse("%Y-%m-%d");
+    const num = (v) => v === "" || v == null ? null : +v;
+    const topOf = new Map(cats.map(c => [+c.id, c.top]));
+    const rows = cat.map(r => ({
+      date: parseDate(r.date), id: +r.category_id, name: r.category, unit: r.unit,
+      products: +r.products, offers: +r.offers, min: num(r.min), p25: num(r.p25), median: num(r.median),
+      p75: num(r.p75), max: num(r.max), mean: num(r.mean), cheapest_chain: r.cheapest_chain,
+      index: num(r.index), change: num(r.change_pct),
+    })).filter(r => r.date && r.median != null);
+    for (const [id, rs] of d3.group(rows, r => r.id)) state.byCat.set(id, rs.sort((a, b) => a.date - b.date));
+    for (const [id, rs] of d3.group(chain, r => +r.category_id))
+      state.chains.set(id, rs.map(r => ({ date: parseDate(r.date), chain: r.chain, min: +r.min, median: +r.median })));
+    // A kategóriák sorrendje a categories.csv szerint (főkategóriánként), név a legfrissebb sorból
+    const order = cats.length ? cats.map(c => +c.id) : [...state.byCat.keys()].sort((a, b) => a - b);
+    state.cats = order.filter(id => state.byCat.has(id)).map(id => {
+      const rs = state.byCat.get(id);
+      return { id, name: rs[rs.length - 1].name, top: topOf.get(id) || "Egyéb" };
+    });
+    state.dates = [...new Set(rows.map(r => +r.date))].sort((a, b) => a - b).map(t => new Date(t));
+    const lastD = state.dates[state.dates.length - 1];
+    document.getElementById("sub").textContent =
+      `Utolsó adat: ${fmtDate(lastD)} · ${state.dates.length} nap · ${state.cats.length} kategória`;
+    state.selected = initialSelection();
+    assignSlots();
+    document.getElementById("status").remove();
+    document.getElementById("app").hidden = false;
+    d3.select("#q").on("input", (ev) => { state.query = ev.target.value; renderPicker(); });
+    d3.select("#btn-default").on("click", () => {
+      const known = new Set(state.cats.map(c => c.id));
+      state.selected = DEFAULT_IDS.filter(id => known.has(id)); state.slots.clear();
+      assignSlots(); saveSelection(); renderAll();
+    });
+    d3.select("#btn-none").on("click", () => { state.selected = []; assignSlots(); saveSelection(); renderAll(); });
+    renderAll();
+  }).catch((e) => {
+    document.getElementById("status").textContent = "Nem sikerült betölteni az adatokat: " + e.message;
+    document.getElementById("sub").textContent = "";
+  });
+})();
+</script>
+</body>
+</html>

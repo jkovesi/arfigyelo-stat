@@ -35,6 +35,12 @@ Az „effektív ár” a normál és az akciós egységár közül a kisebb. A t
 
 Ha egy futás elbukik, a GitHub alapból e-mailt küld róla.
 
+## Grafikonos nézet
+
+Az `index.html` egy böngészős app, ami a `data/stats/` fájlokból rajzol: árindex az összes kiválasztott kategóriára, és kategóriánként egy kártya (medián, P25–P75 sáv, legolcsóbb ár, láncok, táblázat). A kategóriák ki-be kapcsolhatók, a választást a link is tartalmazza.
+
+GitHub Pages-en fut: **Settings → Pages → Source: Deploy from a branch → main / (root)**. Címe: `https://jkovesi.github.io/arfigyelo-stat/`. Mindig a repó legfrissebb adatait olvassa, így a napi gyűjtés után magától frissül.
+
 ## Helyi futtatás
 
 ```bash
