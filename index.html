@@ -118,9 +118,16 @@
   #changes.show { display: block; }
   .changes-sum { margin: 0 0 10px; }
   .changes-sum .up { color: var(--up); font-weight: 600; } .changes-sum .down { color: var(--down); font-weight: 600; }
-  .mover { display: inline-flex; gap: 6px; align-items: baseline; padding: 4px 10px; margin: 0 6px 6px 0;
-           border-radius: 999px; border: 1px solid var(--border); background: var(--plane); cursor: pointer; font-size: 13px; }
-  .mover b { font-variant-numeric: tabular-nums; }
+  .movers { display: grid; gap: 12px 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+  .movers h3 { font-size: 13.5px; margin: 0 0 6px; font-weight: 650; }
+  .movers h3.up { color: var(--up); } .movers h3.down { color: var(--down); }
+  .movers ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--grid); }
+  .mover { display: flex; width: 100%; gap: 12px; justify-content: space-between; align-items: baseline;
+           padding: 5px 4px; border: none; border-bottom: 1px solid var(--grid); border-radius: 0;
+           background: transparent; cursor: pointer; font-size: 13px; text-align: left; }
+  .mover:hover { background: var(--plane); }
+  .mover b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .movers .none { color: var(--ink-2); font-size: 13px; padding: 6px 4px; }
   .mover.up b { color: var(--up); } .mover.down b { color: var(--down); }
   .card.flash { outline: 2px solid var(--accent); outline-offset: 2px; }
   .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex: none; }
@@ -158,7 +165,7 @@
         <button id="btn-back" type="button">Vissza a saját válogatásomhoz</button>
       </div>
       <p class="hint changes-sum" id="changes-sum"></p>
-      <div id="movers"></div>
+      <div id="movers" class="movers"></div>
     </section>
 
     <section class="panel" id="index-panel">
@@ -608,8 +615,22 @@
       sum.append("span").text(". Kattints egy kategóriára, hogy a grafikonjához ugorj.");
     }
     const movers = d3.select("#movers"); movers.selectAll("*").remove();
-    for (const x of ch) {
-      const b = movers.append("button").attr("type", "button")
+    if (!ch.length) return;
+    const lists = [
+      { cls: "up", title: `▲ Drágult (${up})`, items: ch.filter(x => x.change > 0), empty: "Ma semmi nem drágult." },
+      { cls: "down", title: `▼ Olcsóbb lett (${down})`, items: ch.filter(x => x.change < 0), empty: "Ma semmi nem lett olcsóbb." },
+    ];
+    for (const L of lists) {
+      const col = movers.append("div");
+      col.append("h3").attr("class", L.cls).text(L.title);
+      if (!L.items.length) { col.append("div").attr("class", "none").text(L.empty); continue; }
+      const ol = col.append("ol");
+      for (const x of L.items) addMover(ol.append("li"), x);
+    }
+  }
+  function addMover(li, x) {
+    {
+      const b = li.append("button").attr("type", "button")
         .attr("class", "mover " + (x.change > 0 ? "up" : "down"))
         .on("click", () => {
           const card = document.getElementById(`cat-${x.cat.id}`);
@@ -618,7 +639,7 @@
           card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 1400);
         });
       b.append("span").text(x.cat.name);
-      b.append("b").text(`${x.change > 0 ? "▲" : "▼"} ${pct(x.change)}`);
+      b.append("b").text(pct(x.change));
     }
   }
 
