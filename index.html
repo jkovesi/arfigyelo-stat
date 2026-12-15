@@ -111,6 +111,11 @@
   .tip .row i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
   .tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; }
   .empty { color: var(--ink-2); padding: 24px 4px; text-align: center; }
+  .panel-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-start; justify-content: space-between; }
+  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex: none; }
+  .seg button { border: none; border-radius: 0; background: var(--plane); padding: 5px 11px; font-size: 13px; }
+  .seg button + button { border-left: 1px solid var(--border); }
+  .seg button.on { background: var(--accent); color: #fff; }
   .status { color: var(--ink-2); padding: 40px 0; text-align: center; }
   .note { color: var(--ink-2); font-size: 12px; margin-top: 4px; }
   footer { color: var(--ink-2); font-size: 12px; margin-top: 24px; }
@@ -136,8 +141,14 @@
     </section>
 
     <section class="panel" id="index-panel">
-      <h2>Árindex (100 = a kategória első napja)</h2>
-      <p class="hint">Csak a két egymást követő napon is kapható termékek árváltozását méri, így egy termék kivezetése vagy megjelenése nem torzítja.</p>
+      <div class="panel-head">
+        <h2 id="index-title">Napi árváltozás</h2>
+        <div class="seg" role="group" aria-label="Nézet">
+          <button type="button" data-mode="change">Napi változás %</button>
+          <button type="button" data-mode="index">Halmozott index</button>
+        </div>
+      </div>
+      <p class="hint" id="index-hint"></p>
       <div class="legend" id="index-legend"></div>
       <div class="chart" id="index-chart"></div>
       <p class="note" id="index-note"></p>
@@ -163,9 +174,10 @@
   const SOURCES = ["", "https://raw.githubusercontent.com/jkovesi/arfigyelo-stat/main/"];
   const DEFAULT_IDS = [3, 46, 14, 18, 12, 51];
   const STORE_KEY = "arfigyelo-stat:selected";
+  const MODE_KEY = "arfigyelo-stat:mode";
   const MAX_LINES = 8;
 
-  const state = { cats: [], byCat: new Map(), chains: new Map(), dates: [], selected: [], slots: new Map(), query: "", openGroups: new Set() };
+  const state = { cats: [], byCat: new Map(), chains: new Map(), dates: [], selected: [], slots: new Map(), query: "", openGroups: new Set(), mode: "change" };
 
   const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   const slotColor = (id) => { const s = state.slots.get(id); return css(s ? `--s${s}` : "--s0"); };
@@ -175,6 +187,17 @@
   const nf1 = new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 1 });
   const nf2 = new Intl.NumberFormat("hu-HU", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const money = (v) => v == null || isNaN(v) ? "–" : (v < 100 ? nf1 : nf0).format(v);
+  const pct = (v) => {
+    if (v == null || isNaN(v)) return "–";
+    const r = Math.round(v * 10) / 10;           // 1 tizedesre kerekítve: nincs "−0,0%"
+    return r === 0 ? "0,0%" : `${r > 0 ? "+" : "−"}${nf2.format(Math.abs(r))}%`;
+  };
+  const MODES = {
+    change: { title: "Napi árváltozás", field: "change", fmt: pct, ref: 0,
+      hint: "Minden pont azt mutatja, hány százalékkal változtak az árak az előző naphoz képest. Csak a mindkét napon kapható termékeket veti össze (termékenként, láncon belül), így egy termék kivezetése vagy megjelenése nem torzítja." },
+    index: { title: "Halmozott árindex (100 = a kategória első napja)", field: "index", fmt: (v) => nf2.format(v), ref: 100,
+      hint: "A napi változások összeszorozva: 102 azt jelenti, hogy az első nap óta összesen 2%-kal drágult a kategória." },
+  };
   const unitLabel = (u) => ({ l: "Ft/l", kg: "Ft/kg", db: "Ft/db", g: "Ft/g", m: "Ft/m", ml: "Ft/ml" }[u] || "Ft/egység");
 
   async function loadCsv(path) {
@@ -329,8 +352,13 @@
     return box;
   }
 
-  // ---------- összesített index ----------
+  // ---------- összesített grafikon (napi változás / halmozott index) ----------
   function renderIndex() {
+    const M = MODES[state.mode];
+    document.getElementById("index-title").textContent = M.title;
+    document.getElementById("index-hint").textContent = M.hint;
+    d3.selectAll(".seg button").classed("on", function () { return this.dataset.mode === state.mode; })
+      .attr("aria-pressed", function () { return this.dataset.mode === state.mode; });
     const el = document.getElementById("index-chart");
     const ids = state.selected.filter(id => state.slots.has(id));
     const leg = d3.select("#index-legend"); leg.selectAll("*").remove();
@@ -340,7 +368,9 @@
       d3.select(el).append("div").attr("class", "empty").text("Kapcsolj be legalább egy kategóriát.");
       note.textContent = ""; return;
     }
-    const series = ids.map(id => ({ id, cat: state.cats.find(c => c.id === id), rows: state.byCat.get(id) || [] }))
+    const val = (r) => r[M.field];
+    const series = ids.map(id => ({ id, cat: state.cats.find(c => c.id === id),
+        rows: (state.byCat.get(id) || []).filter(r => val(r) != null) }))
       .filter(s => s.rows.length);
     for (const s of series) {
       const sp = leg.append("span");
@@ -348,39 +378,44 @@
       sp.append("span").text(s.cat.name);
     }
     const extra = state.selected.length - ids.length;
-    note.textContent = (extra > 0 ? `Egyszerre legfeljebb ${MAX_LINES} vonal fér az indexre; ${extra} további kategória csak a kártyáján látszik. ` : "")
-      + (state.dates.length < 3 ? "Kevés még az adat: az index néhány nap gyűjtés után lesz beszédes." : "");
+    const fewDays = state.dates.length < 3;
+    note.textContent = (extra > 0 ? `Egyszerre legfeljebb ${MAX_LINES} vonal fér ide; ${extra} további kategória csak a kártyáján látszik. ` : "")
+      + (fewDays ? (state.mode === "change" ? "Az első napnak nincs előzménye, ezért a változás a második naptól látszik. " : "") + "Néhány nap gyűjtés után lesz beszédes." : "");
+    if (!series.length) {
+      d3.select(el).append("div").attr("class", "empty").text("Még nincs két egymást követő nap adata."); return;
+    }
 
-    const margin = { t: 10, r: 14, b: 24, l: 44 };
+    const margin = { t: 10, r: 14, b: 24, l: 50 };
     const { g, w, ih } = frame(el, 240, margin);
     const all = series.flatMap(s => s.rows);
     const dates = all.map(r => r.date);
     const x = xScaleFor(dates, w);
-    let [lo, hi] = d3.extent([100, ...all.map(r => r.index)]);
-    const pad = Math.max(0.5, (hi - lo) * 0.15);
+    let [lo, hi] = d3.extent([M.ref, ...all.map(val)]);
+    if (state.mode === "change") { const m = Math.max(Math.abs(lo), Math.abs(hi), 0.5); lo = -m; hi = m; }
+    const pad = Math.max(0.25, (hi - lo) * 0.12);
     const y = d3.scaleLinear().domain([lo - pad, hi + pad]).nice().range([ih, 0]);
-    axes(g, x, y, w, ih, dates, d => nf1.format(d));
-    g.append("line").attr("x1", 0).attr("x2", w).attr("y1", y(100)).attr("y2", y(100))
-      .attr("stroke", css("--axis")).attr("stroke-dasharray", "3 3");
-    const line = d3.line().x(r => x(r.date)).y(r => y(r.index));
+    axes(g, x, y, w, ih, dates, state.mode === "change" ? pct : (d => nf1.format(d)));
+    g.append("line").attr("x1", 0).attr("x2", w).attr("y1", y(M.ref)).attr("y2", y(M.ref))
+      .attr("stroke", css("--axis")).attr("stroke-width", state.mode === "change" ? 1.5 : 1)
+      .attr("stroke-dasharray", state.mode === "change" ? null : "3 3");
+    const line = d3.line().x(r => x(r.date)).y(r => y(val(r)));
     for (const s of series) {
       const c = slotColor(s.id);
       g.append("path").datum(s.rows).attr("fill", "none").attr("stroke", c).attr("stroke-width", 2)
         .attr("stroke-linejoin", "round").attr("stroke-linecap", "round").attr("d", line);
       if (s.rows.length <= 31) g.append("g").selectAll("circle").data(s.rows).join("circle")
-        .attr("cx", r => x(r.date)).attr("cy", r => y(r.index)).attr("r", 4)
+        .attr("cx", r => x(r.date)).attr("cy", r => y(val(r))).attr("r", 4)
         .attr("fill", c).attr("stroke", css("--surface")).attr("stroke-width", 2);
     }
     tooltipLayer(el, g, x, w, ih, dates, margin, (d) => {
-      const rows = [], points = [];
+      const items = [];
       for (const s of series) {
         const r = s.rows.find(r => +r.date === +d); if (!r) continue;
-        const c = slotColor(s.id);
-        rows.push({ color: c, label: s.cat.name, value: nf2.format(r.index) });
-        points.push({ y: y(r.index), color: c });
+        items.push({ v: val(r), color: slotColor(s.id), label: s.cat.name });
       }
-      rows.sort((a, b) => parseFloat(b.value.replace(",", ".")) - parseFloat(a.value.replace(",", ".")));
-      return { body: tipBody(fmtDate(d), rows), points };
+      items.sort((a, b) => b.v - a.v);
+      return { body: tipBody(fmtDate(d), items.map(i => ({ color: i.color, label: i.label, value: M.fmt(i.v) }))),
+               points: items.map(i => ({ y: y(i.v), color: i.color })) };
     });
   }
 
@@ -410,17 +445,18 @@
       const hero = card.append("div").attr("class", "hero");
       hero.append("span").attr("class", "val").text(money(last.median));
       hero.append("span").attr("class", "unit").text(`${unit} medián`);
-      if (prev) {
-        const ch = (last.median / prev.median - 1) * 100;
+      if (prev && last.change != null) {
+        const ch = last.change;
         const cls = Math.abs(ch) < 0.05 ? "flat" : ch > 0 ? "up" : "down";
         const arrow = cls === "flat" ? "→" : ch > 0 ? "▲" : "▼";
         hero.append("span").attr("class", `delta ${cls}`)
-          .text(`${arrow} ${ch > 0 ? "+" : ""}${nf1.format(ch)}% előző naphoz`);
+          .attr("title", "Az azonos termékek átlagos árváltozása az előző naphoz képest")
+          .text(`${arrow} ${pct(ch)} előző naphoz`);
       }
       const meta = card.append("div").attr("class", "meta");
       meta.append("span").text("Legolcsóbb: ");
       meta.append("b").text(`${money(last.min)} ${unit}`);
-      meta.append("span").text(` (${last.cheapest_chain}) · ${last.products} termék · index ${nf2.format(last.index)}`);
+      meta.append("span").text(` (${last.cheapest_chain}) · ${last.products} termék · első nap óta ${pct(last.index - 100)}`);
 
       const legend = card.append("div").attr("class", "legend");
       const c = slotColor(id);
@@ -446,9 +482,9 @@
       const det = card.append("details").attr("class", "tbl");
       det.append("summary").text("Táblázat");
       const tbl = det.append("div").attr("class", "tblwrap").append("table");
-      const cols = [["Nap", r => fmtShort(r.date)], ["Medián", r => money(r.median)], ["P25", r => money(r.p25)],
-        ["P75", r => money(r.p75)], ["Legolcsóbb", r => money(r.min)], ["Index", r => nf2.format(r.index)],
-        ["Termék", r => r.products]];
+      const cols = [["Nap", r => fmtShort(r.date)], ["Változás", r => pct(r.change)], ["Medián", r => money(r.median)],
+        ["Medián vált.", r => pct(r.medianChange)], ["P25", r => money(r.p25)], ["P75", r => money(r.p75)],
+        ["Legolcsóbb", r => money(r.min)], ["Termék", r => r.products]];
       tbl.append("thead").append("tr").selectAll("th").data(cols).join("th").text(d => d[0]);
       tbl.append("tbody").selectAll("tr").data([...rows].reverse()).join("tr")
         .selectAll("td").data(r => cols.map(cc => cc[1](r))).join("td").text(d => d);
@@ -488,8 +524,9 @@
           { label: "Medián", value: `${money(r.median)} ${unit}` },
           { label: "P25 – P75", value: `${money(r.p25)} – ${money(r.p75)}` },
           { label: `Legolcsóbb (${r.cheapest_chain})`, value: `${money(r.min)} ${unit}` },
+          { label: "Árváltozás előző naphoz", value: pct(r.change) },
+          { label: "Medián változása", value: pct(r.medianChange) },
           { label: "Termékek / ajánlatok", value: `${r.products} / ${r.offers}` },
-          { label: "Index", value: nf2.format(r.index) },
         ]),
         points: [{ y: y(r.median), color }, { y: y(r.min), color }],
       };
@@ -522,7 +559,11 @@
       p75: num(r.p75), max: num(r.max), mean: num(r.mean), cheapest_chain: r.cheapest_chain,
       index: num(r.index), change: num(r.change_pct),
     })).filter(r => r.date && r.median != null);
-    for (const [id, rs] of d3.group(rows, r => r.id)) state.byCat.set(id, rs.sort((a, b) => a.date - b.date));
+    for (const [id, rs] of d3.group(rows, r => r.id)) {
+      rs.sort((a, b) => a.date - b.date);
+      rs.forEach((r, i) => { r.medianChange = i ? (r.median / rs[i - 1].median - 1) * 100 : null; });
+      state.byCat.set(id, rs);
+    }
     for (const [id, rs] of d3.group(chain, r => +r.category_id))
       state.chains.set(id, rs.map(r => ({ date: parseDate(r.date), chain: r.chain, min: +r.min, median: +r.median })));
     // A kategóriák sorrendje a categories.csv szerint (főkategóriánként), név a legfrissebb sorból
@@ -536,6 +577,12 @@
     document.getElementById("sub").textContent =
       `Utolsó adat: ${fmtDate(lastD)} · ${state.dates.length} nap · ${state.cats.length} kategória`;
     state.selected = initialSelection();
+    try { const m = localStorage.getItem(MODE_KEY); if (MODES[m]) state.mode = m; } catch (e) { /* nem baj */ }
+    d3.selectAll(".seg button").on("click", function () {
+      state.mode = this.dataset.mode;
+      try { localStorage.setItem(MODE_KEY, state.mode); } catch (e) { /* nem baj */ }
+      renderIndex();
+    });
     assignSlots();
     document.getElementById("status").remove();
     document.getElementById("app").hidden = false;
