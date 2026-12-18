@@ -418,7 +418,9 @@ ean,name,unit,packaging,category_id,first_seen
 2167650000007,Auchan Kedvenc sertés darált hús maximum 30% zsírtartalommal Ft/kg családi,kg,1,85,2026-12-14
 2168030000006,Gazdától az Asztalig Friss Sertés Comb csont nélkül Húspultban kapható Ft/kg,kg,1,15,2026-12-14
 2168080000001,"Sertés Comb bőrös, darabolt, csomagolt Ft/kg",kg,1,15,2026-12-14
+2168110000001,Gazdától az Asztalig Friss Sertés Karaj csont nélkül Húspultban kapható Ft/kg,kg,1,16,2026-12-18
 2168360000004,Gazdától az Asztalig Friss Sertés Oldalas Húspultban kapható Ft/kg,kg,1,118,2026-12-14
+2168630000000,Gazdától az Asztalig Friss Sertés Tarja csontos Húspultban kapható Ft/kg,kg,1,119,2026-12-18
 2168760000000,"Bons Mayennais Brie zsíros, fehér nemespenésszel érő lágy sajt 1 kg",kg,1,112,2026-12-14
 2169650000001,"Auchan Kedvenc Sertés Comb csont nélkül, darabolt, védőgázas csomagolásban 1 kg felett",kg,1,15,2026-12-14
 2169710000002,"Auchan Kedvenc Sertés Karaj csont nélkül, darabolt, védőgázas csomagolásban Ft/kg",kg,1,16,2026-12-14
@@ -444,6 +446,7 @@ ean,name,unit,packaging,category_id,first_seen
 2176340000005,Prémium friss csirkecomb egész védőgázas csomagolásban Ft/kg,kg,1,19,2026-12-14
 2176890000005,Ammerländer edami sajt 40% Ft/kg,kg,1,110,2026-12-14
 2176920000005,Ammerländer gouda sajt 48% Ft/kg,kg,1,109,2026-12-14
+2179120000004,Jérce Ft/kg,kg,1,17,2026-12-18
 2182030000002,Piros burgonya Ft/kg,kg,1,41,2026-12-14
 2182050000006,Étkezési paprika Ft/kg,kg,1,35,2026-12-14
 2182180000006,Kelkáposzta Ft/kg,kg,1,44,2026-12-14
@@ -1188,7 +1191,7 @@ ean,name,unit,packaging,category_id,first_seen
 3574661604770,Carefree Plus Large tisztasági betét friss illattal 36 db,db,36,159,2026-12-14
 3574661606026,PENATEN ÁPOLÓ KRÉM ARC&TEST 100ML ÁR,l,0.1,149,2026-12-14
 3574661606033,PENATEN ULT.SENS.ÁPOLÓ KRÉM ARCRA+TESTRE100ml,l,0.1,149,2026-12-14
-3574661613536,o.b. ExtraProtect Normal tampon 56 db,db,56,160,2026-12-14
+3574661613536,o.b Extra Protect Normal - 56 db,db,56,160,2026-12-14
 3574661613680,o.b. ExtraProtect Super tampon 42 db,db,42,160,2026-12-14
 3574661618906,Le Petit Marseillais bio tanúsított vadrózsa tusfürdő 250 ml,l,0.25,143,2026-12-14
 3574661619149,o.b. ORGANIC NORMAL 16DB,db,16,160,2026-12-14
@@ -1265,7 +1268,7 @@ ean,name,unit,packaging,category_id,first_seen
 3574669908078,Johnson's babaápoló 300 ml,l,0.3,150,2026-12-14
 3574669908290,JOHNSON'S® Pure Protect 2 az 1-ben fürdető és tusfürdő gyermekeknek 500 ml,l,0.5,144,2026-12-14
 3574669908429,JOHNSON'S® 2 az 1-ben buborékos fürdető és tusfürdő gyermekeknek 500 ml,l,0.5,144,2026-12-14
-3574669908955,Johnson's babakrémtusfürdő 500 ml,l,0.5,144,2026-12-14
+3574669908955,Johnson's babakrémtusfürdő  - 500 ml,l,0.5,144,2026-12-14
 3574669909952,JOHNSON'S® Top-to-Toe® babatusfürdő 500 ml,l,0.5,144,2026-12-14
 3578835504262,Forcapil hajhullás elleni sampon - 200 ml,l,0.2,141,2026-12-14
 3595471024886,MERCEDES BENZ MAN DEO STICK 75 G,kg,0.075,153,2026-12-14
@@ -1441,6 +1444,7 @@ ean,name,unit,packaging,category_id,first_seen
 3596710532940,Auchan Kedvenc Bio fogkrém Coconut 75ml,l,0.075,145,2026-12-14
 3596710534531,Auchan Kedvenc fogkefe classic kemény 1 db,db,1,147,2026-12-14
 3596710536009,Auchan Kedvenc extra nagy hasábburgonya 1 kg,kg,1,60,2026-12-14
+3596710536306,Cosmia testápoló Shea vajjal extra száraz bőrre 250 ml,l,0.25,149,2026-12-18
 3596710537433,Auchan Kedvenc Baby BIO babakrém olíva olajjal 200 ml,l,0.2,150,2026-12-14
 3596710538638,"Auchan Tipp öblítőszer koncentrátum, Frissesség 2 l",l,2,133,2026-12-14
 3596710540761,Auchan Kedvenc sensitiv extra lágy fogkefe 1db,db,1,147,2026-12-14
@@ -1577,6 +1581,7 @@ ean,name,unit,packaging,category_id,first_seen
 3600524284121,L'ORÉAL PARIS ME CARBON PROTECT IZZADÁSG. 150 ml,l,0.15,153,2026-12-14
 3600524284152,L'ORÉAL PA. MEN EXP. IZZADÁSGÁT. FRESH EX. 150 ml,l,0.15,153,2026-12-14
 3600524284183,L'ORÉAL PARIS THERMIC RESIST IZZADÁSG. 150 ml,l,0.15,153,2026-12-14
+3600524310417,LOREAL ME FÉRFI DEOSPRAY BARBER CLUB 150ML,l,0.15,153,2026-12-18
 3600540352392,"Garnier Repairing Care testápoló tej extra száraz bőrre, 400 ml",l,0.4,149,2026-12-14
 3600540519566,Garnier Fructis Color Resist sampon 400 ml,l,0.4,141,2026-12-14
 3600540792396,Garnier Mineral Action Control Heat Sport Stress golyós dezodor 50 ml,l,0.05,151,2026-12-14
@@ -2414,7 +2419,7 @@ ean,name,unit,packaging,category_id,first_seen
 4008233181707,KNEIPP TESTÁPOLÓ TEJ LIGETSZÉPE+10%KARB 200ML,l,0.2,149,2026-12-14
 4008233183619,KNEIPP AROMA TUSFÜRDO BOLDOGSÁG 200ML,l,0.2,143,2026-12-14
 4008233183862,KNEIPP TESTÁPOLÓ WINTERZAUBER 200ML*AK,l,0.2,149,2026-12-14
-4008233184135,"Krémtusfürdő Winterzauber, 200 ml",l,0.2,143,2026-12-14
+4008233184135,KNEIPP TUSFÜRDO CREME WINTERZAUBER 200ML*W,l,0.2,143,2026-12-14
 4008233184852,KNEIPP TUSOLÓHAB WACHGEKÜSST 200ML,l,0.2,143,2026-12-14
 4008233185774,KNEIPP BALZSAMOS TUSFÜRD LIGETSZÉPE 200ML,l,0.2,143,2026-12-14
 4008233187617,KNEIPP VEGÁN TUSFÜRDŐ GOODBYE STRESS 200 ml,l,0.2,143,2026-12-14
@@ -2709,7 +2714,7 @@ ean,name,unit,packaging,category_id,first_seen
 4014500514635,Zott Primo natúr élőflórás joghurt 150 g,kg,0.15,7,2026-12-14
 4014500516103,Zott Jogobella élőflórás joghurt hozzáadott cukor nélkül 150 g,kg,0.15,84,2026-12-14
 4014500516363,Zott Jogobella élőflórás joghurt 400 g,kg,0.4,84,2026-12-14
-4014500517360,Zott lakm gyümölcsj 150g,kg,0.15,84,2026-12-14
+4014500517360,Jogobella laktózm.joghurt 4íz,kg,0.15,84,2026-12-14
 4014500518398,Zott Jogobella joghurt hozzáadott cukor nélkül 150 g,kg,0.15,84,2026-12-14
 4014500518855,Zott lakm gyümölcsj 150g,kg,0.15,84,2026-12-14
 4014500519173,ZOTT PROTEIN PUDING KAKAÓS 200 g,kg,0.2,116,2026-12-14
@@ -2893,6 +2898,7 @@ ean,name,unit,packaging,category_id,first_seen
 4015200037776,WEISSER RIESE MEGAPERLS VOLLWASCHM. 17WL 1020G,kg,1.02,130,2026-12-14
 4015200037882,"SOMAT ALL IN 1 EXTRA 58 TABS 962,8 G",kg,0.963,132,2026-12-14
 4015200038315,"SOMAT ALL-IN-1 EXTRA TABS 26 STK 431,6 G",kg,0.432,132,2026-12-14
+4015200038445,PERSIL 4IN1 MOSÓKAPSZ UNIVERSAL 16M 264G,kg,0.264,132,2026-12-18
 4015200038544,SOMAT ALLIN1 EXTRA CITROM 58 TABL. 870G,kg,0.87,135,2026-12-14
 4015200038797,PERWOLL TEXTILÖBL. RENE 7 AMBER GLOW 39M 780ML,l,0.78,133,2026-12-14
 4015200038810,PERWOLL TEXTILÖBL. RENE 7 FLORAL ELIX 39M 780ML,l,0.78,133,2026-12-14
@@ -2945,7 +2951,7 @@ ean,name,unit,packaging,category_id,first_seen
 4015537003277,HAMMERMÜHLE BIO GLUT.M. ÖT-MAGOS KENYÉR 275G,kg,0.065,79,2026-12-14
 4015537003550,HAMMERMÜHLE BIO GLUT.M. ÖT-MAGOS KENYÉR 275G,kg,0.12,79,2026-12-14
 4015600860332,"Deo spray Bear Glove, 150 ml",l,0.15,153,2026-12-14
-4015600862640,Old spice stift 50ml,l,0.05,152,2026-12-14
+4015600862640,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 4015953526374,TUSFÜRDŐ FIGURA 60 ml,l,0.06,143,2026-12-14
 4015953555930,DG FOR MAN KANNÁBAN 200ML TUSFÜRDŐ,l,0.2,143,2026-12-14
 4015953580550,MINI-TUSFÜRDŐ MACI SZÍV TÖBBFÉLE 55 ML,l,0.055,143,2026-12-14
@@ -3001,6 +3007,7 @@ ean,name,unit,packaging,category_id,first_seen
 4015953751332,'DG FIGUR BARBIE DUSCHGEL 400ML,l,0.4,143,2026-12-14
 4015953751684,"GS JUST FOR YOU IN HERZ DG 100ML, BL 100ML",db,1,143,2026-12-14
 4015953751868,"T.FÜRDO BLOSSOM MINI 50ML, SORT.",l,0.05,143,2026-12-14
+4015953757839,SEIFENSPENDER DINO 300ML,l,0.3,138,2026-12-18
 4015953760761,"SEIFENSPENDER SCHNEE- FLOCKE, 500ML",l,0.5,138,2026-12-14
 4015953760778,Accentra karácsonyfa formájú habszappan - 500 ml,l,0.5,138,2026-12-14
 4015953760846,"ACCENTRA WINTER GLAMOUR HAB-,TUSFURDO SZETT 780ML",l,0.78,143,2026-12-14
@@ -3205,6 +3212,7 @@ ean,name,unit,packaging,category_id,first_seen
 4027800095834,WILKINSON BOROTVAPENGE CLASSIC 10db ÁR,db,10,155,2026-12-14
 4027800095933,Wilkinson Sword Classic borotvapenge 5 db,db,5,155,2026-12-14
 4027800096930,WILKINSON QUATTROBOR.FEJ FORWOM. SENSI.3DB ÁR,db,3,155,2026-12-14
+4027800097005,WILKINSON QUATTRO BOROTVAF.NŐKNEK 6db ÁR,db,6,155,2026-12-18
 4027800097302,Wilkinson Sword Intuition Quattro női 4 pengés borotvabetét 3 db,db,3,155,2026-12-14
 4027800097500,WILKINSON BORTVAPENGE INTU.ROSE GOLD 15DB,db,15,155,2026-12-14
 4027800102808,Wilkinson Hydro Groomer borotvabetét 5 pengés - 4 db,db,4,155,2026-12-14
@@ -3239,6 +3247,7 @@ ean,name,unit,packaging,category_id,first_seen
 4027800180400,WILKINSON SWORD HYDRO 5 BOROTVA +BOROTVAFEJ 5 db,db,1,155,2026-12-14
 4027800180707,Wilkinson Sword The Face Groomer ötpengés borotvabetét hidratáló zselével 4 db,db,4,155,2026-12-14
 4027800181100,WILKINSON SWORD INTUITION BOROT. + BETÉT 6 db,db,1,154,2026-12-14
+4027800181209,WILKINSON PENGÉK INTUITION COMPL.4DB ÁR,db,3,155,2026-12-18
 4027800181308,WILKINSON INTUITION SENSITIVE BOR.FEJ 3+1DB,db,3,155,2026-12-14
 4027800181810,WILKINSON 3P UTÁNT. INTU BIKINI CARE 3DB *KASS ÁR,db,3,155,2026-12-14
 4027800216604,WILKINSON SWORD HYDRO 5 BOROTVA +BOROTVAFEJ 4 db,db,1,155,2026-12-14
@@ -4693,7 +4702,7 @@ ean,name,unit,packaging,category_id,first_seen
 4068134235763,ISANA TUSOLOHAB COOKIE CLOUDS 200ML,l,0.2,143,2026-12-14
 4068134257277,"Alouette papírzsebkendő téli  szezon 4 részes, 6x10 - 60 db",db,60,128,2026-12-14
 4068881000287,DENIVIT ANITI-STAIN FOGKRÉM 50ML*HU,l,0.05,145,2026-12-14
-4068881000294,"Fogfehérítő fogkrém pro-laser, 50 ml",l,0.05,145,2026-12-14
+4068881000294,DENIVIT WHITE PRO-LASER FOGKRÉM 50ML*HU,l,0.05,145,2026-12-14
 4068881000300,"White Luminizer fogfehérítő fogkrém, 50 ml",l,0.05,145,2026-12-14
 4068881000348,"Fogfehérítő krém White&Brillant, 50 ml",l,0.05,145,2026-12-14
 4068883000087,Vademecum Junior bio fogkrém fluoriddal és természetes mangó aromával 6 éves kortól 50 ml,l,0.05,145,2026-12-14
@@ -4918,12 +4927,12 @@ ean,name,unit,packaging,category_id,first_seen
 4084500019195,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 4084500479784,"Old Spice Original Deo Spray Férfiaknak, 150 ml",l,0.15,153,2026-12-14
 4084500479821,"Old Spice spray dezodor,SK7, 150ml(Captain, Whitewater, Bearglove)",l,0.15,153,2026-12-14
-4084500490543,Old spice stift 50ml,l,0.05,152,2026-12-14
-4084500490581,Old spice stift 50ml,l,0.05,152,2026-12-14
+4084500490543,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
+4084500490581,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 4084500610668,"Head & Shoulders Volume Boost korpa elleni sampon 400ml, napi használatra. Bármely hajra",l,0.4,141,2026-12-14
 4084500610699,Head & Shoulders Anti Hair Fall korpásodás elleni sampon nőknek 400ml,l,0.4,141,2026-12-14
-4084500978881,Old Spice Tusf 400ml,l,0.4,143,2026-12-14
-4084500978911,Old Spice Tusf 400ml,l,0.4,143,2026-12-14
+4084500978881,Old spice tusfürdő 400ml többf,l,0.4,143,2026-12-14
+4084500978911,Old spice tusfürdő 400ml többf,l,0.4,143,2026-12-14
 4084500978973,"Old Spice Wolfthorn Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",l,0.4,143,2026-12-14
 4084500979406,"Old Spice Wolfthorn Tusfürdő Férfiaknak, 250 ml",l,0.25,143,2026-12-14
 4086200257396,SANS SOUCIS BODY ELIXIR HYALURON TESTÁPOLÓ 200ML,l,0.2,149,2026-12-14
@@ -5488,7 +5497,7 @@ ean,name,unit,packaging,category_id,first_seen
 4305615620459,Isana bőrápoló krém E-vitamin - 200 ml,l,0.2,149,2026-12-14
 4305615620466,Isana Soft hidratáló krém - 200 ml,l,0.2,149,2026-12-14
 4305615620879,Isana bhab sensitiv 150ml,l,0.15,156,2026-12-14
-4305615623221,Isana deo invisible női - 150 ml,l,0.15,153,2026-12-14
+4305615623221,Isana Invisible 5in1 izzadásgátló 150 ml,l,0.15,153,2026-12-14
 4305615623283,Isana Soft Blossom mini deo spray - 50 ml,l,0.05,153,2026-12-14
 4305615624877,Isana Professional Arganöl & Pflege sampon - 250 ml,l,0.25,141,2026-12-14
 4305615624921,Isana Professional Silber & Glanz sampon - 250 ml,l,0.25,141,2026-12-14
@@ -6263,7 +6272,7 @@ ean,name,unit,packaging,category_id,first_seen
 5054563010360,AQUAFRESH PV WHITE FLUORIDOS FOGKRÉM 75 ml,l,0.075,145,2026-12-14
 5054563010384,Aquafresh Plus Fresh Feel fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563014658,Sensodyne Deep Clean fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
-5054563015266,Sensodyne fogkrém 75ml,kg,0.075,145,2026-12-14
+5054563015266,Sensodyne fogkr.75ml többféle,l,0.075,145,2026-12-14
 5054563029706,Sensodyne Repair & Protect Soft fogkefe 2 db,db,2,147,2026-12-14
 5054563030993,SENSODYNE EXPERT FOGKEFE SOFT 3 db,db,3,147,2026-12-14
 5054563039774,SENSODYNE EXTRA WHITENIN FOGKRÉM 75ML*HU,l,0.075,145,2026-12-14
@@ -6335,7 +6344,7 @@ ean,name,unit,packaging,category_id,first_seen
 5054563234209,Sensodyne Extra Whitening fluoridos fogkrém 2 x 75 ml,l,0.15,145,2026-12-14
 5054563234308,Aquafresh White Renew Deep Clean fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563236722,Sensodyne Clinical White fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
-5054563236876,Sensodyne Whitening fogkrém,kg,0.1,145,2026-12-14
+5054563236876,Sensodyne whitening 100ml,l,0.1,145,2026-12-14
 5054563237088,Aquafresh White Renew Long Lasting Whitening fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563237330,Sensodyne Rapid Relief Whitening fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563242921,Sensodyne Complete Protection+ Cool Mint fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
@@ -6357,15 +6366,15 @@ ean,name,unit,packaging,category_id,first_seen
 5054563287205,Sensodyne Advanced White Enamel Defence fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563287397,Sensodyne Advanced White Deep Clean fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563288844,"Sensodyne clinical white enamel strengthening fogkrém, 75ml",l,0.075,145,2026-12-14
-5054563296634,Parodontax fogkrém 100ml,kg,0.1,145,2026-12-14
-5054563296658,Parodontax fogkrém 100ml,kg,0.1,145,2026-12-14
+5054563296634,Parodontax 100ml többféle,l,0.1,145,2026-12-14
+5054563296658,Parodontax 100ml többféle,l,0.1,145,2026-12-14
 5054563298195,Sensodyne Pronamel Junior 6-12 év fogkrém 75 ml,l,0.075,146,2026-12-14
 5054563298218,Sensodyne Pronamel Kid's epres ízű fluoridos fogkrém 0-6 év 50 ml,l,0.05,146,2026-12-14
 5054563298980,ODOL-MED3 FOGKRÉM ORIGINAL 75ML,l,0.075,145,2026-12-14
 5054563299017,ODOL-MED3 FOGKRÉM ORIGINAL 125ML ÁR,l,0.125,145,2026-12-14
 5054563305640,"Fogkrém Intensive Gum Repair, Intense Clean, 75 ml",l,0.075,145,2026-12-14
 5054563305664,"Fogkrém Intensive Gum Repair White & Polish, 75 ml",l,0.075,145,2026-12-14
-5054563306494,Parodontax fogkrém 100ml,kg,0.1,145,2026-12-14
+5054563306494,Parodontax 100ml többféle,l,0.1,145,2026-12-14
 5054563319654,Sensodyne Clinical Repair Active Clean fluoridos fogkrém 75 ml,l,0.075,145,2026-12-14
 5054563924476,DR.BEST POLIMED KÖZEPES FOGKEFE ÁR,db,1,147,2026-12-14
 5054563924513,DR.BEST POLIMED PUHA FOGKEFE ÁR,db,1,147,2026-12-14
@@ -6659,7 +6668,7 @@ ean,name,unit,packaging,category_id,first_seen
 5206953000998,Korvel extra szűz olívaolaj 1 l,l,1,120,2026-12-14
 5206953002725,Korvel extra szűz olívaolaj 500 ml,l,0.5,120,2026-12-14
 5208070003593,Dettol érintés nélküli szappanadagoló készülék + Aloe Vera és Bambusz utántöltő 250 ml,l,0.25,138,2026-12-14
-5208070003784,"Flyékony szappan utántöltő Nourish, méz és vanília illattal, 500 ml",l,0.5,149,2026-12-14
+5208070003784,Dettol mézes folyékony szappan utántöltő 500 ml,l,0.5,138,2026-12-14
 5208070003791,"Aloe Vera folyékony szappan utántöltő, 500 ml",l,0.5,138,2026-12-14
 5208070003807,Dettol levendulás folyékony szappan utántöltő 500 ml,l,0.5,138,2026-12-14
 5212028501000,Narancs 1 kg,kg,1,33,2026-12-14
@@ -7895,7 +7904,7 @@ ean,name,unit,packaging,category_id,first_seen
 5997877300287,Friss tojás M (free range) 10 db,db,10,14,2026-12-14
 5997877300317,Farm Tojás Farm Prémium mélyalmos tojás M 10 db,db,10,14,2026-12-14
 5997877300805,Mélyalmos E vitaminis tojás L 10 db,db,10,14,2026-12-16
-5997877301505,"Friss Tojás 10 db, S-es",db,10,14,2026-12-14
+5997877301505,Farm Tojás farm tojás S 10 db,db,10,14,2026-12-14
 5997877322166,Farm Tojás Farm Prémium GMO mentes farm tojás M 10 db,db,10,14,2026-12-14
 5997877333506,Tojás Király tojás L-XL méret 10 db,db,10,14,2026-12-14
 5997880500803,"Fogínyecsetelő oldat, 10 ml",l,0.01,145,2026-12-14
@@ -7970,7 +7979,7 @@ ean,name,unit,packaging,category_id,first_seen
 5998002062667,Kometa Kemencés sült császárszalonna paprikás 200 g,kg,0.2,89,2026-12-14
 5998002062674,Kometa Kemencés füstölt-főtt sült császárszalonna fokhagymával 200 g,kg,0.2,89,2026-12-14
 5998002319273,Pápai sertészsír 500 g,kg,0.5,22,2026-12-14
-5998003102614,Pick téliszalámi 380g,kg,0.38,25,2026-12-14
+5998003102614,Pick téliszalámi**,kg,0.38,25,2026-12-14
 5998003102652,Pick eredeti téliszalámi díszdobozban 800 g,kg,0.8,25,2026-12-14
 5998003105707,Pick Roppanós virsli 275 g,kg,0.275,23,2026-12-14
 5998003108418,PICK eredeti téliszalámi 400 g,kg,0.4,25,2026-12-14
@@ -8248,7 +8257,7 @@ ean,name,unit,packaging,category_id,first_seen
 5998201215505,"Cirmi UHT félzsíros tej 2,8% 1 l",l,1,3,2026-12-14
 5998201220240,Tolle tejföl 20% 325 g,kg,0.325,5,2026-12-14
 5998201222046,Tolle natúr kenhető zsíros ömlesztett sajtkrém 125 g,kg,0.125,115,2026-12-14
-5998201222503,"Tolle ESL tej 2,8% 1 l",l,1,1,2026-12-14
+5998201222503,"Tolle ESL tej 2,8% 1l",l,1,1,2026-12-14
 5998201222541,"Cirmi ESL tej 2,8% 1 l",l,1,1,2026-12-14
 5998201222602,"Tolle ESL tej 1,5% 1l",l,1,2,2026-12-14
 5998201223616,TOLLE LIGHT TRAP .FÉL SAJT 700 g QQ,kg,0.7,113,2026-12-14
@@ -8468,8 +8477,8 @@ ean,name,unit,packaging,category_id,first_seen
 5998470110228,Gloster csemegeuborka 3-6 cm 680 g,kg,0.35,57,2026-12-14
 5998501325027,Koronás Cukor kristálycukor 1000 g,kg,1,54,2026-12-14
 5998501351057,Koronás porcukor 500 g,kg,0.5,55,2026-12-14
-5998571525020,Diamant Kristálycukor 1kg,kg,1,54,2026-12-14
-5998571551142,Diamant porcukor 500g,kg,0.5,55,2026-12-14
+5998571525020,Diamant kristálycukor,kg,1,54,2026-12-14
+5998571551142,Diamant porcukor,kg,0.5,55,2026-12-14
 5998603321408,JimJams Antibakteriális bőr- és kézfertőtlenítő spray 250 ml,l,0.25,140,2026-12-14
 5998603321507,JimJams Antibakteriális kéz- és bőrfertőtlenítő spray 50 ml,l,0.05,140,2026-12-14
 5998603330417,JimJams antibakteriális kéz- és bőrfertőtlenítő gél - 100 ml,l,0.1,140,2026-12-14
@@ -8611,6 +8620,7 @@ ean,name,unit,packaging,category_id,first_seen
 5998815111781,Hohes C Mild 100% narancs-acerola gyümölcslé 1 l,l,1,61,2026-12-14
 5998815115581,Sió Natura 100% szűrt almalé 1 l,l,1,62,2026-12-14
 5998815124101,Hohes C Classic narancs-acerola  gyümölcslé 1 l,l,1,61,2026-12-14
+5998815127867,Sió Natura 100% szűrt almalé 1 l,l,1,62,2026-12-18
 5998815128062,Hohes C Classic narancs-acerola  gyümölcslé 1 l,l,1,61,2026-12-14
 5998815128109,Hohes C Mild narancs-acerola gyümölcslé 100% 1 l,l,1,61,2026-12-14
 5998828512162,"Nestlé Aquarel Cédrus szénsavas természetes ásványvíz 1,5 l",l,1.5,67,2026-12-14
@@ -8664,7 +8674,7 @@ ean,name,unit,packaging,category_id,first_seen
 5998999201339,Cserpes Sajtműhely sárgabarackos élőflórás joghurt 250 g,kg,0.25,84,2026-12-14
 5998999201346,Cserpes Sajtműhely erdei gyümölcsös élőflórás joghurt 250 g,kg,0.25,84,2026-12-14
 5998999201353,Cserpes Sajtműhely meggyes élőflórás joghurt 250 g,kg,0.25,84,2026-12-14
-5998999201360,Cserpes jog. Sorti. áfonya 250g,kg,0.25,84,2026-12-14
+5998999201360,Cserpes joghurt áfonyás,kg,0.25,84,2026-12-14
 5998999201391,Cserpes Sajtműhely ribizlis joghurt 250 g,kg,0.25,84,2026-12-14
 5998999201414,Cserpes Sajtműhely homoktövises élőflórás joghurt 250 g,kg,0.25,84,2026-12-14
 5998999201469,Cserpes Sajtműhely feketeszedres joghurt 250 g,kg,0.25,84,2026-12-14
@@ -9210,6 +9220,7 @@ ean,name,unit,packaging,category_id,first_seen
 5999139404672,S-Budget XXl narancs 3kg,kg,3,33,2026-12-14
 5999139404993,SPAR free from szeletelt glutén- és laktózmentes kenyér 200 g,kg,0.2,79,2026-12-14
 5999139405006,SPAR free from szeletelt glutén- és laktózmentes kenyér magvakkal 200 g,kg,0.2,79,2026-12-14
+5999139405501,S-budget bandázsolt banán 5 db,kg,0.73,31,2026-12-18
 5999139405563,S-budget xxl citrom 750g,kg,0.75,32,2026-12-14
 5999139406201,SPAR free from UHT laktózmentes habtejszín 30% 200 ml,l,0.2,81,2026-12-14
 5999139406218,SPAR free from UHT laktózmentes főzőtejszín 10% 200 ml,l,0.2,81,2026-12-14
@@ -9286,7 +9297,7 @@ ean,name,unit,packaging,category_id,first_seen
 5999518587576,COREGA MAX. F+K MŰFOGSORRÖGZÍTŐ KRÉM 2 x 40 g,kg,0.08,145,2026-12-14
 5999518587583,COREGA MŰFOGSOR. KRÉM ERŐS ORIGINAL 2x40 g,kg,0.08,145,2026-12-14
 5999518587811,Sensodyne Anti Caries fogkrém fogszuvasodás ellen 2x75 ml - 150 ml,l,0.15,145,2026-12-14
-5999518588443,SENSODYNE REPAIR&PROTECT FOGKRÉM 15 ML *HU,l,0.015,145,2026-12-14
+5999518588443,"Fogkrém Repair & Protect, 15 ml",l,0.015,145,2026-12-14
 5999525681120,MESTER B RIZS 1  KG,kg,1,95,2026-12-14
 5999536005137,Univer Disney Baby bio zsenge sárgarépa főzelék 4 hónapos kortól 163 g,kg,0.163,123,2026-12-14
 5999536005151,Univer bio paradicsom-burgonya zöldségpüré a bébinek 4 hónapos kortól 163 g,kg,0.163,123,2026-12-14
@@ -9451,7 +9462,7 @@ ean,name,unit,packaging,category_id,first_seen
 5999559640636,Drop Of Nature szappan fekete 100 g,db,1,139,2026-12-14
 5999559640674,Drop Of Nature tusfürdő menta lime 250 ml,l,0.25,143,2026-12-14
 5999559680304,Fürtös paradicsom lédig,kg,1,34,2026-12-14
-5999559686658,Kígyóuborka,db,2,38,2026-12-14
+5999559686658,Kígyóuborka 2 db/csomag,db,2,38,2026-12-14
 5999560370119,"Prémium lazacfilé bőrös, szeletelt 2x125g",kg,0.25,93,2026-12-14
 5999560370126,Selfish lazacfilé natúr védőgázas kiszerelésben 4x125 g,kg,0.5,93,2026-12-14
 5999560375015,Selfish lazacfilé natúr 160 g,kg,0.16,93,2026-12-14
@@ -10279,7 +10290,7 @@ ean,name,unit,packaging,category_id,first_seen
 6901206010012,TEE,kg,0.2,102,2026-12-14
 6916790244859,SHAMPOO,l,0.4,141,2026-12-14
 6920354822421,Colgate Natural Extracts Charcoal + White fogkrém 75 ml,l,0.075,145,2026-12-14
-6920354826986,Colgate fogkrém 150ml,kg,0.15,145,2026-12-14
+6920354826986,Colgate triple action 150ml,l,0.15,145,2026-12-14
 6920354835971,Colgate Triple Action fogkrém 75 ml,l,0.075,145,2026-12-14
 6920354836091,Colgate Whitening fogfehérítő fogkrém 75 ml,l,0.075,145,2026-12-14
 6920354836176,Colgate Cavity Protection fogkrém 75 ml,l,0.075,145,2026-12-14
@@ -10307,6 +10318,7 @@ ean,name,unit,packaging,category_id,first_seen
 697045163656,AHAVA DERMUD UTÁNTÖLTŐ TUSFÜRDŐ 400ML,l,0.4,143,2026-12-14
 697045163687,AHAVA VIVID BURGUNDY MIN. TESTÁPOLÓ  100ML,l,0.25,149,2026-12-14
 697045165667,AHAVA NIACINAMIDE TESTÁP. BALZSAM 220ML,l,0.22,149,2026-12-14
+697045165940,AHAVA MINERAL TESTÁPOLÓ SEA KISSED 500ML *WH25,l,0.5,149,2026-12-18
 697045166015,AHAVA PEPTIDE SMOOTHING TESTÁP. BALZSAM 220ML,l,0.22,149,2026-12-14
 6970810551860,Flow FK Blue,db,1,147,2026-12-14
 6970810552379,Oclean Kids blue,db,1,148,2026-12-14
@@ -10493,10 +10505,10 @@ ean,name,unit,packaging,category_id,first_seen
 7322541750071,Libero Touch pelenkanadrág 2-es 3-6 kg - 62 db,db,62,161,2026-12-14
 7322541750217,"Libero Touch pelenka, méret: 4, 7-11 kg, 44 db",db,44,161,2026-12-14
 7322541750255,Libero Touch pelenkanadrág 6-os 13-20 kg - 36 db,db,36,161,2026-12-14
-7322541756844,Libero Comfort pelenkanadrág 4-es 7-11 kg - 50 db,db,50,161,2026-12-14
+7322541756844,"Libero Comfort pelenka, méret: 4, 7-11 kg, 50 db",db,50,161,2026-12-14
 7322541756936,"Libero Comfort pelenka, méret: 5, 10-14 kg, 46 db",db,46,161,2026-12-14
 7322541757049,"Libero Comfort pelenka, méret: 6, 13-20 kg, 42 db",db,42,161,2026-12-14
-7322541884028,"Libero Newborn pelenka, méret: 1, 2-5 kg, 76 db",db,76,161,2026-12-14
+7322541884028,"Libero Newborn pelenkanadrág, 1-es 2-5 kg - 76 db",db,76,161,2026-12-14
 7322541884066,Libero Newborn pelenkanadrág 2-es 3-6 kg - 104 db,db,104,161,2026-12-14
 7322541995373,ZEWA TOALETTPAPÍR 5RÉTEG PREMIUM 6 X 110 LAP,db,660,126,2026-12-14
 7322542083819,"Tisztasági betét Regular, Natural Care, 76 db",db,76,159,2026-12-14
@@ -10990,6 +11002,7 @@ ean,name,unit,packaging,category_id,first_seen
 8001685122423,Pellini n°82 Vivace szemes kávé 1000 g,kg,1,122,2026-12-14
 8001685123772,Pellini n°82 Vivace szemes kávé 500 g,kg,0.5,122,2026-12-14
 8001685126933,Pellini Top szemes kávé 250 g,kg,0.25,122,2026-12-14
+8001685130152,Pellini Espresso Bar n°4 Crema Tradizionale szemes kávé 1000 g,kg,1,122,2026-12-18
 8001800000094,CAFFE VERGNANO GRANAROMA SZEMES 1 KG *HU,kg,1,122,2026-12-14
 8001800000131,CAFFE VERGNANO ESPRESSO SZEMES 1KG  *HU,kg,1,122,2026-12-14
 8001800001534,CAFFE VERGNANO  ARABICA 100% MOKA ORÖLT 250G*HU,kg,0.25,101,2026-12-14
@@ -11003,7 +11016,7 @@ ean,name,unit,packaging,category_id,first_seen
 8001841105130,"Pampers Premium Care, Méret: 6, 38 Pelenka, 13kg-18kg",db,38,161,2026-12-14
 8001841230658,"Always Dailies Flexistyle Normal  Tisztasági Betét, 58 db",db,58,159,2026-12-14
 8001841280561,Naturella Normal To Go (individually wrapped) Tisztasági Betét X20,db,20,159,2026-12-14
-8001841283906,Old spice stift 50ml,l,0.05,152,2026-12-14
+8001841283906,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 8001841300399,"Tampax Compak Super Plus Applikátoros Tampon, 16 db",db,16,160,2026-12-14
 8001841300511,TAMPAX TAMP COMP PEARL REG. 16,db,16,160,2026-12-14
 8001841300573,Tampax Pearl Compak tampon - 16 db,db,16,160,2026-12-14
@@ -11988,14 +12001,14 @@ ean,name,unit,packaging,category_id,first_seen
 8058664178391,"Babahintőpor rizskeményítővel, 150 g",kg,0.15,163,2026-12-14
 8059591190784,Florinda Gyöngyvirág szappan 100 g,kg,0.1,139,2026-12-14
 8059591191286,Florinda Levendula szappan 100 g,kg,0.1,139,2026-12-14
-8059591192283,"Növényi szappan - Karácsonyi varázs, 100 g",kg,0.1,139,2026-12-14
+8059591192283,FLORINDA VARÁZSLATOS KARÁCSONY SZAPPAN 100G,kg,0.1,139,2026-12-14
 8059591192306,"Növényi szappan - Fehér karácsony, 100 g",kg,0.1,139,2026-12-14
-8059591192412,"Növényi szappan – Ünnepnapok, 100 g",kg,0.1,139,2026-12-14
+8059591192412,FLORINDA KARÁCSONYIÜNNEP SZAPPAN 100G,kg,0.1,139,2026-12-14
 8059591192856,"Növényi szappan Karácsony – Fahéj és citrus, 100 g",kg,0.1,139,2026-12-14
 8059591192870,FLORINDA LEVENDULA KARÁCSONYI SZAPPAN 100G,kg,0.1,139,2026-12-14
-8059591192894,"Növényi szappan Karácsonyi emlék, 100 g",kg,0.1,139,2026-12-14
-8059591192900,"Növényi szappan citrom illattal, karácsonyi kiadás, 100 g",kg,0.1,139,2026-12-14
-8059591192917,"Növényi szappan Karácsony - Fehér mályva, 100 g",kg,0.1,139,2026-12-14
+8059591192894,FLORINDA KARÁCSONYI EMLÉK SZAPPAN 100G,kg,0.1,139,2026-12-14
+8059591192900,FLORINDA CITROM SZAPPAN 100G,kg,0.1,139,2026-12-14
+8059591192917,FLORINDA FEHÉR MOHA SZAPPAN 100G,kg,0.1,139,2026-12-14
 8059591192931,Florinda Lime növényi szappan 100 g,kg,0.1,139,2026-12-14
 8059591193037,FLORINDA SZAPPAN ELLEBOR HUNYOR 100 G,kg,0.1,139,2026-12-14
 8059591193044,FLORINDA PROFUMO DI XMAS FESTA ÜNNEPI ILLATOK100G,kg,0.1,139,2026-12-14
@@ -12355,6 +12368,7 @@ ean,name,unit,packaging,category_id,first_seen
 8581010009556,Tento Ellegance Pink Decor toalettpapír 3 rétegű 8 tekercs,db,8,126,2026-12-14
 8584014873208,HARMONY DOBOZOS PAPÍRZSE. BOB ÉS BOBEK 2 R 150 db,db,150,128,2026-12-14
 8584014873260,HARMONY BOB & B. HÁZT. PAPÍRTÖRLŐ 2 RÉT. 2 TEKERCS,db,2,127,2026-12-17
+8584014873857,HARMONY BOB & B. TOALETTPAPÍR 3 RÉTEG 24 TEK.,db,24,126,2026-12-18
 8584057045105,Baba ajándékcsomag - 1 db,db,1,143,2026-12-14
 8585002501837,Meggle UHT habtejszín 30% 200 ml,l,0.2,82,2026-12-14
 8585002501851,Meggle UHT főzőtejszín 10% 200 ml,l,0.2,81,2026-12-14
@@ -12543,7 +12557,7 @@ ean,name,unit,packaging,category_id,first_seen
 8684736671820,"Sampon hajhullás ellen, XL, 480 ml",l,0.48,141,2026-12-14
 8690529518999,Dalan szappan Cucumber & Milk 90 g,kg,0.09,139,2026-12-14
 8693495017633,Palmolive Naturals Milk & Olive folyékony szappan 300 ml,l,0.3,138,2026-12-14
-8693495025263,Palmolive Naturals Milk & Olive folyékony szappan utántöltő 750 ml,l,0.75,138,2026-12-14
+8693495025263,Palmolive Naturals Milk & Olive folyékony szappan utántöltő - 750 ml,l,0.75,138,2026-12-14
 8693495030243,Palmolive Men Refreshing 3 in 1 tusfürdő 750ml,l,0.75,143,2026-12-14
 8693495031158,Palmolive Naturals Almond & Milk tusfürdő pumpás 750 ml,l,0.75,143,2026-12-14
 8693495033176,Palmolive Feel the Massage pipereszappan 90 g,kg,0.09,139,2026-12-14
@@ -12597,7 +12611,7 @@ ean,name,unit,packaging,category_id,first_seen
 8700216157919,Head & Shoulders Classic Clean 2az1-ben korpásodás elleni sampon 330ml. Friss tiszta Illat,l,0.33,141,2026-12-14
 8700216157933,Head & Shoulders Classic Clean korpa elleni sampon 500ml napi használatra. Tiszta érzet,l,0.5,141,2026-12-14
 8700216158114,Head & Shoulders Menthol Fresh korpásodás elleni sampon 500ml napi használatra. Tiszta érzet,l,0.5,141,2026-12-14
-8700216162173,Old spice stift 50ml,l,0.05,152,2026-12-14
+8700216162173,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 8700216162180,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 8700216164238,Head & Shoulders Classic Clean korpa elleni sampon 95ml napi használatra. Tiszta érzet,l,0.095,141,2026-12-14
 8700216169820,"Old Spice Rockstar Deo Spray Férfiaknak, 150 ml",l,0.15,153,2026-12-14
@@ -12613,7 +12627,7 @@ ean,name,unit,packaging,category_id,first_seen
 8700216199483,ORAL-B IO FOGKEFE PÓTFEJ 4 db,db,4,147,2026-12-14
 8700216203838,OLD SPICE DEO STIFT ROCKSTAR 50ML*AF,l,0.05,152,2026-12-14
 8700216203906,"Deo stift Rockstar, 50 ml",l,0.05,152,2026-12-14
-8700216203982,Old spice stift 50ml,l,0.05,152,2026-12-14
+8700216203982,Old spice stift 50ml többféle,l,0.05,152,2026-12-14
 8700216212748,HERBAL ESSENCES SAMPON BLÜTENSANFT RÓZSA 350ML,l,0.35,141,2026-12-14
 8700216212786,HERBAL ESSENCES SAMPON HIDRATÁLÁS ALOE V. 350ML,l,0.35,141,2026-12-14
 8700216212847,HERBAL ESSENCES SAMPON REPAIR ARGÁNOLAJ 350ML,l,0.35,141,2026-12-14
@@ -12660,7 +12674,7 @@ ean,name,unit,packaging,category_id,first_seen
 8700216357814,"Old Spice Whitewater Deo Stift Férfiaknak, 85 ml",l,0.085,152,2026-12-14
 8700216384643,"Oral-B Pro-Expert Professional Protection Fogkrém, 2x75 ml",l,0.15,145,2026-12-14
 8700216399807,GILLETTE MACH3 CHARCOAL BOROTVA +ÁLL. +FEJ 6 db,db,1,155,2026-12-14
-8700216413046,Oral-B Pro-Expert Advanced Gum Protection fogkrém - 75 ml,l,0.075,145,2026-12-14
+8700216413046,"Oral-B Pro-Expert Advanced Gum Protection Fogkrém, 75 ml",l,0.075,145,2026-12-14
 8700216421300,AUSSIE SOS REPAIR & REVIVE SAMPON 300 ml,l,0.3,141,2026-12-14
 8700216421362,DEL AUSSIE SAMPON SOS SOOTHE 300ML,l,0.3,141,2026-12-14
 8700216422437,PANTENE PRO-V SAMPON REPAIR & CARE 300 ml,l,0.3,141,2026-12-14
@@ -12668,6 +12682,7 @@ ean,name,unit,packaging,category_id,first_seen
 8700216423915,"Pampers Premium Care, Méret: 7, 32 Pelenka, 15kg+",db,32,161,2026-12-14
 8700216425711,Discreet Protective Odour Control Plus tisztasági betét - 84 db,db,84,159,2026-12-14
 8700216425773,Discreet Protective Waterlilly Plus Tisztasági Betétek X84,db,84,159,2026-12-14
+8700216428590,DISCREET PLUS ILL. TISZTASÁGI BETÉT 52 db,db,52,158,2026-12-18
 8700216441858,ORAL-B PRO-CLEAN FOGKEFE PULSAR 1DB,db,1,147,2026-12-14
 8700216445481,"ORAL-B PRO-CLEAN ADVANCED Manuális Fogkefe – Mélytisztítás – Medium, 2",db,2,147,2026-12-14
 8700216445962,"ORAL-B PRO-CLEAN Fogkefe – Eltávolítja A Lepedéket És Küzd – Medium Sörték, 2",db,2,147,2026-12-14
@@ -12851,20 +12866,20 @@ ean,name,unit,packaging,category_id,first_seen
 8700216723602,"Lenor  Textilöblítő 59 Mosáshoz, Cherry Blossom & Sage",l,1.239,133,2026-12-14
 8700216723657,LENOR CA. ÖBLÍTŐ CHERRY B. & SAGE 32 MOSÁS 675 ml,l,0.675,133,2026-12-14
 8700216723756,"Lenor  Textilöblítő 59 Mosáshoz, Lotus Water & Diamond Figs",l,1.239,133,2026-12-14
-8700216723824,Lenor öblítő 1239 ml,l,1.239,133,2026-12-14
+8700216723824,Lenor sensitive 1239ml,l,1.239,133,2026-12-14
 8700216723862,LENOR EN. ÖBLÍTŐ GOLD ORC. & VAN. 32 MOSÁS 675 ml,l,0.675,133,2026-12-14
 8700216723909,LENOR PL. ÖBLÍTŐ FLORAL BOUQUET 32 MOSÁS 675 ml,l,0.675,133,2026-12-14
 8700216723985,"Lenor  Textilöblítő 71 Mosáshoz, Sensitive",l,1.491,133,2026-12-14
-8700216724012,Lenor öblítő 1239 ml,l,1.239,133,2026-12-14
+8700216724012,Lenor spring awak.1239 ml,l,1.239,133,2026-12-14
 8700216724074,"Lenor  Textilöblítő 71 Mosáshoz, Spring Awakening",l,1.491,133,2026-12-14
 8700216724081,"Lenor  Textilöblítő 59 Mosáshoz, Orchid & Vanilla",l,1.239,133,2026-12-14
 8700216724203,Lenor La Desirable öblítő 59 mosáshoz - 1239 ml,l,1.239,133,2026-12-14
-8700216724296,Lenor öblítő 1239 ml,l,1.239,133,2026-12-14
+8700216724296,Lenor gold orchid 987ml,l,0.987,133,2026-12-14
 8700216724371,LENOR ÖBLÍTŐ SENSITIVE 38 MOSÁS 798 ml,l,0.798,133,2026-12-14
 8700216724418,Lenor Capri Textilöblítő 59 Mosáshoz,l,1.239,133,2026-12-14
 8700216724463,LENOR ÖBLÍTŐ SPRING AWAKENING 38 MOSÁS 798 ml,l,0.798,133,2026-12-14
 8700216724616,Lenor Ruby Jasmine öblítő 59 mosás - 1239 ml,l,1.239,133,2026-12-14
-8700216724654,Lenor Sicily öblítő 59 mosás - 1239 ml,l,1.239,133,2026-12-14
+8700216724654,Lenor Sicily Textilöblítő 59 Mosáshoz,l,1.239,133,2026-12-14
 8700216726900,"Lenor  Textilöblítő 59 Mosáshoz, Floral Bouquet",l,1.239,133,2026-12-14
 8700216733267,"Ariel Mosópor, 2.75 kg, 50 Mosáshoz, Color",kg,2.75,130,2026-12-14
 8700216733311,"Ariel Mosópor, 2.2 kg, 40 Mosáshoz, Color",kg,2.2,130,2026-12-14
@@ -13274,6 +13289,7 @@ ean,name,unit,packaging,category_id,first_seen
 8718951197183,Colgate 360 Charcoal közepes fogkefe 2 db,db,2,147,2026-12-14
 8718951226715,Colgate Total Original fogkrém 75 ml,l,0.075,145,2026-12-14
 8718951226807,Colgate Total Whitening fogfehérítő fogkrém 75 ml,l,0.075,145,2026-12-14
+8718951226838,Colgate Total Fresh Mint fogkrém 75 ml,l,0.075,145,2026-12-18
 8718951227880,Colgate Total Original fogkrém 20 ml,l,0.02,145,2026-12-14
 8718951230552,ELMEX GYERMEK FOGKEFE (2-6 ÉV) TAPADÓKORONG,db,2,148,2026-12-14
 8718951240858,elmex Caries Protection Gentle White fogkrém 75 ml,l,0.075,145,2026-12-14
@@ -13284,23 +13300,23 @@ ean,name,unit,packaging,category_id,first_seen
 8718951253995,LSS DEO PH ACTIVE 65G,kg,0.065,152,2026-12-14
 8718951257818,PALMOLIVE LIME&MENTA HABOS FOLY.SZAPPAN 250ML,l,0.25,138,2026-12-14
 8718951259119,Palmolive Naturals Almond & Milk tusfürdő 500 ml,l,0.5,143,2026-12-14
-8718951259959,Palmolive tusfürdő 650ml,l,0.65,143,2026-12-14
-8718951269439,Palmolive tusfürdő 650ml,l,0.65,143,2026-12-14
-8718951270022,Palmolive tusfürdő 650ml,l,0.65,143,2026-12-14
+8718951259959,Palmolive tusf.650ml többféle,l,0.65,143,2026-12-14
+8718951269439,Palmolive tusf.650ml többféle,l,0.65,143,2026-12-14
+8718951270022,Palmolive tusf.650ml többféle,l,0.65,143,2026-12-14
 8718951271234,ELMEX FOGKRÉM 50ML GYEREK 6 ÉVES KORIG ÁR,l,0.05,146,2026-12-14
-8718951278851,Colgate Max fogkrém 100ml,kg,0.1,145,2026-12-14
+8718951278851,Colgate max 100ml többféle,l,0.1,145,2026-12-14
 8718951279551,elmex Anti-Caries Protection Professional fogkrém 75ml,l,0.075,145,2026-12-14
 8718951305212,Colgate Zig Zag Charcoal közepes fogkefe 3 db,db,3,147,2026-12-14
 8718951312173,Colgate Advanced White fogfehérítő fogkrém 75 ml,l,0.075,145,2026-12-14
-8718951312722,Colgate Max fogkrém 100ml,kg,0.1,145,2026-12-14
+8718951312722,Colgate max 100ml többféle,l,0.1,145,2026-12-14
 8718951312845,Colgate Max White White Crystals fogfehérítő fogkrém 125 ml,l,0.125,145,2026-12-14
 8718951313224,COLGATE FOGKRÉM 75ML MAX-FRESH COOL-MINT,l,0.075,145,2026-12-14
 8718951313255,Colgate Max Fresh Cooling Crystals fogkrém 75 ml,l,0.075,145,2026-12-14
-8718951313576,Colgate Max fogkrém 100ml,kg,0.1,145,2026-12-14
+8718951313576,Colgate max 100ml többféle,l,0.1,145,2026-12-14
 8718951313675,Colgate Max Fresh Cooling Crystals fogkrém 125 ml,l,0.125,145,2026-12-14
 8718951313767,COLGATE MINI MAX-FR.FOGK COOLING CRYST 20ml*K ÁR,l,0.02,145,2026-12-14
 8718951313835,Colgate Max White White Crystals fogfehérítő fogkrém 75 ml,l,0.075,145,2026-12-14
-8718951314917,Colgate Max fogkrém 100ml,kg,0.1,145,2026-12-14
+8718951314917,Colgate max 100ml többféle,l,0.1,145,2026-12-14
 8718951331822,"Floral Fiesta általános lemosó, jázmin, 1 l",l,1,137,2026-12-14
 8718951368262,DEL ELMEX BABY FOGKEFE ES RAGOKA 0-12H 1DB,db,1,148,2026-12-14
 8718951372320,Protex Fresh folyékony szappan utántöltő 700 ml,l,0.75,138,2026-12-14
@@ -13414,7 +13430,7 @@ ean,name,unit,packaging,category_id,first_seen
 8718951710955,Palmolive Naturals Coconut & Milk kókuszos folyékony szappan utántöltő 500 ml,l,0.5,138,2026-12-14
 8718951717510,PALMOLIVE AE TUSFÜRDŐ RESTFUL SLEEP 500 ml,l,0.5,143,2026-12-14
 8718951718043,PALMOLIVE KIDS SEA CRE. ZUHANY. FÜR. HAJ. 750 ml,l,0.75,143,2026-12-14
-8718951718432,Colgate Max fogkrém 100ml,kg,0.1,145,2026-12-14
+8718951718432,Colgate max 100ml többféle,l,0.1,145,2026-12-14
 8718951720527,"Fogkrém max white expert purifying, 75 ml",l,0.075,145,2026-12-14
 8718951725416,Palmolive Skin Radiance Papaya & Peach AHA savas tusfürdő 500 ml,l,0.5,143,2026-12-14
 8718951725447,Palmolive Skin Radiance Avocado & Honey AHA savas tusfürdő 500 ml,l,0.5,143,2026-12-14
@@ -13565,10 +13581,10 @@ ean,name,unit,packaging,category_id,first_seen
 8720181327162,Signal White Now Ice Cool fogkrém 75 ml,l,0.075,145,2026-12-14
 8720181327179,Signal White Now Super Pure fogkrém 75 ml,l,0.075,145,2026-12-14
 8720181327186,Signal White Now Time Correct fogkrém 75 ml,l,0.075,145,2026-12-14
-8720181333576,Baba tusfürdő 675ml,l,0.675,143,2026-12-14
-8720181333583,Baba tusfürdő 675ml,l,0.675,143,2026-12-14
-8720181333590,Baba tusfürdő 675ml,l,0.675,143,2026-12-14
-8720181333606,Baba tusfürdő 675ml,l,0.675,143,2026-12-14
+8720181333576,Baba tusfürdő 675ml többféle,l,0.675,143,2026-12-14
+8720181333583,Baba tusfürdő 675ml többféle,l,0.675,143,2026-12-14
+8720181333590,Baba tusfürdő 675ml többféle,l,0.675,143,2026-12-14
+8720181333606,Baba tusfürdő 675ml többféle,l,0.675,143,2026-12-14
 8720181333996,DUSCHDAS FÉRFI TUSFÜRDŐ ICE KICK 3IN1 225ML ÁR,l,0.225,143,2026-12-14
 8720181334030,DUSCHDAS NŐI TUSFÜRDŐ MAGNÓLIA 225ML ÁR,l,0.225,143,2026-12-14
 8720181334108,DUSCHDAS NŐI TUSFÜRDŐ LIME ÉS MENTA 225ML ÁR,l,0.225,143,2026-12-14
@@ -13609,7 +13625,7 @@ ean,name,unit,packaging,category_id,first_seen
 8720181410581,Coccolino Fresh & Soft Happy Yellow öblítőkoncentrátum 58 mosás 1450 ml,l,1.45,133,2026-12-14
 8720181410604,Coccolino Sensitive & Soft öblítőkoncentrátum 58 mosás 1450 ml,l,1.45,133,2026-12-14
 8720181410611,Coccolino Fresh & Soft Blue Splash öblítőkoncentrátum 58 mosás 1450 ml,l,1.45,133,2026-12-14
-8720181410628,Coccolino Sensitive & Care Almond & Cashmere Balm öblítőkoncentrátum 51 mosás 1275 ml,l,1.275,133,2026-12-14
+8720181410628,Coccolino Sensitive & Care Almond öblítőkoncentrátum 51 mosás - 1275 ml,l,1.275,133,2026-12-14
 8720181410642,Coccolino Fresh & Soft Silk Lily öblítőkoncentrátum 68 mosás 1700 ml,l,1.7,133,2026-12-14
 8720181410659,Coccolino Fresh & Soft Orange Rush öblítőkoncentrátum 68 mosás 1700 ml,l,1.7,133,2026-12-14
 8720181410666,Coccolino Fresh & Soft Happy Yellow öblítőkoncentrátum 68 mosás 1700 ml,l,1.7,133,2026-12-14
@@ -13886,7 +13902,7 @@ ean,name,unit,packaging,category_id,first_seen
 8720181947032,DOVE ADV.CARE TUSFÜRDŐ GAZDAG ÁPOLÁS 225ML,l,0.2,143,2026-12-14
 8720181947063,DOVE ADV.CARE TUSFÜRDŐ GAZDAG ÁPOLÁS 225ML,l,0.295,143,2026-12-14
 8720181961274,Vaseline Smooth szérumos testápoló - 200ml,l,0.2,149,2026-12-14
-8720181962813,Baba tusfürdő 675ml,l,0.675,143,2026-12-14
+8720181962813,Baba tusfürdő 675ml többféle,l,0.675,143,2026-12-14
 8720181965807,"COCCOLINO MOSÓGÉL SZÍNES 88 MOSÁS 3,52 L",l,3.52,131,2026-12-14
 8720181966910,"Krémtusfürdő duopack Advanced Care Deeply Nourishing, 800 ml",l,0.8,143,2026-12-14
 8720181971341,COCCOLINO MOSÓ PARFÜM ELI. SEN. HEAVEN S. 460 ml,l,0.46,133,2026-12-14
@@ -14648,7 +14664,7 @@ ean,name,unit,packaging,category_id,first_seen
 9005800397986,NIVEA Creme Soft folyékony krémszappan 250 ml,l,0.25,138,2026-12-14
 9005800398921,"Deo spray Floral Moon, 150 ml",l,0.15,153,2026-12-14
 9005800398990,Nivea Pearl & Beauty izzadásgátló 50 ml,l,0.05,152,2026-12-14
-9005800399140,"Férfi tusfürdő, Freshkick, 250 ml",l,0.25,143,2026-12-14
+9005800399140,"NIVEA MEN Fresh Kick tusfürdő testre, arcra, hajra 250 ml",l,0.25,143,2026-12-14
 9005800399164,"NIVEA MEN Fresh Energy tusfürdő testre, arcra, hajra 250 ml",l,0.25,143,2026-12-14
 9005800399249,"NIVEA MEN Active Energy 3 az 1-ben tusfürdő testre, arcra, hajra 250 ml",l,0.25,143,2026-12-14
 9005800399256,"NIVEA MEN Total Relax 3 az 1-ben tusfürdő testre, arcra, hajra 250 ml",l,0.25,143,2026-12-14
@@ -14786,6 +14802,7 @@ ean,name,unit,packaging,category_id,first_seen
 9100000055237,"S-Budget Gouda osztrák, zsíros, félkemény, darabolt sajt pasztőrözött tejből 450 g",kg,0.45,109,2026-12-14
 9100000056944,Beauty Kiss Men 5 pengés borotva tartalék pengék 4 db,db,4,155,2026-12-14
 9100000060378,Spar veggie főzőkrém 150g,l,0.15,83,2026-12-14
+9100000067858,Beauty Kiss Men 5 pengés borotva tartalék pengék 4 db,db,4,155,2026-12-18
 9100000068220,Splendid mosogatókapszula 30db,db,30,135,2026-12-14
 9100000076935,Splendid Citromfriss mosogatógép-tabletta 100 x 18 g (1800 g),db,100,135,2026-12-14
 9100000080703,Lovely toalettpapír 4 rétegű 10 tekercs,db,10,126,2026-12-14
@@ -14805,6 +14822,7 @@ ean,name,unit,packaging,category_id,first_seen
 9100000128306,Lovely papír zsebkendő 4 rétegű 30 x 10 db,db,300,128,2026-12-14
 9100000129891,Beauty Kiss 3-pengés eldobható női borotva 8 db,db,8,154,2026-12-14
 9100000129952,Pamina extra hosszú tisztasági betét 26 db,db,26,159,2026-12-14
+9100000129976,Pamina hosszú tisztasági betét 32 db,db,32,159,2026-12-18
 9100000130071,Pamina Super Plus ultra vékony és hosszú női szárnyas betét 14 db,db,14,158,2026-12-14
 9100000131719,SPAR free from Kenyér Mix gluténmentes & laktózmentes szeletelt kenyér 10 x 50 g (500 g),kg,0.5,79,2026-12-14
 9100000132181,SPAR Lovely papír zsebkendő 4 rétegű 100 db,db,100,128,2026-12-14
@@ -15849,6 +15867,7 @@ penny-10434,Dárdás füst ízű bfi. virsli**,kg,0.14,23,2026-12-14
 penny-10435,Dárdás sajtos baromfi virsli**,kg,0.14,23,2026-12-14
 penny-104530,"Pallor foly.m.szer 2,2l 2 féle",l,2.2,131,2026-12-14
 penny-10468,Karát prágai minőségi sonka**,kg,0.1,27,2026-12-14
+penny-104872,"Pallor  black fr. 2,2l 2 féle",l,2.2,131,2026-12-18
 penny-104895,Kedvenc Hentese xxl sertés  darálthús 30%,kg,1.1,85,2026-12-14
 penny-104970,Gustile étkezési lencse,kg,0.5,96,2026-12-14
 penny-10506,Dárdás ínyenc sertés virsli**,kg,0.2,23,2026-12-14
