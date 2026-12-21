@@ -1,0 +1,932 @@
+date,prev_date,category_id,status,chain,ean,name,prev_price,price,change_pct,prev_discounted,discounted,prev_normal,normal,normal_change_pct
+2026-12-21,2026-12-20,1,changed,Auchan,5999561313559,Parmalat ESL félzsíros tej 1 l,293.0,385.0,31.399,0,0,293.0,385.0,31.399
+2026-12-21,2026-12-20,1,gone,Auchan,5998200138607,"Mizo ESL félzsíros tej 2,8% 1 l",416.0,,,0,,416.0,,
+2026-12-21,2026-12-20,1,new,Lidl,5998200138607,"Mizo ESL félzsíros tej 2,8% 1 l",,389.0,,,0,,389.0,
+2026-12-21,2026-12-20,1,new,Lidl,lidl-0001587,"Pilos Friss Tej 2,8%,  1l,",,295.0,,,0,,295.0,
+2026-12-21,2026-12-20,1,new,Lidl,lidl-6402446,"Hazai/Pilos ESL tej 2,8% (PET),  1l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,2,new,Lidl,lidl-0001586,"Pilos Friss Tej 1,5%,  1l,",,279.0,,,0,,279.0,
+2026-12-21,2026-12-20,3,changed,Auchan,5998200557033,"Magyar Tej UHT tej 2,8% 1 l",395.0,302.0,-23.544,0,0,395.0,302.0,-23.544
+2026-12-21,2026-12-20,3,gone,Tesco,5998200140181,"Mizo UHT félzsíros tej 2,8% 1 l",428.0,,,0,,428.0,,
+2026-12-21,2026-12-20,3,new,Lidl,5998200140181,"Mizo UHT félzsíros tej 2,8% 1 l",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,3,new,Lidl,5998200466700,"Hazai UHT tej 2,8% , 1l",,285.0,,,0,,285.0,
+2026-12-21,2026-12-20,3,new,Lidl,5998207700425,"Dunatej UHT tej 2,8% 1l",,285.0,,,0,,285.0,
+2026-12-21,2026-12-20,3,new,Lidl,lidl-0002501,"Pilos UHT tej 2,8%, 1l",,315.0,,,0,,315.0,
+2026-12-21,2026-12-20,4,new,Lidl,4025500175016,"UHT tej 1,5%, 1l",,255.0,,,0,,255.0,
+2026-12-21,2026-12-20,4,new,Lidl,5998207700418,"Dunatej UHT Tej 1,5%, 1l,",,255.0,,,0,,255.0,
+2026-12-21,2026-12-20,4,new,Lidl,lidl-0002473,"Pilos UHT tej 1,5% , 1l,",,279.0,,,0,,279.0,
+2026-12-21,2026-12-20,5,changed,Spar,5999886836504,Holnemvolt farm tejföl 20% 300g,1360.0,1423.33,4.657,0,0,1360.0,1423.33,4.657
+2026-12-21,2026-12-20,5,changed,Spar,5999884714972,A2 laktózmentes tejföl 20% 325g,2255.38,2353.85,4.366,0,0,2255.38,2353.85,4.366
+2026-12-21,2026-12-20,5,changed,Auchan,4014500034300,Zott Primo tejföl 20% 330 g,1473.0,1527.0,3.666,0,0,1473.0,1527.0,3.666
+2026-12-21,2026-12-20,5,new,Lidl,lidl-0001533,"Pilos Tejföl 20%,  175g,",,1022.86,,,0,,1022.86,
+2026-12-21,2026-12-20,5,new,Lidl,lidl-0001534,"Pilos Tejföl 20%,  450g",,997.78,,,0,,997.78,
+2026-12-21,2026-12-20,6,new,Lidl,lidl-0001532,"Pilos Tejföl 12%,  450g",,797.78,,,0,,797.78,
+2026-12-21,2026-12-20,6,new,Lidl,lidl-0001767,"Pilos Tejföl 12%,  175g",,851.43,,,0,,851.43,
+2026-12-21,2026-12-20,7,changed,Auchan,4014500514635,Zott Primo natúr élőflórás joghurt 150 g,767.0,867.0,13.038,0,0,767.0,867.0,13.038
+2026-12-21,2026-12-20,7,changed,Spar,5999884714675,Marton habart natúr joghurt 200g,1830.0,1915.0,4.645,0,0,1830.0,1915.0,4.645
+2026-12-21,2026-12-20,7,changed,Spar,spar-530093008,Tejmalom érlelt trappista db,4611.0,4799.0,4.077,0,0,4611.0,4799.0,4.077
+2026-12-21,2026-12-20,7,new,Lidl,5997536115177,"Danone Activia Pille élőflórás, natúr joghurt 4 x 125 g (500 g)",,790.0,,,0,,790.0,
+2026-12-21,2026-12-20,7,new,Lidl,lidl-0028833,"Milbona Natúr joghurt, 2féle ,, 500g",,458.0,,,0,,458.0,
+2026-12-21,2026-12-20,7,new,Lidl,lidl-6407031,Pilos Natúr joghurt 3%   175g,,485.71,,,0,,485.71,
+2026-12-21,2026-12-20,7,new,Lidl,lidl-6417789,"Pilos Natúr joghurt 3,0% , 1 kg",,455.0,,,0,,455.0,
+2026-12-21,2026-12-20,7,new,Lidl,lidl-6418141,"Pilos Natúr joghurt 0,1% , 175g",,428.57,,,0,,428.57,
+2026-12-21,2026-12-20,7,new,Lidl,lidl-6419471,"Pilos Natúr joghurt 0,1%  175g",,428.57,,,0,,428.57,
+2026-12-21,2026-12-20,8,changed,Spar,5999884714934,"Martontej A2 Prémium ívókefir 0,5 l",1201.94,1310.68,9.047,0,0,1201.94,1310.68,9.047
+2026-12-21,2026-12-20,8,gone,Auchan,5999885078165,Pusztaszabolcsi kefir 230 g,1561.0,,,0,,1561.0,,
+2026-12-21,2026-12-20,8,new,Lidl,lidl-0001624,"Pilos Kefir natúr 3,5%,  175g,",,622.86,,,0,,622.86,
+2026-12-21,2026-12-20,8,new,Lidl,lidl-0001695,"Pilos Kaukázusi kefir 2,7%,  450g,",,842.22,,,0,,842.22,
+2026-12-21,2026-12-20,8,new,Lidl,lidl-6417246,"Hazank kincsei Zselici kefír 3,6%  200g",,795.0,,,0,,795.0,
+2026-12-21,2026-12-20,9,changed,Aldi,aldi-320555,Milsani rögös túró 500g,1238.0,1358.0,9.693,0,0,1238.0,1358.0,9.693
+2026-12-21,2026-12-20,9,changed,Spar,5999886836054,"Holn.Farm túró félzsíros 1,2% 500g",1622.0,1698.0,4.686,0,0,1622.0,1698.0,4.686
+2026-12-21,2026-12-20,9,new,Lidl,lidl-0001127,"Pilos Tehéntúró 10%,  zsírszegény, 500g",,1298.0,,,0,,1298.0,
+2026-12-21,2026-12-20,9,new,Lidl,lidl-0001537,"Pilos Tégelyes tehéntúró,  250g",,1356.0,,,0,,1356.0,
+2026-12-21,2026-12-20,9,new,Lidl,lidl-0001538,"Pilos Tehéntúró 25%,  500g",,1358.0,,,0,,1358.0,
+2026-12-21,2026-12-20,9,new,Lidl,lidl-0001628,"Pilos Tehéntúró 10%, zsírszegény,  250g,",,1156.0,,,0,,1156.0,
+2026-12-21,2026-12-20,9,new,Lidl,lidl-0072115,"Pilos Tehéntúró 0% , 250g",,876.0,,,0,,876.0,
+2026-12-21,2026-12-20,10,new,Lidl,2824110000000,Magyar és Finom Trappista sajt  ca. 300g,,2889.0,,,0,,2889.0,
+2026-12-21,2026-12-20,10,new,Lidl,lidl-0001956,"Pilos Trappista sajt   ca1,4kg",,2390.0,,,0,,2390.0,
+2026-12-21,2026-12-20,11,changed,Penny,8719200265097,Rama classic kenőmargarin 400 g,1197.5,1412.5,17.954,1,0,1412.5,1412.5,0.0
+2026-12-21,2026-12-20,11,gone,Auchan,8719200265097,Rama classic kenőmargarin 400 g,1248.0,,,0,,1248.0,,
+2026-12-21,2026-12-20,11,new,Lidl,lidl-0146969,"Vita D'or olívaolajos margarin  D vitaminnal, 39%, 250g",,1100.0,,,0,,1100.0,
+2026-12-21,2026-12-20,11,new,Lidl,lidl-5537243,"Vita D'or Margarin 39%,  500g",,638.0,,,0,,638.0,
+2026-12-21,2026-12-20,11,new,Spar,8719200265097,Rama classic kenőmargarin 400 g,,1420.0,,,0,,1420.0,
+2026-12-21,2026-12-20,12,new,Lidl,lidl-0059587,"Pilos vaj,  250g",,1836.0,,,0,,1836.0,
+2026-12-21,2026-12-20,12,new,Lidl,lidl-0070996,"Milbona Golden Hills Eredeti ír vaj,  250g",,2340.0,,,0,,2340.0,
+2026-12-21,2026-12-20,12,new,Lidl,lidl-6411395,"Pilos Teavaj, 82% , 125g",,2552.0,,,1,,3000.0,
+2026-12-21,2026-12-20,12,new,Lidl,lidl-7400119,"Deluxe Camargue vaj, tengeri sóval , 250g",,2380.0,,,0,,2380.0,
+2026-12-21,2026-12-20,13,new,Lidl,lidl-6403382,"Hazánk Kincsei/Pilos  Vajkrém39%, többféle, , 250g",,2396.0,,,0,,2396.0,
+2026-12-21,2026-12-20,14,changed,Spar,5999886988074,Kla-Man mentes tyúktojás M 10 db,84.5,88.5,4.734,0,0,84.5,88.5,4.734
+2026-12-21,2026-12-20,14,changed,Spar,5999862885014,Pfeiffer mélyalmos tyúktojás 10 db ¨L¨,94.1,98.5,4.676,0,0,94.1,98.5,4.676
+2026-12-21,2026-12-20,14,changed,Spar,5999862885007,Pfeiffer mélyalmos tyúktojás 10 db ¨M¨,85.0,88.9,4.588,0,0,85.0,88.9,4.588
+2026-12-21,2026-12-20,14,changed,Spar,5999888057013,Duna-Hyb tyúktojás 10 db ¨L¨,94.6,98.9,4.545,0,0,94.6,98.9,4.545
+2026-12-21,2026-12-20,14,changed,Spar,5999886988067,Kla-Man mentes tyúktojás L 10 db,94.7,98.9,4.435,0,0,94.7,98.9,4.435
+2026-12-21,2026-12-20,14,changed,Spar,5999888057006,Duna-Hyb tyúktojás 10 db ¨M¨,86.4,89.9,4.051,0,0,86.4,89.9,4.051
+2026-12-21,2026-12-20,14,changed,Tesco,5998244711095,SZERENCSI MÉLYA. 10DB TOJÁS 530G M,79.9,79.9,0.0,1,1,85.9,87.9,2.328
+2026-12-21,2026-12-20,14,changed,Tesco,5998244711125,SZERENCSI EXTRA SÁRGA 10DB TOJÁS 530G M MÉRET,74.9,74.9,0.0,1,0,80.9,74.9,-7.417
+2026-12-21,2026-12-20,14,new,Lidl,5997877300287,Friss tojás M (free range) 10 db,,94.9,,,0,,94.9,
+2026-12-21,2026-12-20,14,new,Lidl,5997877301505,Farm Tojás farm tojás S 10 db,,49.9,,,0,,49.9,
+2026-12-21,2026-12-20,14,new,Lidl,5998171757685,"Szíjártó Jumbo +  mélyalmos tojás L-XL, 10db",,94.9,,,0,,94.9,
+2026-12-21,2026-12-20,14,new,Lidl,5999887122187,Szabadtartású Friss tojás M-L  10db,,94.9,,,0,,94.9,
+2026-12-21,2026-12-20,14,new,Lidl,5999887122194,"JóHázi Tojás, Mélyalmos  L-XL, 10 db",,94.9,,,0,,94.9,
+2026-12-21,2026-12-20,14,new,Lidl,lidl-0002773,"Friss tojás, A osztályú, M méretu,  10db,",,61.9,,,0,,61.9,
+2026-12-21,2026-12-20,14,new,Lidl,lidl-0003031,"Friss Tojás, A osztályú, M Méretű, 30db,",,58.63,,,0,,58.63,
+2026-12-21,2026-12-20,14,new,Lidl,lidl-6400664,"Friss tojás extra sárga. L méretu,,  10darab,",,74.9,,,0,,74.9,
+2026-12-21,2026-12-20,14,new,Lidl,lidl-6406337,"Mélyalmos tojás 10M,  10db",,74.9,,,0,,74.9,
+2026-12-21,2026-12-20,14,new,Lidl,lidl-6411312,"Friss, mélyalmos tojás  extra sárga, L méretű, 10db",,87.9,,,0,,87.9,
+2026-12-21,2026-12-20,15,new,Lidl,2823780000000,"Friss darabolt sertéscomb  csont nélkül, ca. 1,2kg",,1365.0,,,0,,1365.0,
+2026-12-21,2026-12-20,16,new,Lidl,2895130000000,"Karaj csont nélkül, darabolt    kg",,2099.0,,,0,,2099.0,
+2026-12-21,2026-12-20,16,new,Lidl,lidl-0002488,"Húsfarm Friss darabolt sertéskaraj lánccal,  kg",,1535.0,,,0,,1535.0,
+2026-12-21,2026-12-20,16,new,Lidl,lidl-0185519,"Sertéskaraj szeletek, 800g",,1998.75,,,0,,1998.75,
+2026-12-21,2026-12-20,16,new,Lidl,lidl-6401703,"Húsfarm Szeletelt sertéskaraj,csont nélkül ,400g",,2697.5,,,0,,2697.5,
+2026-12-21,2026-12-20,17,changed,Penny,penny-197,Újházi tyúk belsőség nélkül kg,839.0,749.0,-10.727,0,1,839.0,839.0,0.0
+2026-12-21,2026-12-20,17,new,Lidl,2831980000000,"Hazám tyúkja egész csirke, 1kg",,1849.0,,,0,,1849.0,
+2026-12-21,2026-12-20,17,new,Lidl,lidl-0001588,"Húsfarm Friss csirke kizsigerelve,kg",,915.0,,,0,,915.0,
+2026-12-21,2026-12-20,17,new,Lidl,lidl-0007634,"Húsfarm Csirke GMO-mentes,   kg",,1469.0,,,0,,1469.0,
+2026-12-21,2026-12-20,17,new,Lidl,lidl-0008303,"Húsfarm friss tyúk  1-1,5kg",,839.0,,,0,,839.0,
+2026-12-21,2026-12-20,18,changed,Penny,penny-10248,Kedvenc Hentese friss csirkemellfilé kg,1630.0,1979.0,21.411,1,0,1979.0,1979.0,0.0
+2026-12-21,2026-12-20,18,changed,Tesco,2856090000000,CSIRKE MELLFILÉ VÁKUMCS Ft/kg,1639.0,1569.0,-4.271,1,1,1779.0,1779.0,0.0
+2026-12-21,2026-12-20,18,new,Lidl,2823500000000,"Friss Csirkemellfilé csemegepultos , kg",,1979.0,,,0,,1979.0,
+2026-12-21,2026-12-20,18,new,Lidl,2895800000000,"Csirkemell tokány, kg",,1859.0,,,0,,1859.0,
+2026-12-21,2026-12-20,18,new,Lidl,lidl-0009810,"Húsfarm Csirkemellfilé , kg",,1979.0,,,0,,1979.0,
+2026-12-21,2026-12-20,18,new,Lidl,lidl-6417399,"Húsfarm Felezett csirkemell, 650g",,2198.46,,,0,,2198.46,
+2026-12-21,2026-12-20,18,new,Lidl,lidl-6417416,"Húsfarm Háztáji GMO-mentes  csirkemellfilé, 650g",,3844.62,,,0,,3844.62,
+2026-12-21,2026-12-20,19,new,Lidl,2895200000000,"Friss csirkecomb , kg",,755.0,,,0,,755.0,
+2026-12-21,2026-12-20,20,new,Lidl,lidl-0001373,"Húsfarm Friss csirkeszárny 2 ízületes , kg",,689.0,,,0,,689.0,
+2026-12-21,2026-12-20,20,new,Lidl,lidl-0001858,"Húsfarm Friss csirkeszárny 2 ízületes,  700g",,898.57,,,0,,898.57,
+2026-12-21,2026-12-20,20,new,Lidl,lidl-6406297,"Húsfarm Háztáji csirkeszárny 2-ízületes GMO-mentes,  700g",,1698.57,,,0,,1698.57,
+2026-12-21,2026-12-20,21,new,Lidl,2884940000000,Pulykamell  kg,,2999.0,,,0,,2999.0,
+2026-12-21,2026-12-20,21,new,Lidl,lidl-0006908,"Húsfarm Friss pulykamellfilé csont és bőr nélkül , kg",,2999.0,,,0,,2999.0,
+2026-12-21,2026-12-20,22,changed,Spar,5999572170127,Major étkezési sertészsír 900g,887.78,927.78,4.506,0,0,887.78,927.78,4.506
+2026-12-21,2026-12-20,22,changed,Spar,5999572170561,Major sertészsír 500g,912.0,950.0,4.167,0,0,912.0,950.0,4.167
+2026-12-21,2026-12-20,22,new,Lidl,09038127,"Sertészsír, 1kg",,949.0,,,0,,949.0,
+2026-12-21,2026-12-20,22,new,Lidl,5998002040436,Kometa étkezési sertészsír,,797.5,,,0,,797.5,
+2026-12-21,2026-12-20,22,new,Lidl,lidl-6416412,Hazánk Kincsei Sertészsír  1000g,,949.0,,,0,,949.0,
+2026-12-21,2026-12-20,23,changed,Spar,5999033895675,S-Budget füst ízesítésű virsli csirkehúsból g,2035.71,1707.14,-16.14,0,0,2035.71,1707.14,-16.14
+2026-12-21,2026-12-20,23,new,Lidl,5995662650548,"Alföldi Baromfi virsli, műbeles, 500g",,1110.0,,,0,,1110.0,
+2026-12-21,2026-12-20,23,new,Lidl,5995663968673,Sága füstli 280g,,3996.43,,,0,,3996.43,
+2026-12-21,2026-12-20,23,new,Lidl,5998002047787,"Kométa Frankfurti virsli,  500g",,3198.0,,,0,,3198.0,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-5509051,"Pikok Pure Füstölt pulykavirsli,  200g",,2745.0,,,0,,2745.0,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-5532576,"Pikok Füstölt virsli,  200g",,2995.0,,,0,,2995.0,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-5561407,Pikok Virsli chedar sajttal  2x90g,,3327.78,,,0,,3327.78,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-6408691,"Pikok Sertés műbeles virsli (51%) , 500g",,1518.0,,,0,,1518.0,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-6408926,"Pikok Frisli virsli csirkehúsból ,  140g",,1707.14,,,0,,1707.14,
+2026-12-21,2026-12-20,23,new,Lidl,lidl-6716168,"Pikok Pure Bécsi virsli sajtos/klasszik SK3 , 200g",,4495.0,,,0,,4495.0,
+2026-12-21,2026-12-20,24,changed,Spar,5998003138835,"Pick Sertéspárizsi normál/füst ízű, ,  400g",1760.0,1722.5,-2.131,0,0,1760.0,1722.5,-2.131
+2026-12-21,2026-12-20,24,gone,Tesco,5998003127570,Pick sertéspárizsi 400g,1722.5,,,0,,1722.5,,
+2026-12-21,2026-12-20,24,new,Lidl,5995885823736,"Gallicoop Baromfipárizsi 51% , 500g",,738.0,,,0,,738.0,
+2026-12-21,2026-12-20,24,new,Lidl,5998003138835,"Pick Sertéspárizsi normál/füst ízű, ,  400g",,1722.5,,,0,,1722.5,
+2026-12-21,2026-12-20,24,new,Lidl,lidl-0001124,"Pikok Sertéspárizsi,  500g",,978.0,,,0,,978.0,
+2026-12-21,2026-12-20,24,new,Lidl,lidl-6404521,"Pikok Pulykapárizsi, többféle, ,  500g",,1090.0,,,0,,1090.0,
+2026-12-21,2026-12-20,24,new,Lidl,lidl-6406333,"Pikok Baromfipárizsi / Füst ízesítésű baromfipárizsi 67%,,  500g",,798.0,,,0,,798.0,
+2026-12-21,2026-12-20,24,new,Spar,5998003127570,Pick sertéspárizsi 400g,,1722.5,,,0,,1722.5,
+2026-12-21,2026-12-20,25,new,Lidl,5998003166036,"Pick Turista téliszalámi,  380g",,10497.37,,,0,,10497.37,
+2026-12-21,2026-12-20,25,new,Lidl,lidl-0004893,"Hazánk Kincsei Téli szalámi,  , 400g,",,4572.5,,,0,,4572.5,
+2026-12-21,2026-12-20,26,new,Lidl,lidl-0001969,"Pikok Szeletelt pulykamellsonka,  100g",,3190.0,,,0,,3190.0,
+2026-12-21,2026-12-20,26,new,Lidl,lidl-6406160,"Pikok Pure Pulykamellsonka, szeletelt, adalékmentes,  100g",,4990.0,,,0,,4990.0,
+2026-12-21,2026-12-20,26,new,Lidl,lidl-6413846,"Pikok, Toast sonka pulyka 100 g szeletelt",,2890.0,,,0,,2890.0,
+2026-12-21,2026-12-20,27,changed,Penny,penny-100027,Karát mester sonka 98%**,3990.0,5990.0,50.125,1,0,5990.0,5990.0,0.0
+2026-12-21,2026-12-20,27,changed,Aldi,aldi-715574,Prosciutto Cotto 150g,5660.0,3526.67,-37.691,0,0,5660.0,3526.67,-37.691
+2026-12-21,2026-12-20,27,changed,Penny,penny-10468,Karát prágai minőségi sonka**,5690.0,3690.0,-35.149,0,1,5690.0,5690.0,0.0
+2026-12-21,2026-12-20,27,gone,Aldi,aldi-512652001,Prémium sertéssonka 150g,4566.67,,,0,,4566.67,,
+2026-12-21,2026-12-20,27,gone,Aldi,aldi-512652002,Prémium sertéssonka 150g,4566.67,,,0,,4566.67,,
+2026-12-21,2026-12-20,27,new,Lidl,8586022774683,Finonimo sertés sonka**,,2075.0,,,0,,2075.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-0001929,"Pikok Szeletelt főtt sonka,  100g",,4790.0,,,0,,4790.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-0010947,"Dulano Sült sonka,  100g",,5590.0,,,0,,5590.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-0130791,"Dulano Selection Prosciutto Cotto INT,  150g",,3860.0,,,0,,3860.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6407087,Pikok Szeletelt sertés szendvicssonka  200g,,2825.0,,,0,,2825.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6409052,"Pikok Sertés combsonka,  200g",,5595.0,,,0,,5595.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6700466,"Pikok Prágai sonka,  100g",,5490.0,,,0,,5490.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6700550,"Pikok Sertéssonka,  100g",,3890.0,,,0,,3890.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6702572,"Pikok Sült sonka,  100g",,5790.0,,,0,,5790.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6703773,"Pikok, Sertés combsonka, 100g",,4790.0,,,0,,4790.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6707522,"Pikok Pure szeletelt combsonka,  100g",,5990.0,,,0,,5990.0,
+2026-12-21,2026-12-20,27,new,Lidl,lidl-6718140,"Pikok Pure Sült sonka , 100g",,5990.0,,,0,,5990.0,
+2026-12-21,2026-12-20,28,new,Lidl,lidl-0080219,Alma piros 4db,,128.75,,,0,,128.75,
+2026-12-21,2026-12-20,28,new,Lidl,lidl-0080229,"Pirosalma 1,5kg",,323.33,,,0,,323.33,
+2026-12-21,2026-12-20,28,new,Lidl,lidl-0080245,Pirosalma kg Idared,,369.0,,,0,,369.0,
+2026-12-21,2026-12-20,28,new,Lidl,lidl-0080334,"Alma, Shampion kg",,319.0,,,0,,319.0,
+2026-12-21,2026-12-20,29,new,Lidl,lidl-0080275,Körte kg Alejandrina,,639.0,,,0,,639.0,
+2026-12-21,2026-12-20,29,new,Lidl,lidl-0080281,Körte 1kg,,529.0,,,0,,529.0,
+2026-12-21,2026-12-20,29,new,Lidl,lidl-0080298,Körte kg Piros,,1049.0,,,0,,1049.0,
+2026-12-21,2026-12-20,29,new,Lidl,lidl-0080329,Körte kg Conference,,555.0,,,0,,555.0,
+2026-12-21,2026-12-20,29,new,Lidl,lidl-0081293,Körte Lucas kg,,549.0,,,0,,549.0,
+2026-12-21,2026-12-20,29,new,Penny,penny-201,Lucas körte lédig kg,,549.0,,,0,,549.0,
+2026-12-21,2026-12-20,29,new,Penny,penny-368,Novembra körte lédig kg,,899.0,,,0,,899.0,
+2026-12-21,2026-12-20,29,new,Penny,penny-578,Vilmos körte kg,,999.0,,,0,,999.0,
+2026-12-21,2026-12-20,29,new,Penny,penny-580,Bosc kobak körte lédig kg,,999.0,,,0,,999.0,
+2026-12-21,2026-12-20,30,new,Lidl,lidl-0080801,Eper 250g,,4444.0,,,0,,4444.0,
+2026-12-21,2026-12-20,31,new,Lidl,lidl-0080000,Banán kg,,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,31,new,Lidl,lidl-0080008,Banán fürt 5db-os,,99.8,,,0,,99.8,
+2026-12-21,2026-12-20,32,new,Lidl,lidl-0080160,Citrom lédig,,799.0,,,0,,799.0,
+2026-12-21,2026-12-20,32,new,Lidl,lidl-0080170,Citrom 500g,,1198.0,,,0,,1198.0,
+2026-12-21,2026-12-20,32,new,Lidl,lidl-0080171,Citrom 750g,,1065.33,,,0,,1065.33,
+2026-12-21,2026-12-20,33,changed,Spar,8414606608195,Narancs 1 kg,499.0,679.0,36.072,1,0,679.0,679.0,0.0
+2026-12-21,2026-12-20,33,changed,Aldi,aldi-166623,Narancs prémium lédig,999.0,659.0,-34.034,0,0,999.0,659.0,-34.034
+2026-12-21,2026-12-20,33,changed,Spar,8414870905877,Narancs 1kg,1199.0,1499.0,25.021,1,0,1499.0,1499.0,0.0
+2026-12-21,2026-12-20,33,new,Lidl,lidl-0080135,Narancs lédig,,699.0,,,0,,699.0,
+2026-12-21,2026-12-20,33,new,Lidl,lidl-0080142,Narancs 2kg,,647.5,,,0,,647.5,
+2026-12-21,2026-12-20,33,new,Lidl,lidl-0080143,Narancs 3kg,,548.33,,,0,,548.33,
+2026-12-21,2026-12-20,34,changed,Penny,penny-298,Magyar fürtös paradicsom lé  kg,745.0,899.0,20.671,0,0,745.0,899.0,20.671
+2026-12-21,2026-12-20,34,new,Lidl,lidl-0082465,"Fürtös paradicsom, 1kg",,745.0,,,0,,745.0,
+2026-12-21,2026-12-20,34,new,Lidl,lidl-0082488,Paradicsom 1kg,,499.0,,,0,,499.0,
+2026-12-21,2026-12-20,35,changed,Penny,penny-375,Lecsópaprika 750gr,1222.67,1465.33,19.847,0,0,1222.67,1465.33,19.847
+2026-12-21,2026-12-20,35,new,Lidl,lidl-0082535,TV paprika kg,,1199.0,,,0,,1199.0,
+2026-12-21,2026-12-20,35,new,Lidl,lidl-0082651,Lecsópaprika 750g,,1198.67,,,0,,1198.67,
+2026-12-21,2026-12-20,36,changed,Penny,penny-432,Sárgarépa lédig kg,299.0,185.0,-38.127,0,1,299.0,299.0,0.0
+2026-12-21,2026-12-20,36,new,Lidl,lidl-0082755,Sárgarépa lédig,,239.0,,,1,,349.0,
+2026-12-21,2026-12-20,36,new,Lidl,lidl-0082761,Sárgarépa 1kg,,489.0,,,0,,489.0,
+2026-12-21,2026-12-20,36,new,Lidl,lidl-0082763,Sárgarépa 2kg,,299.0,,,0,,299.0,
+2026-12-21,2026-12-20,36,new,Lidl,lidl-0082781,Csomós répa db,,89.8,,,0,,89.8,
+2026-12-21,2026-12-20,37,changed,Penny,penny-239,Petrezselyemgyökér lédig kg,444.0,1299.0,192.568,1,0,699.0,1299.0,85.837
+2026-12-21,2026-12-20,37,changed,Spar,24736008,Petrezselyemgyökér lédig,999.0,1299.0,30.03,1,0,1299.0,1299.0,0.0
+2026-12-21,2026-12-20,37,new,Lidl,lidl-0082800,Petrezselyemgyökér lédig,,1299.0,,,0,,1299.0,
+2026-12-21,2026-12-20,37,new,Lidl,lidl-0082803,Petrezselyemgyökér zölddel,,137.8,,,0,,137.8,
+2026-12-21,2026-12-20,37,new,Lidl,lidl-0082804,Petrezselyemgyökér 500g,,898.0,,,0,,898.0,
+2026-12-21,2026-12-20,38,changed,Aldi,aldi-680625,Kígyóuborka,289.0,399.0,38.062,0,0,289.0,399.0,38.062
+2026-12-21,2026-12-20,38,new,Lidl,lidl-0082231,"Kígyóuborka db, min. 300g",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,39,new,Lidl,lidl-0082706,Fokhagyma db,,119.0,,,0,,119.0,
+2026-12-21,2026-12-20,39,new,Lidl,lidl-0082711,Fokhagyma 200g,,95.0,,,0,,95.0,
+2026-12-21,2026-12-20,40,changed,Penny,penny-518,Vöröshagyma lédig  kg,129.0,195.0,51.163,0,0,129.0,195.0,51.163
+2026-12-21,2026-12-20,40,new,Lidl,lidl-0083325,Vöröshagyma lédig,,129.0,,,0,,129.0,
+2026-12-21,2026-12-20,40,new,Lidl,lidl-0083327,Vöröshagyma 3db,,86.33,,,0,,86.33,
+2026-12-21,2026-12-20,40,new,Lidl,lidl-0083331,Vöröshagyma 1kg,,225.0,,,0,,225.0,
+2026-12-21,2026-12-20,40,new,Lidl,lidl-0083333,Vöröshagyma 2kg,,189.5,,,0,,189.5,
+2026-12-21,2026-12-20,41,new,Lidl,lidl-0083235,Piros burgonya kg,,285.0,,,0,,285.0,
+2026-12-21,2026-12-20,41,new,Lidl,lidl-0083244,Burgonya 2kg hálós,,194.5,,,0,,194.5,
+2026-12-21,2026-12-20,41,new,Lidl,lidl-0083265,Sárga burgonya kg,,285.0,,,0,,285.0,
+2026-12-21,2026-12-20,41,new,Lidl,lidl-0083386,Piros burgonya 5kg,,279.8,,,0,,279.8,
+2026-12-21,2026-12-20,43,changed,Penny,penny-531,Fejes káposzta lédig  kg,169.0,205.0,21.302,0,0,169.0,205.0,21.302
+2026-12-21,2026-12-20,43,new,Lidl,lidl-0082955,"Fejeskáposzta, 1kg",,195.0,,,0,,195.0,
+2026-12-21,2026-12-20,44,new,Lidl,lidl-0082960,Kelkáposzta kg,,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,45,changed,Penny,penny-347,Karfiol db,1199.0,1299.0,8.34,0,0,1199.0,1299.0,8.34
+2026-12-21,2026-12-20,45,changed,Spar,5999860766186,Karfiol db,1199.0,1299.0,8.34,1,0,1299.0,1299.0,0.0
+2026-12-21,2026-12-20,45,new,Lidl,lidl-0082876,Karfiol db,,1199.0,,,0,,1199.0,
+2026-12-21,2026-12-20,46,changed,Aldi,aldi-640026,Lipóti Kovászos szel. Kenyér,1138.0,738.0,-35.149,0,0,1138.0,738.0,-35.149
+2026-12-21,2026-12-20,46,gone,Spar,5999501710271,SPAR fehér kenyér 500 g,898.0,,,0,,898.0,,
+2026-12-21,2026-12-20,46,gone,Spar,5999880160100,"Jókenyér búzakenyér 0,5 kg",1378.0,,,0,,1378.0,,
+2026-12-21,2026-12-20,46,gone,Spar,5999880160117,Jókenyér búzakenyér 1 kg,1199.0,,,0,,1199.0,,
+2026-12-21,2026-12-20,46,new,Lidl,5998704125127,"Ritmus Pont cipó , 500g",,1398.0,,,0,,1398.0,
+2026-12-21,2026-12-20,46,new,Lidl,5998706906434,"Kemencés kedvencek, fehér kenyér  400g",,397.5,,,0,,397.5,
+2026-12-21,2026-12-20,46,new,Lidl,5999885496471,"Régi idők roppanós kenyere, 500g",,998.0,,,0,,998.0,
+2026-12-21,2026-12-20,46,new,Lidl,lidl-0004125,"Házi vekni, 500g",,798.0,,,0,,798.0,
+2026-12-21,2026-12-20,46,new,Lidl,lidl-6414556,"Tastino Szeletelt fehér kenyér, 1kg",,849.0,,,0,,849.0,
+2026-12-21,2026-12-20,46,new,Lidl,lidl-6414557,"Tastino Szeletelt fehér kenyér , 500g",,1138.0,,,0,,1138.0,
+2026-12-21,2026-12-20,46,new,Spar,5998706900043,SPAR fehér kenyér 500 g,,898.0,,,0,,898.0,
+2026-12-21,2026-12-20,47,gone,Spar,5999501710806,"Félbarna kenyér 0,5 kg",898.0,,,0,,898.0,,
+2026-12-21,2026-12-20,47,gone,Spar,5999563679431,Pilisi félbarna kenyér 750g,1265.33,,,0,,1265.33,,
+2026-12-21,2026-12-20,47,new,Lidl,lidl-0001921,"Kemencés kedvencek  teljes kiőrlésű kenyér és félbarna kenyér, 400g",,447.5,,,0,,447.5,
+2026-12-21,2026-12-20,47,new,Lidl,lidl-0004027,"Félbarna kenyér, 1kg",,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,47,new,Lidl,lidl-6409024,"Kovászos cipó, 400g,",,1372.5,,,0,,1372.5,
+2026-12-21,2026-12-20,47,new,Lidl,lidl-6412292,"Nosztalgia Vekni Kovásszal, 330g",,1209.09,,,0,,1209.09,
+2026-12-21,2026-12-20,47,new,Spar,5998706901149,"Félbarna kenyér 0,5 kg",,898.0,,,0,,898.0,
+2026-12-21,2026-12-20,48,new,Lidl,5998706906441,"Kemencés kedvencek  (teljes kiőrlésű kenyér és félbarna kenyér) vegyes karton, 400g",,447.5,,,0,,447.5,
+2026-12-21,2026-12-20,48,new,Spar,5998706500229,Teljeskiőrlésű kenyér 400 g,,622.5,,,0,,622.5,
+2026-12-21,2026-12-20,49,gone,Spar,5997971305317,Aranycipó vidéki rozsos kenyér 500 g,918.0,,,0,,918.0,,
+2026-12-21,2026-12-20,49,gone,Spar,spar-503055002,Bajor sötét rozsos cipó 500g,1778.0,,,0,,1778.0,,
+2026-12-21,2026-12-20,49,new,Lidl,5998706902542,"Rozskenyér (szeletelt, csomagolt) 500g",,578.0,,,0,,578.0,
+2026-12-21,2026-12-20,49,new,Lidl,5999086514981,"Vitajó magvas / barna cipó,  , 500g",,1398.0,,,0,,1398.0,
+2026-12-21,2026-12-20,49,new,Lidl,5999563677864,"Burgonyás rozsos kenyér,  500g",,1318.0,,,0,,1318.0,
+2026-12-21,2026-12-20,49,new,Lidl,5999563679721,"Pilis Kovászos rozscipó, 400g",,1747.5,,,0,,1747.5,
+2026-12-21,2026-12-20,49,new,Lidl,5999880160971,"Jó Kenyér rozskenyér,  szeletelt, 500g,",,1318.0,,,0,,1318.0,
+2026-12-21,2026-12-20,49,new,Lidl,5999880160988,"L-Wellnesskenyér szeletelt,  500g,",,1398.0,,,0,,1398.0,
+2026-12-21,2026-12-20,50,gone,Auchan,8076800195057,Barilla Spaghetti szálas durum száraztészta 500 g,1998.0,,,0,,1998.0,,
+2026-12-21,2026-12-20,50,gone,Auchan,8076802085738,Barilla Penne Rigate apró durum száraztészta 500 g,1998.0,,,0,,1998.0,,
+2026-12-21,2026-12-20,50,new,Lidl,8076800195057,Barilla Spaghetti szálas durum száraztészta 500 g,,1298.0,,,0,,1298.0,
+2026-12-21,2026-12-20,50,new,Lidl,8076802085738,Barilla Penne Rigate apró durum száraztészta 500 g,,1298.0,,,0,,1298.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-0003919,"Combino Spagetti, 4 tojásos száraztészta, 500g,",,710.0,,,0,,710.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-0004431,"Combino Fusilli durum , 500g",,650.0,,,0,,650.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-0019089,"Combino Penne durum, 500g",,650.0,,,0,,650.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-0027325,"Combino Spagetti durum, 1kg",,629.0,,,0,,629.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-0038954,"Combino Spagetti durum, 500g",,650.0,,,0,,650.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-6403654,"Combino Makaróni 4 tojásos, 500g",,870.0,,,0,,870.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-6405700,"Combino Orsó, 4 tojásos,500g",,870.0,,,0,,870.0,
+2026-12-21,2026-12-20,50,new,Lidl,lidl-6414029,"Combino Spagetti in Bronzo form, 500g",,798.0,,,0,,798.0,
+2026-12-21,2026-12-20,51,changed,Penny,penny-32227,Gust/penny napraforgóétolaj,709.0,699.0,-1.41,0,0,709.0,699.0,-1.41
+2026-12-21,2026-12-20,51,new,Lidl,lidl-0002076,Vita D'or Napraforgóolaj 1l,,709.0,,,0,,709.0,
+2026-12-21,2026-12-20,52,changed,Spar,5999862811006,Szigetliszt búzafinomliszt BL55 1kg,207.0,217.0,4.831,0,0,207.0,217.0,4.831
+2026-12-21,2026-12-20,52,new,Lidl,lidl-0002118,"Belbake Búzafinomliszt BL-55,  1kg",,177.0,,,0,,177.0,
+2026-12-21,2026-12-20,53,new,Lidl,lidl-0002117,"Belbake Búzarétesliszt BFF-55,  1kg",,205.0,,,0,,205.0,
+2026-12-21,2026-12-20,54,gone,Spar,5998571525020,Diamant Kristálycukor 1kg,341.0,,,0,,341.0,,
+2026-12-21,2026-12-20,54,new,Lidl,5906340630622,"Kristálycukor , 1kg",,315.0,,,0,,315.0,
+2026-12-21,2026-12-20,54,new,Lidl,5998571525020,Diamant Kristálycukor 1kg,,315.0,,,0,,315.0,
+2026-12-21,2026-12-20,55,gone,Aldi,5998571551142,Diamant porcukor 500g,518.0,,,0,,518.0,,
+2026-12-21,2026-12-20,55,new,Lidl,5998571551142,Diamant porcukor 500g,,510.0,,,0,,510.0,
+2026-12-21,2026-12-20,56,new,Lidl,lidl-0002262,"Freshona Morzsolt szuperédes kukorica, (6410434)( 285g) TZ, 425ml,",,1154.39,,,0,,1154.39,
+2026-12-21,2026-12-20,56,new,Lidl,lidl-0028424,"Freshona Csemegekukorica, 425ml ( 285g)",,1049.12,,,0,,1049.12,
+2026-12-21,2026-12-20,56,new,Lidl,lidl-6410435,"Freshona Csemege Kukorica  (285g), 425ml",,1049.12,,,0,,1049.12,
+2026-12-21,2026-12-20,56,new,Spar,5998094542832,Rege morzsolt szuperédes csemegekukorica 340 g,,1400.0,,,0,,1400.0,
+2026-12-21,2026-12-20,57,changed,Penny,penny-3624,Z.kert csemegeuborka 6-9cm,1425.71,1711.43,20.041,0,0,1425.71,1711.43,20.041
+2026-12-21,2026-12-20,57,new,Lidl,5998324185020,"Zengő Csemegeuborka, 6-9cm  680g ( 360g)",,1275.0,,,0,,1275.0,
+2026-12-21,2026-12-20,57,new,Lidl,lidl-0003265,"Freshona Cornichons csemege uborka, ( 370g) 720ml,",,1932.43,,,0,,1932.43,
+2026-12-21,2026-12-20,57,new,Lidl,lidl-0028341,"Freshona Csemegeuborka édes-fűszeres, (ATg: 360g) 720ml",,1802.78,,,0,,1802.78,
+2026-12-21,2026-12-20,57,new,Lidl,lidl-0038719,"Freshona Csemegeuborka 8-10 cm, ( 360g), 720ml",,1663.89,,,0,,1663.89,
+2026-12-21,2026-12-20,58,new,Lidl,lidl-0003644,"Sondey Háztartási keksz, 200g",,1425.0,,,0,,1425.0,
+2026-12-21,2026-12-20,58,new,Lidl,lidl-0004818,"Sondey Háztartási keksz, 1kg",,1199.0,,,0,,1199.0,
+2026-12-21,2026-12-20,59,new,Lidl,lidl-0001082,"Freshona Extra zsenge zöldborsó, gyf. , 450g,",,753.33,,,0,,753.33,
+2026-12-21,2026-12-20,60,changed,Aldi,aldi-638045,Hasábburgonya 1kg,619.0,499.0,-19.386,0,0,619.0,499.0,-19.386
+2026-12-21,2026-12-20,60,new,Lidl,lidl-0001042,Harvest Basket Hasábburgonya 9x9 1kg,,619.0,,,0,,619.0,
+2026-12-21,2026-12-20,60,new,Lidl,lidl-0001097,"Harvest Basket Hasábburgonya 7x7, 1kg",,649.0,,,0,,649.0,
+2026-12-21,2026-12-20,61,changed,Auchan,5998815128062,Hohes C Classic narancs-acerola  gyümölcslé 1 l,899.0,899.0,0.0,0,1,899.0,999.0,11.123
+2026-12-21,2026-12-20,61,changed,Auchan,5998815128109,Hohes C Mild narancs-acerola gyümölcslé 100% 1 l,899.0,899.0,0.0,1,0,999.0,899.0,-10.01
+2026-12-21,2026-12-20,61,new,Auchan,5998815128314,"Hohes C Classic narancs gyümölcslé gyümölcshússal, acerolával 1 l",,899.0,,,1,,999.0,
+2026-12-21,2026-12-20,61,new,Lidl,lidl-0002973,"Solevita Narancslé, 100% 1l",,529.0,,,0,,529.0,
+2026-12-21,2026-12-20,61,new,Lidl,lidl-5503815,"Solevita Narancslé 100%, 1l",,689.0,,,0,,689.0,
+2026-12-21,2026-12-20,62,changed,Tesco,0000090087011,Rauch Happy Day 100% almalé 1 l,629.0,629.0,0.0,1,1,1029.0,1099.0,6.803
+2026-12-21,2026-12-20,62,new,Lidl,lidl-0002969,"Solevita Almalé , 1l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,62,new,Lidl,lidl-0027089,"Solevita Bio almalé rostos , 1l",,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,62,new,Lidl,lidl-6405077,"Solevita Almalé 100%, 1l",,455.0,,,0,,455.0,
+2026-12-21,2026-12-20,62,new,Lidl,lidl-6405962,"Almalé 100%,  1l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,62,new,Lidl,lidl-6416626,"Solevita Bio Almalé, 100%",,875.0,,,0,,875.0,
+2026-12-21,2026-12-20,63,changed,Auchan,8719200255104,Rama Buttery Taste 70% zsírtartalmú margarin 250 g,1516.0,1816.0,19.789,0,0,1516.0,1816.0,19.789
+2026-12-21,2026-12-20,63,changed,Auchan,8719200198869,Rama 70% zsírtartalmú margarin 250 g,1516.0,1600.0,5.541,0,0,1516.0,1600.0,5.541
+2026-12-21,2026-12-20,63,new,Lidl,lidl-0003782,Vita D'or Sütő margarin 70% zsírtartalom  250g,,820.0,,,0,,820.0,
+2026-12-21,2026-12-20,63,new,Lidl,lidl-5529426,"Vita D'or Sütő margarin 70% zsírtartalom , 500g",,818.0,,,0,,818.0,
+2026-12-21,2026-12-20,64,new,Lidl,2819630000000,"Marha lábszár, kg",,3999.0,,,0,,3999.0,
+2026-12-21,2026-12-20,67,new,Lidl,lidl-0002593,"Saguaro Enyhe ásványvíz, 1,5l",,66.0,,,0,,66.0,
+2026-12-21,2026-12-20,67,new,Lidl,lidl-0002596,"Saguaro Szénsavmentes ásványvíz , 1,5l",,66.0,,,0,,66.0,
+2026-12-21,2026-12-20,67,new,Lidl,lidl-0002604,"Saguaro Szénsavas ásványvíz , 1,5l",,66.0,,,0,,66.0,
+2026-12-21,2026-12-20,67,new,Lidl,lidl-0003597,"Hazánk Kincsei Extra dús ásványvíz , 1,5l",,112.67,,,0,,112.67,
+2026-12-21,2026-12-20,68,changed,Aldi,aldi-643169,Bio növényi ital cukormentes mandula 1 l,419.0,319.0,-23.866,0,0,419.0,319.0,-23.866
+2026-12-21,2026-12-20,68,new,Lidl,lidl-0179288,Vemondo Bio csokoládés zabital . 1000ml,,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-0200305,"Vemondo Bio Zabital 0% cukor  , 1000ml",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-0202536,"Vemondo Barista zabital , 1l",,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-1018427,Vemondo Mogyoróital  1000ml,,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-5716126,Vemondo High Protein szójaital 1l,,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-6020275,"Vemondo Bio rizsital 12% , 1l",,419.0,,,0,,419.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-6020276,"Vemondo Bio zabital 10% , 1l",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-6020277,"Vemondo Bio Mandulaital 2,3% , 1l",,419.0,,,0,,419.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-6020278,"Vemondo Bio Mandulaital  cukormentes, 1l",,419.0,,,0,,419.0,
+2026-12-21,2026-12-20,68,new,Lidl,lidl-6020903,"Vemondo Bio Kókuszos rizsital , 1l",,419.0,,,0,,419.0,
+2026-12-21,2026-12-20,69,new,Lidl,5998207771166,"Magic Milk UHT laktózmentes, félzsíros tej 2,8% 1 l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,69,new,Lidl,8594166900264,"Pragolaktos Laktózmentes 3,5% UHT tej, 1l,",,449.0,,,0,,449.0,
+2026-12-21,2026-12-20,69,new,Lidl,lidl-0001239,"Pilos Friss Tej - friss, laktózmentes,  2,8%, 1l ,",,359.0,,,0,,359.0,
+2026-12-21,2026-12-20,69,new,Lidl,lidl-0208604,"Pilos laktózmentes UHT tej  2,8%, 1l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,69,new,Lidl,lidl-5532212,"Pilos Laktózmentes UHT tej 1,5%, 1l",,279.0,,,0,,279.0,
+2026-12-21,2026-12-20,69,new,Lidl,lidl-6405168,"Pilos Friss tej, laktózmentes,  1,5%, 1l,",,339.0,,,0,,339.0,
+2026-12-21,2026-12-20,69,new,Lidl,lidl-6414563,"Pilos Laktózmentes UHT tej 2,8% , 1l",,349.0,,,0,,349.0,
+2026-12-21,2026-12-20,70,changed,Penny,penny-20744,Sissy laktózmentes tejföl 20%,906.06,1075.76,18.729,1,0,1075.76,1075.76,0.0
+2026-12-21,2026-12-20,70,new,Lidl,lidl-6403934,"Pilos Tejföl 20% laktózmentes,  330g",,1075.76,,,0,,1075.76,
+2026-12-21,2026-12-20,71,new,Lidl,lidl-6405975,"Pilos Laktózmentes natúr joghurt,  150g",,560.0,,,0,,560.0,
+2026-12-21,2026-12-20,71,new,Lidl,lidl-6411396,Pilos Laktózmentes Görög joghurt 10%  330g,,906.06,,,0,,906.06,
+2026-12-21,2026-12-20,72,new,Lidl,lidl-6409245,"Pilos Laktózmentes kaukázusi kefír,  450ml",,886.67,,,0,,886.67,
+2026-12-21,2026-12-20,72,new,Lidl,lidl-6417429,"Pilos Laktózmentes kefír 3,5% , 175g",,851.43,,,0,,851.43,
+2026-12-21,2026-12-20,73,new,Lidl,lidl-6400666,"Pilos Laktózmentes tehéntúró,  250g,",,1660.0,,,0,,1660.0,
+2026-12-21,2026-12-20,74,new,Lidl,lidl-6402744,"Pilos Laktózmentes trappista sajt, 700g,",,3178.57,,,0,,3178.57,
+2026-12-21,2026-12-20,74,new,Lidl,lidl-6413216,Pilos Laktózmentes szeletelt trappista sajt  200g,,3475.0,,,0,,3475.0,
+2026-12-21,2026-12-20,75,changed,Auchan,8719200212305,Rama Lactose Free 70% zsírtartalmú margarin 250 g,1788.0,1600.0,-10.515,0,0,1788.0,1600.0,-10.515
+2026-12-21,2026-12-20,76,new,Lidl,lidl-6407562,"Pilos laktózmentes vaj,  250g",,3380.0,,,0,,3380.0,
+2026-12-21,2026-12-20,77,gone,Spar,5998207740018,Magic Milk laktózmentes natúr vajkrém 180 g,4716.67,,,1,,5550.0,,
+2026-12-21,2026-12-20,77,new,Lidl,5998207740018,Magic Milk laktózmentes natúr vajkrém 180 g,,4438.89,,,0,,4438.89,
+2026-12-21,2026-12-20,79,new,Lidl,5907653100659,"Balviten Gluténmentes répakenyér, 250g",,3996.0,,,0,,3996.0,
+2026-12-21,2026-12-20,79,new,Lidl,8008698043325,"Schär, Pan Carre kenyér, gluténmentes, 200g",,3475.0,,,0,,3475.0,
+2026-12-21,2026-12-20,79,new,Lidl,8008698043349,"Pan Carre Rustico Kenyér, 200g",,4795.0,,,0,,4795.0,
+2026-12-21,2026-12-20,79,new,Lidl,lidl-5506073,"Tastino Gluténmentes vekni, szeletelt,(MM TO, , 250g",,2460.0,,,0,,2460.0,
+2026-12-21,2026-12-20,80,changed,Spar,5999563458487,ÉDEN PRÉMIUM EASY PASTA CSICSERIBORSÓ TÉSZTA,4995.0,3045.0,-39.039,0,0,4995.0,3045.0,-39.039
+2026-12-21,2026-12-20,80,new,Lidl,5999885485321,CIVITA SPAGETTI SZÁRAZTÉSZTA GLUTÉNMEN. 450 g,,708.89,,,0,,708.89,
+2026-12-21,2026-12-20,81,changed,Aldi,aldi-107089,Főzőtejszín UHT 350ml,1128.57,1642.86,45.57,0,0,1128.57,1642.86,45.57
+2026-12-21,2026-12-20,81,new,Lidl,5998200746611,"Milli Főzőtejszín,  2x200ml",,2872.5,,,0,,2872.5,
+2026-12-21,2026-12-20,81,new,Lidl,lidl-0005320,"Pilos UHT főzőtejszín 20%, 500ml,",,1198.0,,,1,,1758.0,
+2026-12-21,2026-12-20,81,new,Lidl,lidl-0034596,"Pilos UHT Főzőkrém 22%, 200ml",,1645.0,,,0,,1645.0,
+2026-12-21,2026-12-20,81,new,Lidl,lidl-6413058,Pilos UHT Főzőtejszín 10%  200ml,,795.0,,,0,,795.0,
+2026-12-21,2026-12-20,81,new,Lidl,lidl-6415899,Pilos Laktózmentes főzőtejszín  UHT 20%,,1998.0,,,0,,1998.0,
+2026-12-21,2026-12-20,81,new,Lidl,lidl-6419759,"Pilos Főzőtejszín, 10%, 500 ml",,790.0,,,0,,790.0,
+2026-12-21,2026-12-20,82,new,Lidl,lidl-0026724,"Pilos Habtejszín 30% , 200g",,1795.0,,,0,,1795.0,
+2026-12-21,2026-12-20,82,new,Lidl,lidl-0052366,"Milbona Laktózmentes habtejszín 30%, 200g",,1895.0,,,0,,1895.0,
+2026-12-21,2026-12-20,83,changed,Aldi,8007990404964,Hulala növényi habalapanyag,1798.0,2398.0,33.37,0,0,1798.0,2398.0,33.37
+2026-12-21,2026-12-20,83,changed,Spar,5411188132455,Alpro zab főzőkrém 250 ml,2196.0,2876.0,30.965,1,0,2876.0,2876.0,0.0
+2026-12-21,2026-12-20,83,gone,Spar,5411188120988,Alpro rizs-főzőkrém 250ml,2196.0,,,1,,2876.0,,
+2026-12-21,2026-12-20,83,new,Lidl,lidl-0212863,Vemondo Bio zab tejszín  250ml,,1596.0,,,0,,1596.0,
+2026-12-21,2026-12-20,83,new,Rossmann,5411188120988,Alpro rizs-főzőkrém 250ml,,2396.0,,,0,,2396.0,
+2026-12-21,2026-12-20,84,changed,Penny,penny-2273,Danone eper 4x125g,898.0,1298.0,44.543,0,0,898.0,1298.0,44.543
+2026-12-21,2026-12-20,84,changed,Penny,penny-2274,Danone sárgabarack 4x125g,898.0,1298.0,44.543,0,0,898.0,1298.0,44.543
+2026-12-21,2026-12-20,84,changed,Spar,5999563563310,Tejmalom kajszibarackos réteges gyümölcsjoghurt 150 g,1500.0,1573.33,4.889,0,0,1500.0,1573.33,4.889
+2026-12-21,2026-12-20,84,changed,Spar,5999563563419,Tejmalom erdei gyümölcsös réteges gyümölcsjoghurt 150 g,1500.0,1573.33,4.889,0,0,1500.0,1573.33,4.889
+2026-12-21,2026-12-20,84,changed,Spar,5999563568186,Tejmalom áfonyás réteges gyümölcsjoghurt 150 g,1500.0,1573.33,4.889,0,0,1500.0,1573.33,4.889
+2026-12-21,2026-12-20,84,changed,Spar,5999565140281,Győrvár epres joghurt 250g,2004.0,2100.0,4.79,0,0,2004.0,2100.0,4.79
+2026-12-21,2026-12-20,84,changed,Spar,5999565140304,Győrvár kajszis joghurt 250g,2004.0,2100.0,4.79,0,0,2004.0,2100.0,4.79
+2026-12-21,2026-12-20,84,changed,Spar,5999565140311,Győrvár meggyes joghurt 250g,2004.0,2100.0,4.79,0,0,2004.0,2100.0,4.79
+2026-12-21,2026-12-20,84,changed,Spar,5999565140342,Győrvár szilvás joghurt 250g,2004.0,2100.0,4.79,0,0,2004.0,2100.0,4.79
+2026-12-21,2026-12-20,84,changed,Spar,5999886836443,Holnemvolt farm joghurt réteges barack 150g,1420.0,1486.67,4.695,0,0,1420.0,1486.67,4.695
+2026-12-21,2026-12-20,84,changed,Spar,5999886836450,Holnemvolt farm epres réteges joghurt 150g,1420.0,1486.67,4.695,0,0,1420.0,1486.67,4.695
+2026-12-21,2026-12-20,84,changed,Spar,5999886836467,Holnemvolt farm meggyes réteges joghurt 150g,1420.0,1486.67,4.695,0,0,1420.0,1486.67,4.695
+2026-12-21,2026-12-20,84,changed,Spar,5999884714767,Marton réteges áfonyás joghurt 200g,1830.0,1915.0,4.645,0,0,1830.0,1915.0,4.645
+2026-12-21,2026-12-20,84,changed,Spar,5999884714804,Martontej epres joghurt 200g,1830.0,1915.0,4.645,0,0,1830.0,1915.0,4.645
+2026-12-21,2026-12-20,84,changed,Spar,5999565140298,Győrvár áfonyás joghurt 250g,2200.0,2300.0,4.545,0,0,2200.0,2300.0,4.545
+2026-12-21,2026-12-20,84,changed,Spar,5999884714798,Marton réteges meggyes joghurt 200g,1835.0,1915.0,4.36,0,0,1835.0,1915.0,4.36
+2026-12-21,2026-12-20,84,changed,Spar,5999569830294,Csengő prémium joghurt zabhehellyel 400g,1857.5,1937.5,4.307,0,0,1857.5,1937.5,4.307
+2026-12-21,2026-12-20,84,changed,Spar,5999569830355,Csengő áfonyás poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Spar,5999569830362,Csengő erdei gyümölcsös poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Spar,5999569830379,Csengő epres poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Spar,5999569830386,Csengő meggyes poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Spar,5999569830409,Csengő almás-fahéjas poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Spar,5999569830416,Csengő szilvás-fahéjas poharas joghurt 200g,1995.0,2075.0,4.01,0,0,1995.0,2075.0,4.01
+2026-12-21,2026-12-20,84,changed,Penny,4014500512907,Zott Jogobella élőflórás joghurt 150 g,926.67,960.0,3.597,0,0,926.67,960.0,3.597
+2026-12-21,2026-12-20,84,changed,Penny,4014500512990,Zott Jogobella Classik 150g,926.67,960.0,3.597,0,0,926.67,960.0,3.597
+2026-12-21,2026-12-20,84,gone,Auchan,4014500511658,Zott Jogobella Panna Cotta 150,1033.0,,,0,,1033.0,,
+2026-12-21,2026-12-20,84,gone,Spar,4014500512990,Zott Jogobella Classik 150g,1006.67,,,0,,1006.67,,
+2026-12-21,2026-12-20,84,gone,Spar,4014500513010,Zott JB Stand. 400g,892.5,,,0,,892.5,,
+2026-12-21,2026-12-20,84,gone,Tesco,4014500512716,Zott JB Light/0% 150g,1053.33,,,0,,1053.33,,
+2026-12-21,2026-12-20,84,new,Lidl,4014500511658,Zott Jogobella Panna Cotta 150,,993.33,,,0,,993.33,
+2026-12-21,2026-12-20,84,new,Lidl,4014500512716,Zott JB Light/0% 150g,,960.0,,,0,,960.0,
+2026-12-21,2026-12-20,84,new,Lidl,4014500512990,Zott Jogobella Classik 150g,,960.0,,,0,,960.0,
+2026-12-21,2026-12-20,84,new,Lidl,4014500513010,Zott JB Stand. 400g,,797.5,,,0,,797.5,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-0001574,"Pilos Gyümölcsdarabos joghurt,  3 ízben,,150g",,860.0,,,0,,860.0,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-0099248,"Pilos Gyümölcsjoghurt 3,5%,  SK3,többféle, 400g",,697.5,,,0,,697.5,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-0171972,"Pilos Görög joghurt  , 500g",,818.0,,,0,,818.0,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-5003570,Pilos gyümölcsös joghurt  6x120g,,798.61,,,0,,798.61,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-5510756,"Pilos Gyümölcsjoghurt müzlivel  SK5, 215g",,1930.23,,,0,,1930.23,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-6416667,"Pilos Gyümölcsdarabos joghurt  , laktózmentes, többféle, 150g",,926.67,,,0,,926.67,
+2026-12-21,2026-12-20,84,new,Lidl,lidl-6700045,"Pilos Active gyümölcsjoghurt  , 135g",,881.48,,,0,,881.48,
+2026-12-21,2026-12-20,85,changed,Penny,penny-104895,Kedvenc Hentese xxl sertés  darálthús 30%,1135.45,1735.45,52.842,0,0,1135.45,1735.45,52.842
+2026-12-21,2026-12-20,85,new,Lidl,5999098625415,"Pick Sertés darálthús, 30%,  GMO-mentes, 600g",,2831.67,,,0,,2831.67,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-0001592,"Húsfarm Sertés darálthús 20%,  500g",,2078.0,,,0,,2078.0,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-0001694,"Húsfarm Sertés darálthús 30%,  500g",,1778.0,,,0,,1778.0,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-0005545,"Húsfarm XXL Sertés darálthús 30%,  1000g",,1749.0,,,0,,1749.0,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-0201483,"Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",,1732.67,,,0,,1732.67,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-0215982,"Friss sertés darálthus  7% zsírtartalommal, 1000g",,2499.0,,,0,,2499.0,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-6400399,"Húsfarm Sertés darálthús light,  7%, 500g,",,2598.0,,,0,,2598.0,
+2026-12-21,2026-12-20,85,new,Lidl,lidl-6405201,"Húsfarm Sertés darálthús 20 %, 1kg",,1799.0,,,0,,1799.0,
+2026-12-21,2026-12-20,86,new,Lidl,5999090300105,"Marha darálthús, 500g",,4198.0,,,0,,4198.0,
+2026-12-21,2026-12-20,86,new,Lidl,5999124003354,"Faluvégi Darált marhahús , 400g",,4997.5,,,0,,4997.5,
+2026-12-21,2026-12-20,86,new,Lidl,lidl-1016903,"Friss marha darálthús 30% zsírtartalommal , 1000g",,3999.0,,,0,,3999.0,
+2026-12-21,2026-12-20,88,changed,Spar,5999139400421,S-Budget szeletelt parasztkolbász 100 g,4990.0,3990.0,-20.04,0,0,4990.0,3990.0,-20.04
+2026-12-21,2026-12-20,88,changed,Spar,5999033898423,S-Budget füstölt kolbász 300 g,3596.67,3196.67,-11.121,0,0,3596.67,3196.67,-11.121
+2026-12-21,2026-12-20,88,new,Lidl,5998001794590,MECOM PARASZTKOLBÁSZ 300 g,,3196.67,,,0,,3196.67,
+2026-12-21,2026-12-20,88,new,Lidl,lidl-0002006,"Hazánk Kincsei Paprikás szárazkolbász,  több ízben,, 250g",,4396.0,,,0,,4396.0,
+2026-12-21,2026-12-20,88,new,Lidl,lidl-0003114,"Hazánk Kincsei Szel. papr. szárazkolbász, több íz.Csabai/Gyulai, Gyulahús SK5, MECOM SK4  100g",,5290.0,,,0,,5290.0,
+2026-12-21,2026-12-20,88,new,Lidl,lidl-0005978,"Pikok/Hazánk Kincsei Páros szárazkolbász,  300g",,4496.67,,,0,,4496.67,
+2026-12-21,2026-12-20,88,new,Lidl,lidl-6400050,"Pikok Szeletelt paprikás szárazkolbász,  100g",,3490.0,,,0,,3490.0,
+2026-12-21,2026-12-20,88,new,Lidl,lidl-6415190,"Pikok Pure Csabai/ Gyulai kolbász  , 100g",,6990.0,,,0,,6990.0,
+2026-12-21,2026-12-20,89,changed,Aldi,aldi-669651,Császárszalonna 300g,2563.33,3896.67,52.016,0,0,2563.33,3896.67,52.016
+2026-12-21,2026-12-20,89,new,Lidl,lidl-0001632,"Pikok Pure Füstölt  szalonna,  ca. 500g",,2299.0,,,0,,2299.0,
+2026-12-21,2026-12-20,89,new,Lidl,lidl-0001641,"Pikok Füstölt császárszalonna  , kg",,2990.0,,,0,,2990.0,
+2026-12-21,2026-12-20,89,new,Lidl,lidl-6406728,"PIKOK Classic darabolt császárszalonna,  300g",,3896.67,,,0,,3896.67,
+2026-12-21,2026-12-20,89,new,Lidl,lidl-6707915,"Pikok Pure, Füstölt főtt császárszalonna, szeletelt,  100g",,4790.0,,,0,,4790.0,
+2026-12-21,2026-12-20,90,new,Lidl,lidl-0001521,"Dulano Kolozsvári szalonna,  300g",,2663.33,,,1,,3983.33,
+2026-12-21,2026-12-20,91,new,Lidl,lidl-0008357,FRESH FISH TODAY Friss pontyszeletek  500g,,4398.0,,,0,,4398.0,
+2026-12-21,2026-12-20,92,new,Lidl,lidl-6417385,"FRESH FISH TODAY Friss, afrikai harcsafilé  600g",,3381.67,,,0,,3381.67,
+2026-12-21,2026-12-20,93,new,Lidl,2889360000000,Bőrös lazacfilé  kg,,4499.0,,,0,,4499.0,
+2026-12-21,2026-12-20,93,new,Lidl,5999548675823,"Alaszkai tőkehal, 400g",,3747.5,,,0,,3747.5,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-0026947,"Ocean Sea MSC Vadlazacfilé, 250g",,4796.0,,,0,,4796.0,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-0031304,"Ocean Sea Alaszkai tőkehalfilé, többféle,1, 400g",,3497.5,,,0,,3497.5,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-0129024,"Lazacfilé, bőrös, 4x125g, 500g",,8398.0,,,0,,8398.0,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-0157235,"GGN XXL Lazacfilé bőrrel , 8x125g",,7999.0,,,0,,7999.0,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-0189235,"Ocean Sea Lazacfilé bőr nélkül , 250g",,6396.0,,,0,,6396.0,
+2026-12-21,2026-12-20,93,new,Lidl,lidl-5502499,"Ocean Sea Alaszkai tőkehalfilé, MSC,( 475) 500g",,2629.47,,,0,,2629.47,
+2026-12-21,2026-12-20,94,new,Lidl,lidl-0004030,"Vizes zsemle (B), 55g",,65.0,,,0,,65.0,
+2026-12-21,2026-12-20,95,new,Lidl,lidl-6402831,"Golden Sun Hosszú szemű \""B\"" rizs, 1kg",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,96,changed,Auchan,5999508554021,Tellér nagymagvú étkezési lencse 500 g,798.0,798.0,0.0,1,0,1938.0,798.0,-58.824
+2026-12-21,2026-12-20,96,new,Lidl,lidl-0002142,"Campo Largo Lencse , 500g",,738.0,,,0,,738.0,
+2026-12-21,2026-12-20,97,new,Lidl,lidl-0082904,"Brokkoli, 500g",,1198.0,,,0,,1198.0,
+2026-12-21,2026-12-20,98,changed,Penny,penny-23031,Z.kert brokkoli,1042.22,1286.67,23.455,1,0,1286.67,1286.67,0.0
+2026-12-21,2026-12-20,98,new,Lidl,lidl-0012128,"Freshona Brokkoli,  450g",,1286.67,,,0,,1286.67,
+2026-12-21,2026-12-20,99,new,Lidl,5999881092752,It's Us Miklos gluténmentes univerzális lisztkeverék 1 kg,,1699.0,,,0,,1699.0,
+2026-12-21,2026-12-20,99,new,Lidl,5999886591465,"Karcagi Kukoricaliszt , 1kg",,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,99,new,Lidl,lidl-5517722,"Belbake Gluténmentes liszt  SK5, 500g",,998.0,,,0,,998.0,
+2026-12-21,2026-12-20,100,changed,Müller,4008258031001,SEEBERGER 150 g F.MOGYORÓ SZEZÁMMAL,5833.34,7300.0,25.143,0,0,5833.34,7300.0,25.143
+2026-12-21,2026-12-20,100,gone,Auchan,5997347541042,"Mogyi pörkölt, sózott földimogyoró 150 g",5327.0,,,0,,5327.0,,
+2026-12-21,2026-12-20,100,new,Lidl,5997347541042,"Mogyi pörkölt, sózott földimogyoró 150 g",,5326.67,,,0,,5326.67,
+2026-12-21,2026-12-20,100,new,Lidl,lidl-6414428,"Alesto Szárazon pirított, sótlan földimogyoró, 250g",,2796.0,,,0,,2796.0,
+2026-12-21,2026-12-20,100,new,Lidl,lidl-6414468,"Alesto Földimogyoró, egész , 250g",,2396.0,,,0,,2396.0,
+2026-12-21,2026-12-20,100,new,Lidl,lidl-6414470,"Alesto Földimogyoró, felezett , 500g",,2198.0,,,0,,2198.0,
+2026-12-21,2026-12-20,100,new,Lidl,lidl-7509703,"Alesto Jumbo Földimogyoró, pirított,  hámozatlan, 500g",,1998.0,,,0,,1998.0,
+2026-12-21,2026-12-20,101,gone,Auchan,8003410344315,Segafredo Zanetti Intermezzo őrölt pörkölt kávé 250 g,7756.0,,,0,,7756.0,,
+2026-12-21,2026-12-20,101,gone,Penny,5997100004852,Douwe Egberts Omnia Silk őrölt-pörkölt kávé 250 g,7596.0,,,0,,7596.0,,
+2026-12-21,2026-12-20,101,new,Lidl,5997100004852,Douwe Egberts Omnia Silk őrölt-pörkölt kávé 250 g,,7516.0,,,0,,7516.0,
+2026-12-21,2026-12-20,101,new,Lidl,5997100012758,Omnia classic,,7996.0,,,0,,7996.0,
+2026-12-21,2026-12-20,101,new,Lidl,5999885987054,"Café Frei kávé csokoládéval, SK3, 200g",,9995.0,,,0,,9995.0,
+2026-12-21,2026-12-20,101,new,Lidl,8003410344315,Segafredo Zanetti Intermezzo őrölt pörkölt kávé 250 g,,7596.0,,,0,,7596.0,
+2026-12-21,2026-12-20,101,new,Lidl,lidl-0035016,"Bellarom Őrölt kávé, koffeinmentes , 250g",,5196.0,,,0,,5196.0,
+2026-12-21,2026-12-20,101,new,Lidl,lidl-0154291,"Bellarom Barista őrölt kávé 100% Arabica, SK4, 250g,",,7996.0,,,0,,7996.0,
+2026-12-21,2026-12-20,101,new,Lidl,lidl-0178757,"Bellarom Kávé gold, őrölt , 250g",,4396.0,,,0,,4396.0,
+2026-12-21,2026-12-20,101,new,Lidl,lidl-0178758,"Bellarom Intenso , 250g",,2916.0,,,0,,2916.0,
+2026-12-21,2026-12-20,102,changed,Aldi,4069366844259,Teekanne tea Zen Chai,21926.83,15341.46,-30.033,0,0,21926.83,15341.46,-30.033
+2026-12-21,2026-12-20,102,gone,Auchan,8711000581483,Sir Morton Earl Grey bergamottízű fekete tea 20 filter 30 g,17633.0,,,0,,17633.0,,
+2026-12-21,2026-12-20,102,gone,dm,5998794304945,Naturland natúr zöld tea 20 filter 30 g,24300.0,,,0,,24300.0,,
+2026-12-21,2026-12-20,102,new,Lidl,8711000581483,Sir Morton Earl Grey bergamottízű fekete tea 20 filter 30 g,,24.95,,,0,,24.95,
+2026-12-21,2026-12-20,102,new,Lidl,lidl-0121303,"Lord Nelson Earl Grey fekete tea, 40x1,75g",,12.48,,,0,,12.48,
+2026-12-21,2026-12-20,102,new,Penny,5998794304945,Naturland natúr zöld tea 20 filter 30 g,,16633.33,,,0,,16633.33,
+2026-12-21,2026-12-20,103,new,Lidl,lidl-5523499,"Belbake Kakaópor, UTZ, 200g",,3345.0,,,1,,4475.0,
+2026-12-21,2026-12-20,104,changed,Tesco,5997176765480,Tutti eredeti holland kakaópor 100 g,8490.0,8490.0,0.0,1,1,8990.0,9190.0,2.225
+2026-12-21,2026-12-20,104,changed,Tesco,5997381357678,Dr. Oetker Holland Kakaópor sütéshez 70 g,11557.1,11557.1,0.0,0,1,11557.1,12271.4,6.181
+2026-12-21,2026-12-20,104,new,Lidl,8586014353995,"Thymos Prémium Holland kakaó, 20-22% zsír  100g",,5190.0,,,0,,5190.0,
+2026-12-21,2026-12-20,105,changed,Auchan,5998200566769,"Magyar Trappista Sajt zsíros, félkemény felezett trappista sajt 700 g",3077.0,3430.0,11.472,0,0,3077.0,3430.0,11.472
+2026-12-21,2026-12-20,105,new,Lidl,lidl-0001572,"Pilos Trappista sajt, felezett,  700g",,2907.14,,,0,,2907.14,
+2026-12-21,2026-12-20,105,new,Lidl,lidl-0001811,Pilos Trappista sajt  300g,,2896.67,,,0,,2896.67,
+2026-12-21,2026-12-20,106,changed,Auchan,4000436506066,Ammerländer szeletelt trappista sajt 1000 g,2479.0,2583.0,4.195,0,0,2479.0,2583.0,4.195
+2026-12-21,2026-12-20,106,new,Lidl,4000436506066,Ammerländer szeletelt trappista sajt 1000 g,,2229.0,,,0,,2229.0,
+2026-12-21,2026-12-20,106,new,Lidl,lidl-6413215,"Pilos Trappista sajt szeletelt, natúr , 200g",,3195.0,,,0,,3195.0,
+2026-12-21,2026-12-20,107,new,Lidl,lidl-0001569,"Milbona Ementáli sajt 45%, darabolt,  400g, ,",,2497.5,,,0,,2497.5,
+2026-12-21,2026-12-20,107,new,Lidl,lidl-0125391,"Milbona Szeletelt ementáli sajt , 200g",,2795.0,,,0,,2795.0,
+2026-12-21,2026-12-20,108,new,Lidl,lidl-5200658,"Milbona Cheddar sajt, szeletelt , 250g",,3796.0,,,0,,3796.0,
+2026-12-21,2026-12-20,108,new,Lidl,lidl-5206760,"Milbona Cheddar sajt SK4,   200g, 250g,",,3795.0,,,0,,3795.0,
+2026-12-21,2026-12-20,109,changed,Aldi,aldi-281478,Gouda sajt 450g,2277.78,2722.22,19.512,0,0,2277.78,2722.22,19.512
+2026-12-21,2026-12-20,109,changed,Spar,9100000055237,"S-Budget Gouda osztrák, zsíros, félkemény, darabolt sajt pasztőrözött tejből 450 g",2753.33,2722.22,-1.13,0,0,2753.33,2722.22,-1.13
+2026-12-21,2026-12-20,109,new,Lidl,4006789007045,"Ferdi Fuchs Gouda szeletek és  mozzarella  stick ,  80g",,7487.5,,,0,,7487.5,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-0001578,"Milbona Szeletelt Gouda sajt, 48%,  200g, ,",,2595.0,,,0,,2595.0,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-0070044,"Milbona Gouda sajt , 450g",,2820.0,,,0,,2820.0,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-0117408,"Milbona Gouda sajt, reszelt  250g",,2796.0,,,0,,2796.0,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-0137390,"Milbona Gouda sajt,  250g",,7556.0,,,0,,7556.0,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-5500116,"Pilos Gouda, darabolt, , 400g",,2722.5,,,0,,2722.5,
+2026-12-21,2026-12-20,109,new,Lidl,lidl-5526998,"Pilos szeletelt Gouda 1kg,",,2499.0,,,0,,2499.0,
+2026-12-21,2026-12-20,110,changed,Penny,penny-100837,Milkeria edami szeletelt sajt,2795.0,2375.0,-15.027,0,0,2795.0,2375.0,-15.027
+2026-12-21,2026-12-20,110,new,Lidl,2896000000000,Cheeseland Edami sajt  ca 3 kg,,1799.0,,,0,,1799.0,
+2026-12-21,2026-12-20,110,new,Lidl,2896650000000,"Edami sajt 45% , kg",,1799.0,,,0,,1799.0,
+2026-12-21,2026-12-20,110,new,Lidl,lidl-0001743,"Milbona Szeletelt edámi sajt,  200g",,2795.0,,,0,,2795.0,
+2026-12-21,2026-12-20,110,new,Lidl,lidl-5500117,"Pilos Darabolt edámi sajt,  250g,",,2396.0,,,0,,2396.0,
+2026-12-21,2026-12-20,110,new,Lidl,lidl-5559841,Pilos Darabolt edámi sajt 1kg,,2299.0,,,0,,2299.0,
+2026-12-21,2026-12-20,110,new,Lidl,lidl-5571463,"Pilos Szeletelt edami sajt XXL , 1kg",,2299.0,,,0,,2299.0,
+2026-12-21,2026-12-20,111,gone,Auchan,5906207510074,Président camembert sajt 120 g,7325.0,,,0,,7325.0,,
+2026-12-21,2026-12-20,111,new,Lidl,5906207510074,Président camembert sajt 120 g,,4575.0,,,0,,4575.0,
+2026-12-21,2026-12-20,111,new,Lidl,lidl-0001564,"Milbona Francia Camembert Classic, 250g,",,3596.0,,,0,,3596.0,
+2026-12-21,2026-12-20,111,new,Lidl,lidl-0004685,"Pilos Camembert sajt, 120g,",,3325.0,,,0,,3325.0,
+2026-12-21,2026-12-20,112,new,Lidl,lidl-0026804,"Milbona Brie sajt 60%  (26804), 200g",,3495.0,,,0,,3495.0,
+2026-12-21,2026-12-20,113,new,Lidl,lidl-0048087,"Milbona Görög feta sajt,  200g, ,",,4645.0,,,0,,4645.0,
+2026-12-21,2026-12-20,114,changed,Penny,5998208925995,Szarvasi mini mix 100g,3790.0,4690.0,23.747,1,0,4690.0,4690.0,0.0
+2026-12-21,2026-12-20,114,changed,Spar,5998208926961,"Mozzarella Laktózmentes , 100g",3590.0,3590.0,0.0,0,1,3590.0,4490.0,25.07
+2026-12-21,2026-12-20,114,gone,Tesco,5998208926244,Szarvasi mini mix 100g,4690.0,,,0,,4690.0,,
+2026-12-21,2026-12-20,114,new,Lidl,5998208926244,Szarvasi mini mix 100g,,3590.0,,,0,,3590.0,
+2026-12-21,2026-12-20,114,new,Lidl,5998208926961,"Mozzarella Laktózmentes , 100g",,4490.0,,,0,,4490.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-0019050,"Milbona Mozzarella light, 125 g",,2712.0,,,0,,2712.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-0019051,Milbona Mozzarella classic  125g,,2712.0,,,0,,2712.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-0025490,"Milbona Pizza mozzarella, 400g",,1772.5,,,0,,1772.5,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-0140459,Milbona Mozzarella Classic OGT  2x125 g,,2596.0,,,0,,2596.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-6413211,"Pilos Szeletelt mozzarella füstölt , 150g",,2860.0,,,1,,4260.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-6413212,"Pilos Szeletelt Mozzarella natúr , 150g",,2860.0,,,1,,4260.0,
+2026-12-21,2026-12-20,114,new,Lidl,lidl-6414160,Pilos Mini Mozzarella 150g,,2993.33,,,0,,2993.33,
+2026-12-21,2026-12-20,115,changed,Penny,penny-1220,Sissy pásztor sajt 200g,2245.0,2995.0,33.408,1,0,2995.0,2995.0,0.0
+2026-12-21,2026-12-20,115,new,Lidl,5998207911296,"Talléros csirkemell sonkás kenhető, félzsíros, ömlesztett sajt 8 db 140 g",,2492.86,,,0,,2492.86,
+2026-12-21,2026-12-20,115,new,Lidl,5999561211039,Talléros natúr kenhető félzsíros ömlesztett sajt 8 db,,2492.86,,,0,,2492.86,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-0002030,"Milbona Körcikkelyes dobozos sajt,  24 db, 400g",,2287.5,,,0,,2287.5,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-0002036,"Milbona Ömlesztett sajtszeletek,  300g,",,2596.67,,,0,,2596.67,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-0022664,"Milbona ömlesztett sajtszeletek,SK30,  200g,",,2495.0,,,0,,2495.0,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-0054112,"Milbona Ömlesztett sajtszeletek,többféle, 1,  150g,",,3993.33,,,0,,3993.33,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-6401313,"Pilos Körcikkelyes ömlesztett sajt, natúr,  140g",,1778.57,,,0,,1778.57,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-6407218,"Pilos Körcikkelyes dobozos sajt, csirkemellsonkás  140g",,1778.57,,,0,,1778.57,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-6413162,"Pilos tömlős sajt, sonkás , 100g",,1240.0,,,0,,1240.0,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-6413163,"Pilos tömlős sajt, natúr 100g",,1240.0,,,0,,1240.0,
+2026-12-21,2026-12-20,115,new,Lidl,lidl-6413230,"Pilos tömlős sajt, paprikás,  100g",,1240.0,,,0,,1240.0,
+2026-12-21,2026-12-20,116,changed,Penny,5998200752216,Pöttyös Túró Rudi natúr túródesszert kakaós étbevonattal 0 % hozzáadott cukorral 6x35 g,7138.1,8090.48,13.342,1,0,8090.48,8090.48,0.0
+2026-12-21,2026-12-20,116,changed,Penny,penny-102144,Pöttyös tr citromkrémes 6x51g,4898.69,5552.29,13.342,1,0,5552.29,5552.29,0.0
+2026-12-21,2026-12-20,116,gone,Penny,5998200743108,Pöttyös Óriás Túró Rudi natúr túródesszert tejbevonóval 51 g,5862.75,,,0,,5862.75,,
+2026-12-21,2026-12-20,116,gone,Tesco,5998200752346,"Pöttyös Túró Rudi túródesszert kakaós étbevonattal, pisztáciás töltelékkel 6x35 g",8090.48,,,0,,8090.48,,
+2026-12-21,2026-12-20,116,gone,Tesco,5998200752469,"Pöttyös Protein Rudi túródesszert kakaós étbevonattal, mogyoróvaj készítménnyel 5x51 g",7447.06,,,0,,7447.06,,
+2026-12-21,2026-12-20,116,new,Lidl,5998200486166,Mizo Túró Rudi citrom-áfonya túródesszert kakaós bevonattal 5x45 g,,4440.0,,,0,,4440.0,
+2026-12-21,2026-12-20,116,new,Lidl,5998200743108,Pöttyös Óriás Túró Rudi natúr túródesszert tejbevonóval 51 g,,4686.27,,,0,,4686.27,
+2026-12-21,2026-12-20,116,new,Lidl,5998200752346,"Pöttyös Túró Rudi túródesszert kakaós étbevonattal, pisztáciás töltelékkel 6x35 g",,6423.81,,,0,,6423.81,
+2026-12-21,2026-12-20,116,new,Lidl,5998200752469,"Pöttyös Protein Rudi túródesszert kakaós étbevonattal, mogyoróvaj készítménnyel 5x51 g",,5878.43,,,0,,5878.43,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-0001556,"Pilos Túródesszert natúr, 5x30g",,2793.33,,,0,,2793.33,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-0001557,"Pilos Túródesszert eper / kajszibarack,SK3, 5x30g",,2793.33,,,0,,2793.33,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-6403839,"Pilos Jumbo túródesszert, 5x51g, ,",,3054.9,,,0,,3054.9,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-6412123,"Pilos High Protein túródesszert , 51g",,4882.35,,,0,,4882.35,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-6417593,"Pilos Túródesszert , fahéjas sültalma, 6x30g",,3161.11,,,0,,3161.11,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-6417594,"Pilos Túródesszert, narancs , 6x30g",,3161.11,,,0,,3161.11,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-7600006,"Pilos Túródesszert málnás/pisztáciás, SK9  40g",,4975.0,,,0,,4975.0,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-7606090,"Pilos High Protein Túródesszert natúr, 40g",,5975.0,,,0,,5975.0,
+2026-12-21,2026-12-20,116,new,Lidl,lidl-7609962,"Pilos High Protein túródesszert csokoládéízű, 40g",,4975.0,,,0,,4975.0,
+2026-12-21,2026-12-20,117,new,Lidl,lidl-6410747,"Pilos Laktózmentes túródesszert,  5x30g",,4326.67,,,0,,4326.67,
+2026-12-21,2026-12-20,118,new,Lidl,2877910000000,"Pick Sertésoldalas GMO mentes ,  ca. 600g",,2539.0,,,0,,2539.0,
+2026-12-21,2026-12-20,118,new,Lidl,lidl-0007674,"Húsfarm Sertésoldalas,  kg",,1599.0,,,0,,1599.0,
+2026-12-21,2026-12-20,119,changed,Penny,penny-10111,Kedvenc Hentese szeleteltsertéstarja csont nélkül,2697.5,2322.5,-13.902,0,1,2697.5,2697.5,0.0
+2026-12-21,2026-12-20,119,changed,Aldi,5999098629055,Sertéstarja szel. GMO-m. 600g,2831.67,3115.0,10.006,0,0,2831.67,3115.0,10.006
+2026-12-21,2026-12-20,119,new,Lidl,5999098629055,Sertéstarja szel. GMO-m. 600g,,3115.0,,,0,,3115.0,
+2026-12-21,2026-12-20,119,new,Lidl,lidl-0001927,"Húsfarm Szeletelt sertéstarja csont nélkül ,400g",,2697.5,,,0,,2697.5,
+2026-12-21,2026-12-20,119,new,Lidl,lidl-0007402,"Húsfarm Sertés tarja csont nélkül , kg",,1689.0,,,0,,1689.0,
+2026-12-21,2026-12-20,119,new,Lidl,lidl-0185513,"Sertéstarja, 800g",,2223.75,,,0,,2223.75,
+2026-12-21,2026-12-20,120,new,Lidl,80053828,Monini Classico extra szűz olívaolaj 500 ml,,7998.0,,,0,,7998.0,
+2026-12-21,2026-12-20,120,new,Lidl,lidl-0068400,"Primadonna Extra szűz olívaolaj, 750ml",,3332.0,,,1,,4398.67,
+2026-12-21,2026-12-20,120,new,Lidl,lidl-0097197,"Primadonna Olívaolaj finomított és szűz olívaolajból, 1l",,3099.0,,,0,,3099.0,
+2026-12-21,2026-12-20,120,new,Lidl,lidl-0162990,"Deluxe Görög extraszűz olívaolaj , 0,5l",,5998.0,,,0,,5998.0,
+2026-12-21,2026-12-20,121,new,Lidl,lidl-5717272,"Primadonna Olívaolaj , 1l",,2499.0,,,0,,2499.0,
+2026-12-21,2026-12-20,122,changed,Aldi,aldi-443505,Espresso Cremoso 1 kg,3299.0,4599.0,39.406,0,0,3299.0,4599.0,39.406
+2026-12-21,2026-12-20,122,gone,Auchan,8003410212652,Segafredo Zanetti Intermezzo szemes pörkölt kávé 1000 g,6999.0,,,0,,6999.0,,
+2026-12-21,2026-12-20,122,new,Lidl,8003410212652,Segafredo Zanetti Intermezzo szemes pörkölt kávé 1000 g,,6499.0,,,0,,6499.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0072859,"Bellarom Espresso Cremoso szemes kávé , 1000g",,4599.0,,,0,,4599.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0073910,"Bellarom Szemes kávéspecialitás Crema, 1000g",,4699.0,,,0,,4699.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0150472,Bellarom Kaffee Gold Crema kávébab  1000g,,4899.0,,,0,,4899.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0175043,"Bellarom Kaffee Rosso, 1000g",,3999.0,,,0,,3999.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0175045,Bellarom Extra Dark szemes kávé  1000g,,4899.0,,,0,,4899.0,
+2026-12-21,2026-12-20,122,new,Lidl,lidl-0178741,"Bellarom Szemes kávéspecialitás Crema Classico,  1000g",,3199.0,,,1,,4599.0,
+2026-12-21,2026-12-20,123,changed,Müller,4018852035435,BEBIVITA MENÜ 8HÓ 1043 SPAGETTI BOLOGNESE 220G,2159.1,2704.55,25.263,0,0,2159.1,2704.55,25.263
+2026-12-21,2026-12-20,123,changed,Müller,4018852035497,BEBIVITA MENÜ 8HÓ 1044 ZÖLDS.-RIZS PULYKA 220g,2159.1,2704.55,25.263,0,0,2159.1,2704.55,25.263
+2026-12-21,2026-12-20,123,changed,Müller,4018852035527,BEBIVITA MENÜ 8 HÓ 1046 ZÖLDS.PULYKAHÚS 220G,2159.1,2704.55,25.263,0,0,2159.1,2704.55,25.263
+2026-12-21,2026-12-20,123,changed,Müller,4018852035558,BEBIVITA MENÜ 8HÓ 15611 ZÖLDSRIZS CSIRÉVEL 220 G,2159.1,2704.55,25.263,0,0,2159.1,2704.55,25.263
+2026-12-21,2026-12-20,123,changed,Müller,4018852035589,BEBIVITA MENÜ 8HÓ+ 220 g RIZOTTÓ SPENÓTOS-SAJTOS,2159.1,2704.55,25.263,0,0,2159.1,2704.55,25.263
+2026-12-21,2026-12-20,123,gone,Auchan,4062300278288,HiPP bio burgonya csirkehússal paradicsommártásban bébiétel 8 hónapos kortól 220 g,3436.0,,,0,,3436.0,,
+2026-12-21,2026-12-20,123,gone,Auchan,5997010311255,Univer sárgarépa-brokkoli csirkehússal bébiétel 12 hónapos kortól 220 g,2782.0,,,0,,2782.0,,
+2026-12-21,2026-12-20,123,gone,Auchan,5997010311286,"Univer trópusi gyümölcsös rizs csirkehússal bébiétel, 12 hónapos kortól 220 g",2782.0,,,0,,2782.0,,
+2026-12-21,2026-12-20,123,gone,Auchan,5999536005212,Univer almaszósz csirkehússal bébiétel 6 hónapos kortól 163 g,2650.0,,,0,,2650.0,,
+2026-12-21,2026-12-20,123,gone,Rossmann,4062300386464,HIPP BIO BÉBI DESSZERT ALMA CÉKLA 125 g QQ,4552.0,,,0,,4552.0,,
+2026-12-21,2026-12-20,123,gone,Rossmann,5995943470315,HIPP ŐSZI.ALMA RIZS 190G 4H QQ,3994.73,,,0,,3994.73,,
+2026-12-21,2026-12-20,123,gone,Spar,5997010313532,Univer Disney Baby bio zöldséges lasagne bébiétel 8 hónapos kortól 163 g,2785.28,,,0,,2785.28,,
+2026-12-21,2026-12-20,123,gone,Spar,5999536005229,Univer alma-banán csirkehússal bébiétel 6 hónapos kortól 163 g,2546.01,,,0,,2546.01,,
+2026-12-21,2026-12-20,123,gone,Spar,5999536005298,Univer sütőtökpüré csirkehússal bébiétel 6 hónapos kortól 163 g,2546.01,,,0,,2546.01,,
+2026-12-21,2026-12-20,123,gone,Spar,5999536005670,Univer bio stök-alma 163g,2368.1,,,0,,2368.1,,
+2026-12-21,2026-12-20,123,gone,Tesco,4062300441316,HIPP BIO BÉBID. ALMA MANGÓVAL ÉS EPERREL 160 g QQ,4181.25,,,0,,4181.25,,
+2026-12-21,2026-12-20,123,gone,Tesco,5997010312429,Univer Disney Baby édesburgonya csirkehússal bébiétel 6 hónapos kortól 163 g,2546.01,,,0,,2546.01,,
+2026-12-21,2026-12-20,123,gone,dm,4062300329607,HiPP bio finomfőzelék babáknak 4 hónapos kortól 190 g,3679.0,,,0,,3679.0,,
+2026-12-21,2026-12-20,123,gone,dm,5999536005250,Univer cukkinifőzelék csirkehússal bébiétel 8 hónapos kortól 163 g,2878.0,,,0,,2878.0,,
+2026-12-21,2026-12-20,123,new,Lidl,4062300278288,HiPP bio burgonya csirkehússal paradicsommártásban bébiétel 8 hónapos kortól 220 g,,3431.82,,,0,,3431.82,
+2026-12-21,2026-12-20,123,new,Lidl,4062300329607,HiPP bio finomfőzelék babáknak 4 hónapos kortól 190 g,,3521.05,,,0,,3521.05,
+2026-12-21,2026-12-20,123,new,Lidl,4062300386464,HIPP BIO BÉBI DESSZERT ALMA CÉKLA 125 g QQ,,3912.0,,,0,,3912.0,
+2026-12-21,2026-12-20,123,new,Lidl,4062300441316,HIPP BIO BÉBID. ALMA MANGÓVAL ÉS EPERREL 160 g QQ,,4118.75,,,0,,4118.75,
+2026-12-21,2026-12-20,123,new,Lidl,5995943470315,HIPP ŐSZI.ALMA RIZS 190G 4H QQ,,3468.42,,,0,,3468.42,
+2026-12-21,2026-12-20,123,new,Lidl,5997010301836,UNIVER ALM-KÖR-BAN 163G QQ,,2202.45,,,0,,2202.45,
+2026-12-21,2026-12-20,123,new,Lidl,5997010311255,Univer sárgarépa-brokkoli csirkehússal bébiétel 12 hónapos kortól 220 g,,2722.73,,,0,,2722.73,
+2026-12-21,2026-12-20,123,new,Lidl,5997010311286,"Univer trópusi gyümölcsös rizs csirkehússal bébiétel, 12 hónapos kortól 220 g",,2722.73,,,0,,2722.73,
+2026-12-21,2026-12-20,123,new,Lidl,5997010312429,Univer Disney Baby édesburgonya csirkehússal bébiétel 6 hónapos kortól 163 g,,2447.85,,,0,,2447.85,
+2026-12-21,2026-12-20,123,new,Lidl,5997010313532,Univer Disney Baby bio zöldséges lasagne bébiétel 8 hónapos kortól 163 g,,2693.25,,,0,,2693.25,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005212,Univer almaszósz csirkehússal bébiétel 6 hónapos kortól 163 g,,2447.85,,,0,,2447.85,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005229,Univer alma-banán csirkehússal bébiétel 6 hónapos kortól 163 g,,2447.85,,,0,,2447.85,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005250,Univer cukkinifőzelék csirkehússal bébiétel 8 hónapos kortól 163 g,,2693.25,,,0,,2693.25,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005298,Univer sütőtökpüré csirkehússal bébiétel 6 hónapos kortól 163 g,,2447.85,,,0,,2447.85,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005663,Univer bio alma-stök.163g,,2202.45,,,0,,2202.45,
+2026-12-21,2026-12-20,123,new,Lidl,5999536005670,Univer bio stök-alma 163g,,2202.45,,,0,,2202.45,
+2026-12-21,2026-12-20,123,new,Lidl,lidl-0179359,"Lupilu Bio Gyümölcspüré kerti  gyümölcsök, 100g",,1950.0,,,0,,1950.0,
+2026-12-21,2026-12-20,123,new,Lidl,lidl-0179360,"Lupilu Bio gyümölcspüré  mangó-alma-őszibarack, 100g",,1950.0,,,0,,1950.0,
+2026-12-21,2026-12-20,124,changed,Müller,4018852036593,BEBIVITA TEJPÉP TEJBEDARA 2x250g,3590.0,4590.0,27.855,0,0,3590.0,4590.0,27.855
+2026-12-21,2026-12-20,124,changed,Müller,4018852036715,BEBIVITA TEJPÉP 5HÓ GYÜMÖLCSÖS 2x250 g,3590.0,4590.0,27.855,0,0,3590.0,4590.0,27.855
+2026-12-21,2026-12-20,124,changed,Müller,4018852036760,BEBIVITA TEJPÉP 6HÓ KEKSZES 500 g,3590.0,4590.0,27.855,0,0,3590.0,4590.0,27.855
+2026-12-21,2026-12-20,124,changed,Müller,4018852036791,BEBIVITA  TEJPÉP 8 HÓ KAKAÓ 2x250 g,3590.0,4590.0,27.855,0,0,3590.0,4590.0,27.855
+2026-12-21,2026-12-20,124,gone,Auchan,5900852064531,Milupa Finom falatok sztracsatellás tejpép 8 hó+ 225 g,6218.0,,,0,,6218.0,,
+2026-12-21,2026-12-20,124,gone,Rossmann,7613037021813,Nestlé sztracsatellás pép 8 hónapos kortól 250 g,1716.0,,,0,,1716.0,,
+2026-12-21,2026-12-20,124,new,Lidl,5900852064531,Milupa Finom falatok sztracsatellás tejpép 8 hó+ 225 g,,5995.56,,,0,,5995.56,
+2026-12-21,2026-12-20,125,gone,Auchan,5900852051883,Milumil 3 Junior tejalapú anyatej-kiegészítő tápszer 12. hónapos kortól 1000 g,8159.0,,,0,,8159.0,,
+2026-12-21,2026-12-20,125,new,Lidl,5900852051883,Milumil 3 Junior tejalapú anyatej-kiegészítő tápszer 12. hónapos kortól 1000 g,,7699.0,,,0,,7699.0,
+2026-12-21,2026-12-20,126,changed,Spar,8004260012782,REGINA ECO 8T 2R,101.88,87.38,-14.232,0,0,101.88,87.38,-14.232
+2026-12-21,2026-12-20,126,changed,Auchan,7322540254259,Zewa Deluxe Jasmine Blossom toalettpapír 3 rétegű 16 tekercs,137.0,137.0,0.0,1,0,206.0,137.0,-33.495
+2026-12-21,2026-12-20,126,changed,Auchan,7322540313321,Zewa Deluxe Delicate Care toalettpapír 3 rétegű 16 tekercs,137.0,137.0,0.0,1,0,206.0,137.0,-33.495
+2026-12-21,2026-12-20,126,new,Lidl,lidl-0029353,"Floralys Toalettpapír 4 rétegű, 10x160 db",,0.7,,,0,,0.7,
+2026-12-21,2026-12-20,126,new,Lidl,lidl-6403565,"Floralys Toalettpapír, 2rétegű, illatos, 100% cellulóz, 8x200lap,",,0.59,,,0,,0.59,
+2026-12-21,2026-12-20,126,new,Lidl,lidl-6414732,"Floralys Toalettpapír cell. 3 rétegű, 10x220lap",,0.55,,,0,,0.55,
+2026-12-21,2026-12-20,126,new,Lidl,lidl-6414734,"Floralys, Toalettpapír, 2rétegű, újrahasznosított, 8x200lap",,0.54,,,0,,0.54,
+2026-12-21,2026-12-20,126,new,Lidl,lidl-6416623,"Floralys Toalettpapír 3 rétegű, váltakozó mintákkal, 10*220 lap,",,0.76,,,0,,0.76,
+2026-12-21,2026-12-20,126,new,Lidl,lidl-6420853,"Floralys Toalettpapír, újrahasznosított, 3 rétegű 8x200 lap",,0.55,,,0,,0.55,
+2026-12-21,2026-12-20,127,changed,Spar,5998648704181,Ooops! Maxi háztartási papírtörlő 2 rétegű 1 tekercs,899.0,899.0,0.0,0,1,899.0,1115.0,24.027
+2026-12-21,2026-12-20,127,changed,Spar,5998648704297,Ooops! Maxi Design háztartási papírtörlő 2 rétegű 1 tekercs,899.0,899.0,0.0,1,1,1115.0,949.0,-14.888
+2026-12-21,2026-12-20,127,new,Lidl,lidl-6405898,"Floralys Konyhai törlőkendő Mono-roll XXL, 2 rétegű, 500lap",,1.79,,,0,,1.79,
+2026-12-21,2026-12-20,127,new,Lidl,lidl-6414733,Floralys Konyhai törlőkendő cellulóz 2 rétegű 4x70 lap,,2.7,,,0,,2.7,
+2026-12-21,2026-12-20,127,new,Lidl,lidl-6415838,"Floralys Konyhai papírtörlő 3 rétegű, 2x200 lap",,2.25,,,0,,2.25,
+2026-12-21,2026-12-20,128,changed,Aldi,aldi-525135001,4 rétegű illatos papír zsebkendő 15x10db,6.66,3.33,-50.0,0,0,6.66,3.33,-50.0
+2026-12-21,2026-12-20,128,changed,Aldi,aldi-525135002,4 rétegű illatos papír zsebkendő 15x10db,6.66,3.33,-50.0,0,0,6.66,3.33,-50.0
+2026-12-21,2026-12-20,128,changed,Auchan,8004260015042,Regina Delicate Gentle Feeling papír zsebkendő 3 rétegű 90 db,3.0,3.0,0.0,1,0,5.0,3.0,-40.0
+2026-12-21,2026-12-20,128,gone,Rossmann,9011111535061,Zewa Deluxe Original illatmentes papír zsebkendő 3 rétegű 90 db,4.52,,,0,,4.52,,
+2026-12-21,2026-12-20,128,new,Lidl,9011111535061,Zewa Deluxe Original illatmentes papír zsebkendő 3 rétegű 90 db,,4.1,,,0,,4.1,
+2026-12-21,2026-12-20,128,new,Lidl,lidl-0002691,"Floralys Papírzsebkendő 4 rétegű, 100 BL/Pk",,3.19,,,0,,3.19,
+2026-12-21,2026-12-20,128,new,Lidl,lidl-0003310,"Floralys Papírzsebkendő, 3-rét. 100-as",,2.05,,,0,,2.05,
+2026-12-21,2026-12-20,128,new,Lidl,lidl-0025018,"Floralys Papír zsebkendő doboz 4 rétegű, 100db",,2.99,,,0,,2.99,
+2026-12-21,2026-12-20,128,new,Lidl,lidl-0189675,"Floralys Papírzsebkendő, 3 rétegű , 15x10db",,3.33,,,0,,3.33,
+2026-12-21,2026-12-20,128,new,Lidl,lidl-6400692,"Floralys Papírzsebkendő Aloe Vera 3 réteg ,100 lap",,2.65,,,0,,2.65,
+2026-12-21,2026-12-20,129,new,Lidl,lidl-5501064,"Aromata Aluminium fólia 10 µ, 29 cm x 20 m, 1db",,21.45,,,0,,21.45,
+2026-12-21,2026-12-20,129,new,Lidl,lidl-6416958,"Aromata Alufólia, 50m",,999.0,,,0,,999.0,
+2026-12-21,2026-12-20,130,changed,Müller,8006530210164,LENOR TEXTILÖBLÍTO JÁZMIN&F.CÉDR 38M 798ML,1303.26,1535.09,17.788,0,0,1303.26,1535.09,17.788
+2026-12-21,2026-12-20,130,new,Lidl,lidl-0151385,"Formil Basic Mosópor Energy, univerzális, 3,75kg, 50 mosás",,533.07,,,0,,533.07,
+2026-12-21,2026-12-20,130,new,Lidl,lidl-0151387,"Formil Basic Mosópor színes 3,75kg, 50 mosás",,533.07,,,0,,533.07,
+2026-12-21,2026-12-20,131,changed,Spar,8006530146265,"Ariel folyékony mosószer, 90 mosáshoz, Color 4,05 l",1925.68,1975.06,2.564,0,0,1925.68,1975.06,2.564
+2026-12-21,2026-12-20,131,changed,Tesco,9000101599176,"Persil Color mosógél 55 mosás 2,475 l",1534.95,1534.95,0.0,1,1,3349.49,3389.9,1.206
+2026-12-21,2026-12-20,131,gone,Rossmann,9000101808445,PERWOLL BLACK RENEW MOSÓSZER 40 MOSÁS 2 L,2465.5,,,0,,2465.5,,
+2026-12-21,2026-12-20,131,gone,Rossmann,9000101810479,PERWOLL COLOR RENEW MOSÓSZER 40 MOSÁS 2 L,2465.5,,,0,,2465.5,,
+2026-12-21,2026-12-20,131,gone,Spar,9000101839364,"Tomi Amazónia Frissesége mosógél 33 mosás 1,485 l",1750.17,,,0,,1750.17,,
+2026-12-21,2026-12-20,131,gone,Tesco,8700216691475,"Ariel Folyékony Mosószer, 50 Mosáshoz, Color",2484.44,,,0,,2484.44,,
+2026-12-21,2026-12-20,131,new,Lidl,5999577880076,IGel folyékony mosószer 2l  50 mosás universal,,1499.5,,,0,,1499.5,
+2026-12-21,2026-12-20,131,new,Lidl,5999577880083,IGel folyékony mosószer 2l  50 mosás color,,1499.5,,,0,,1499.5,
+2026-12-21,2026-12-20,131,new,Lidl,8700216691475,"Ariel Folyékony Mosószer, 50 Mosáshoz, Color",,2439.56,,,0,,2439.56,
+2026-12-21,2026-12-20,131,new,Lidl,9000101568363,"Persil Color Gel 1,98l",,2174.24,,,0,,2174.24,
+2026-12-21,2026-12-20,131,new,Lidl,9000101574241,"Persil mosógél Universal  1,98l, 44 mosás",,2174.24,,,0,,2174.24,
+2026-12-21,2026-12-20,131,new,Lidl,9000101808445,PERWOLL BLACK RENEW MOSÓSZER 40 MOSÁS 2 L,,1764.5,,,0,,1764.5,
+2026-12-21,2026-12-20,131,new,Lidl,9000101810479,PERWOLL COLOR RENEW MOSÓSZER 40 MOSÁS 2 L,,1764.5,,,0,,1764.5,
+2026-12-21,2026-12-20,131,new,Lidl,9000101839364,"Tomi Amazónia Frissesége mosógél 33 mosás 1,485 l",,1659.93,,,0,,1659.93,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-0151372,"Formil Mosószer koncentrátum SK5, 1l, 28 mosás",,1595.0,,,0,,1595.0,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-0192173,"Formil Black mosószer fekete ruhákhoz, 2,2l, 55 mosás",,463.18,,,0,,463.18,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-0195589,"Formil Folyékony mosószer színes ruhákhoz 44 mosás, 2,2l, 44 mosás",,835.91,,,0,,835.91,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-0195590,"Formil Folyékony mosószer fehér ruhákhoz 44 mosás, 2,2l, 44 mosás",,835.91,,,0,,835.91,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-6415978,"Formil Folyékony mosószer 100 mosás színes, 4l",,416.25,,,0,,416.25,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-6415979,"Formil Folyékony mosószer, univerzális, 4l, 100 mosás",,621.25,,,0,,621.25,
+2026-12-21,2026-12-20,131,new,Lidl,lidl-6417208,"Formil Folyékony mosószer, fehér, 4l, 100 mosás",,621.25,,,0,,621.25,
+2026-12-21,2026-12-20,132,changed,Auchan,8700216764940,Ariel Allin1 PODS+ Mosókapszula 44 Mosáshoz,159.0,159.0,0.0,1,0,188.0,159.0,-15.426
+2026-12-21,2026-12-20,132,changed,Tesco,9000101845532,Persil Discs Universal Deep Clean mosókapszula 34 mosás,111.73,111.73,0.0,1,1,243.82,229.12,-6.031
+2026-12-21,2026-12-20,132,changed,Tesco,9000101845815,Persil Discs Color Deep Clean mosókapszula 34 mosás,111.73,111.73,0.0,1,1,243.82,246.76,1.206
+2026-12-21,2026-12-20,132,new,Lidl,8700216765268,Ariel gélkapszula color 38db,,144.45,,,0,,144.45,
+2026-12-21,2026-12-20,132,new,Lidl,9000101801897,"Persil Power Caps mosókapszula  színes, 29db, 29 mosás",,148.45,,,0,,148.45,
+2026-12-21,2026-12-20,132,new,Lidl,9000101801927,"Persil Power Caps mosókapszula  universal 29db, 29 mosás",,148.45,,,0,,148.45,
+2026-12-21,2026-12-20,132,new,Lidl,lidl-0207435,"Formil Mosókapszula 5in1, SK4, 36x21g, 36 mosás",,116.64,,,0,,116.64,
+2026-12-21,2026-12-20,132,new,Lidl,lidl-0207441,"Formil Mosókapszula 3in1 , 34x13g, 34 mosás",,66.62,,,0,,66.62,
+2026-12-21,2026-12-20,133,changed,Müller,8700216929868,Weichspüler,2164.29,2550.0,17.822,0,0,2164.29,2550.0,17.822
+2026-12-21,2026-12-20,133,changed,Müller,8700216929899,Weichspüler,2164.29,2550.0,17.822,0,0,2164.29,2550.0,17.822
+2026-12-21,2026-12-20,133,changed,Müller,8700216929905,Weichspüler,2164.29,2550.0,17.822,0,0,2164.29,2550.0,17.822
+2026-12-21,2026-12-20,133,changed,Müller,8006530209540,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530209786,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530209885,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530210072,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530210171,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530210249,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530210379,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1271.93,1497.5,17.734,0,0,1271.93,1497.5,17.734
+2026-12-21,2026-12-20,133,changed,Müller,8006530209236,"LENOR TEXTILÖBLÍTŐ ÁPR.FIRSSES 1,239L 59M",1153.59,1358.15,17.732,0,0,1153.59,1358.15,17.732
+2026-12-21,2026-12-20,133,changed,Müller,8006530209571,"LENOR TEXTILÖBLÍTŐ ÁPR.FIRSSES 1,239L 59M",1153.59,1358.15,17.732,0,0,1153.59,1358.15,17.732
+2026-12-21,2026-12-20,133,changed,Müller,8006530210287,"LENOR TEXTILÖBLÍTŐ ÁPR.FIRSSES 1,239L 59M",1153.59,1358.15,17.732,0,0,1153.59,1358.15,17.732
+2026-12-21,2026-12-20,133,changed,Müller,8006530210409,"LENOR TEXTILÖBLÍTO JÁZMIN&F.CÉD.71M 1,491L",1193.83,1405.1,17.697,0,0,1193.83,1405.1,17.697
+2026-12-21,2026-12-20,133,changed,Müller,8006530209687,Weichspüler,974.28,1146.69,17.696,0,0,974.28,1146.69,17.696
+2026-12-21,2026-12-20,133,changed,Müller,8006530209991,Weichspüler,974.28,1146.69,17.696,0,0,974.28,1146.69,17.696
+2026-12-21,2026-12-20,133,changed,Müller,8006530209441,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1315.79,1547.62,17.619,0,0,1315.79,1547.62,17.619
+2026-12-21,2026-12-20,133,changed,Müller,8006530444095,LENOR TEXTILÖBL.KONC. PARTI H.DUNE 700ML 50M,2242.86,2635.72,17.516,0,0,2242.86,2635.72,17.516
+2026-12-21,2026-12-20,133,changed,Müller,8006530209168,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1253.14,1472.44,17.5,0,0,1253.14,1472.44,17.5
+2026-12-21,2026-12-20,133,changed,Müller,8006530209281,LENOR TEXTILÖBLÍTŐ ÁPR. FRISSES 756ML 36M,1253.14,1472.44,17.5,0,0,1253.14,1472.44,17.5
+2026-12-21,2026-12-20,133,changed,Spar,8700216880886,"Lenor  Textilöblítő 118 Mosáshoz, Spring Awakening",1169.9,1242.53,6.208,0,0,1169.9,1242.53,6.208
+2026-12-21,2026-12-20,133,changed,Spar,8720181929922,COCCOLINO P&C ÖBLÍTŐ WATERLILY GRAPEFR. 1288 ml,1086.18,1086.18,0.0,1,0,1319.1,1086.18,-17.657
+2026-12-21,2026-12-20,133,changed,Spar,8720181929946,COCCOLINO ÖBLÍTŐ PEONY & APPLE 56 MOSÁS 1288 ml,1086.18,1086.18,0.0,1,1,1396.74,1451.09,3.891
+2026-12-21,2026-12-20,133,gone,Spar,8008970065915,Tesori d'Oriente Byzantium öblítő 42 mosáshoz 760 ml,1972.37,,,0,,1972.37,,
+2026-12-21,2026-12-20,133,gone,Spar,8720181930591,COCCOLINO P&C ÖBLÍTŐ HO. & SA. 70 MOSÁS 1610 ml,1104.97,,,0,,1104.97,,
+2026-12-21,2026-12-20,133,gone,Tesco,3870128035294,Violeta Ultra Intense Gold öblítőszer 62 mosás 1550 ml,999.36,,,0,,999.36,,
+2026-12-21,2026-12-20,133,gone,Tesco,3870128039810,"VIOLETA öblítő koncentrátum mikrokapszulákkal mystic 62 mosás 1,55 l",999.36,,,0,,999.36,,
+2026-12-21,2026-12-20,133,gone,Tesco,9000101584608,Silan magic magn.öblítő 1100ml,1308.18,,,0,,1308.18,,
+2026-12-21,2026-12-20,133,gone,dm,8700216724081,"Lenor  Textilöblítő 59 Mosáshoz, Orchid & Vanilla",1775.0,,,0,,1775.0,,
+2026-12-21,2026-12-20,133,new,Lidl,3870128035294,Violeta Ultra Intense Gold öblítőszer 62 mosás 1550 ml,,831.61,,,0,,831.61,
+2026-12-21,2026-12-20,133,new,Lidl,3870128039810,"VIOLETA öblítő koncentrátum mikrokapszulákkal mystic 62 mosás 1,55 l",,831.61,,,0,,831.61,
+2026-12-21,2026-12-20,133,new,Lidl,8008970065915,Tesori d'Oriente Byzantium öblítő 42 mosáshoz 760 ml,,1840.79,,,0,,1840.79,
+2026-12-21,2026-12-20,133,new,Lidl,8700216724081,"Lenor  Textilöblítő 59 Mosáshoz, Orchid & Vanilla",,1451.98,,,0,,1451.98,
+2026-12-21,2026-12-20,133,new,Lidl,8720181930560,COCCOLINO P&C ÖBL. PASS. FLOW. BERGAMO. 1610 ml,,962.11,,,0,,962.11,
+2026-12-21,2026-12-20,133,new,Lidl,8720181930591,COCCOLINO P&C ÖBLÍTŐ HO. & SA. 70 MOSÁS 1610 ml,,962.11,,,0,,962.11,
+2026-12-21,2026-12-20,133,new,Lidl,8720181930614,"COCCOLINO öblítő Tiare Flower & Red Fruits  1,61l, 70 mosás",,962.11,,,0,,962.11,
+2026-12-21,2026-12-20,133,new,Lidl,9000101584608,Silan magic magn.öblítő 1100ml,,1304.55,,,0,,1304.55,
+2026-12-21,2026-12-20,133,new,Lidl,lidl-0151594,"Doussy Őblítő 3, 1,65l, 66 mosás",,500.0,,,0,,500.0,
+2026-12-21,2026-12-20,133,new,Lidl,lidl-5586794,"Doussy Öblítő rózsa és jázmin , 3l, 120 mosás",,309.67,,,0,,309.67,
+2026-12-21,2026-12-20,133,new,Lidl,lidl-5586796,"Doussy Öblítő írisz és narancsvirág,  3l, 120 mosás",,309.67,,,0,,309.67,
+2026-12-21,2026-12-20,134,changed,Spar,8001090621801,"Jar Clean & Fresh Pomegranate&Honeysuckle Folyékony Mosogatószer Csillogóan Tiszta Edényekért,1350ml",999.26,999.26,0.0,1,1,1110.37,1228.89,10.674
+2026-12-21,2026-12-20,134,gone,Rossmann,8001090621689,Jar Lemon Folyékony Mosogatószer. Zsíroldó Áztatás Nélkül Eltávolítja  Zsíros Szennyeződéseket1350ML,1230.37,,,0,,1230.37,,
+2026-12-21,2026-12-20,134,new,Lidl,8001090621689,Jar Lemon Folyékony Mosogatószer. Zsíroldó Áztatás Nélkül Eltávolítja  Zsíros Szennyeződéseket1350ML,,1107.41,,,0,,1107.41,
+2026-12-21,2026-12-20,134,new,Lidl,8006530497763,"Jar Platinum Plus Mosogatószer citrom & lime, 545ml",,2064.22,,,0,,2064.22,
+2026-12-21,2026-12-20,134,new,Lidl,lidl-0157353,"W5 Mosogatószer, természetes SK4, 500ml",,790.0,,,0,,790.0,
+2026-12-21,2026-12-20,134,new,Lidl,lidl-5528497,"W5 Mosogatószer Balsam , 500ml",,630.0,,,0,,630.0,
+2026-12-21,2026-12-20,134,new,Lidl,lidl-5564310,"W5 Mosogatószer koncentrátum  , 1l",,379.0,,,0,,379.0,
+2026-12-21,2026-12-20,134,new,Lidl,lidl-5568840,"W5 Mosogatószer  , 1,5l",,359.33,,,0,,359.33,
+2026-12-21,2026-12-20,135,gone,dm,9000101832136,Somat Excellence Lemon Fresh gépi mosogatószer kapszula 60 db 1086 g,81.0,,,0,,81.0,,
+2026-12-21,2026-12-20,135,new,Lidl,5908252010974,"Finish Tabs Ultimate Plus Citrus , 36db",,111.08,,,0,,111.08,
+2026-12-21,2026-12-20,135,new,Lidl,8006530121781,"Jar Platinum Plus All in One mosogatógépkapszula, Lemon, 54 db",,92.57,,,0,,92.57,
+2026-12-21,2026-12-20,135,new,Lidl,9000101832136,Somat Excellence Lemon Fresh gépi mosogatószer kapszula 60 db 1086 g,,79.98,,,0,,79.98,
+2026-12-21,2026-12-20,135,new,Lidl,lidl-0195604,"W5 All in One Prémium Mosogatótabletta, 60x17,25g",,1641.55,,,0,,1641.55,
+2026-12-21,2026-12-20,135,new,Lidl,lidl-0212965,"W5 Mosogatógép kapszula All in One Complete, 40 db",,44.98,,,0,,44.98,
+2026-12-21,2026-12-20,135,new,Lidl,lidl-0214955,"W5 Mosogatótabletta, Family Edition, Lemon [Energy], 60x15g",,28.32,,,0,,28.32,
+2026-12-21,2026-12-20,135,new,Lidl,lidl-1000718,"W5 Mosogatógép tabletta  80db, 80x12g",,1540.63,,,0,,1540.63,
+2026-12-21,2026-12-20,136,new,Lidl,lidl-0186091,"W5 Citrom illatú súrolókrém, 750ml",,452.0,,,0,,452.0,
+2026-12-21,2026-12-20,137,changed,Spar,5900627074284,Dettol Power & Fresh Frissítő Citrom & Lime univerzális felülettisztító spray 500 ml,1598.0,1898.0,18.773,0,0,1598.0,1898.0,18.773
+2026-12-21,2026-12-20,137,changed,Spar,5997321781051,Dettol Lime & Menta antibakteriális felülettisztító spray 500 ml,1598.0,1898.0,18.773,0,0,1598.0,1898.0,18.773
+2026-12-21,2026-12-20,137,gone,Spar,8712561293082,"Domestos Extended Power Pine Fresh sűrű, fertőtlenítő hatású tisztítószer 1250 ml",1007.2,,,0,,1007.2,,
+2026-12-21,2026-12-20,137,gone,Spar,8712561293518,"Domestos Extended Power Citrus Fresh sűrű, fertőtlenítő hatású tisztítószer 1250 ml",1007.2,,,0,,1007.2,,
+2026-12-21,2026-12-20,137,gone,dm,8717163287507,Flóraszept Otthon fertőtlenítő hatású folyékony tisztítószer friss citrom illattal 1000 ml,719.0,,,0,,719.0,,
+2026-12-21,2026-12-20,137,new,Lidl,5998466118054,"Well Done hideg zsíroldó, 1000ml",,1599.0,,,0,,1599.0,
+2026-12-21,2026-12-20,137,new,Lidl,5998725700013,"Háztartási Hypo 2,5% 1 liter",,295.0,,,0,,295.0,
+2026-12-21,2026-12-20,137,new,Lidl,5999109510921,"Cillit Bang univ. zsíroldó/tisztító, 750ml",,1732.0,,,0,,1732.0,
+2026-12-21,2026-12-20,137,new,Lidl,8711600283060,"Flóraszept spray BA ,750ml",,1332.0,,,0,,1332.0,
+2026-12-21,2026-12-20,137,new,Lidl,8712561293082,"Domestos Extended Power Pine Fresh sűrű, fertőtlenítő hatású tisztítószer 1250 ml",,871.2,,,0,,871.2,
+2026-12-21,2026-12-20,137,new,Lidl,8712561293518,"Domestos Extended Power Citrus Fresh sűrű, fertőtlenítő hatású tisztítószer 1250 ml",,871.2,,,0,,871.2,
+2026-12-21,2026-12-20,137,new,Lidl,8714789842394,"Ajax Floral Fiesta Spring Flowers általános lemosó, 1500ml",,799.33,,,0,,799.33,
+2026-12-21,2026-12-20,137,new,Lidl,8717163287507,Flóraszept Otthon fertőtlenítő hatású folyékony tisztítószer friss citrom illattal 1000 ml,,699.0,,,0,,699.0,
+2026-12-21,2026-12-20,137,new,Lidl,9000100866224,Clin citrus ablaktiszt. 500ml,,1798.0,,,0,,1798.0,
+2026-12-21,2026-12-20,137,new,Lidl,9000101509366,"Bref Brilliant Gel wc frissítő Ocean , 2×42g",,849.5,,,0,,849.5,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0002677,"W5 Vízkőoldó, 500ml",,1198.0,,,0,,1198.0,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0029752,"W5 Fürdőszobai tisztító, 1l",,699.0,,,0,,699.0,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0127088,"W5 Ablaktisztító, 1l",,599.0,,,0,,599.0,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0136990,"W5 Vízkőoldó-spray, 750ml",,932.0,,,0,,932.0,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0151203,"W5 Nature Ecetes tisztítószer, 1l",,469.0,,,0,,469.0,
+2026-12-21,2026-12-20,137,new,Lidl,lidl-0181718,"W5 Általános tisztítószer SK3, 1,5l",,392.67,,,0,,392.67,
+2026-12-21,2026-12-20,138,changed,Spar,8714789991993,PALMOLIVE LHS ALM R 1L,1540.0,1799.0,16.818,0,0,1540.0,1799.0,16.818
+2026-12-21,2026-12-20,138,changed,Auchan,5997321783895,Dettol Aloe Vera és Bambusz folyékony szappan utántöltő 500 ml,2798.0,2798.0,0.0,1,0,3138.0,2798.0,-10.835
+2026-12-21,2026-12-20,138,new,Lidl,lidl-0024736,"Cien Krémszappan ,  2x150g",,1296.67,,,0,,1296.67,
+2026-12-21,2026-12-20,138,new,Lidl,lidl-0166333,"Cien Folyékony szappan, , 500ml",,518.0,,,0,,518.0,
+2026-12-21,2026-12-20,138,new,Lidl,lidl-0166335,"Cien Szappan folyékony SK3, 1l",,389.0,,,0,,389.0,
+2026-12-21,2026-12-20,138,new,Lidl,lidl-0203771,"Cien Folyékony szappan utántöltő SK3, 2l",,374.5,,,0,,374.5,
+2026-12-21,2026-12-20,138,new,Lidl,lidl-0203801,"Cien Pumpás folyékony szappan SK9, 500 ml",,518.0,,,0,,518.0,
+2026-12-21,2026-12-20,138,new,Lidl,lidl-5561638,Cien Folyékony szappan Milk&Silk  1000ml,,399.0,,,0,,399.0,
+2026-12-21,2026-12-20,139,changed,Auchan,5997321783901,Dettol mézes folyékony szappan utántöltő 500 ml,2798.0,2798.0,0.0,1,0,3138.0,2798.0,-10.835
+2026-12-21,2026-12-20,139,gone,Müller,8720181392467,Baba szappan 90g,2555.56,,,0,,2555.56,,
+2026-12-21,2026-12-20,139,new,Lidl,8720181392467,Baba szappan 90g,,2500.0,,,0,,2500.0,
+2026-12-21,2026-12-20,139,new,Lidl,lidl-6406511,"Hazánk Kincsei Kézműves szappan , 100g",,9990.0,,,0,,9990.0,
+2026-12-21,2026-12-20,140,new,Lidl,5997001771167,"Bradolife kézfertőtlenítő gél 1,5 l",,1666.0,,,0,,1666.0,
+2026-12-21,2026-12-20,140,new,Lidl,lidl-0220975,"Cien Kézfertőtlenítő gél  75% alkohol, 80ml",,4987.5,,,0,,4987.5,
+2026-12-21,2026-12-20,141,changed,Spar,3838824208930,Schauma Korpásodás elleni intenzív sampon 250 ml,2368.0,4740.0,100.169,0,0,2368.0,4740.0,100.169
+2026-12-21,2026-12-20,141,changed,Müller,4008666272508,ALPECIN KOFFEINES SAMPON C1 - A TÖBB HAJÉRT 250ML,7480.0,9360.0,25.134,0,0,7480.0,9360.0,25.134
+2026-12-21,2026-12-20,141,changed,Müller,4008666273307,ALPECIN SAMPON HYBRID KOFFEIN 250ML,7480.0,9360.0,25.134,0,0,7480.0,9360.0,25.134
+2026-12-21,2026-12-20,141,changed,Müller,4008666272331,ALPECIN HIPOSZENZITÍV SAMPON 250ML ÁR,8600.0,10760.0,25.116,0,0,8600.0,10760.0,25.116
+2026-12-21,2026-12-20,141,changed,Müller,4008666271211,ALPECIN HAJSZESZ KOFFEINNEL 200 ML,14575.0,18225.0,25.043,0,0,14575.0,18225.0,25.043
+2026-12-21,2026-12-20,141,changed,Müller,4008666272393,ALPECIN DOPP.EFF.SAMPON HAJHU+KORP.ELL200ML ÁR,12500.0,15625.0,25.0,0,0,12500.0,15625.0,25.0
+2026-12-21,2026-12-20,141,changed,Müller,4008666272263,ALPECIN KORPÁSODÁS ELLENI SAMP FUMÁRS 250ML,7060.0,8820.0,24.929,0,0,7060.0,8820.0,24.929
+2026-12-21,2026-12-20,141,changed,Müller,4008666272416,ALPECIN SAMPON 250ML +75ML HAIR BO HAJTONIK,8280.0,10340.0,24.879,0,0,8280.0,10340.0,24.879
+2026-12-21,2026-12-20,141,changed,Müller,4008666200174,ALPECIN SAMPON S1 - ÉRZÉKENY FEJB.250ML,6840.0,8540.0,24.854,0,0,6840.0,8540.0,24.854
+2026-12-21,2026-12-20,141,changed,Müller,4008666272546,ALPECIN SAMPON COFFEIN C1 75ML *K *A ÁR,3800.0,4733.34,24.562,0,0,3800.0,4733.34,24.562
+2026-12-21,2026-12-20,141,changed,Müller,5900249015009,"Fejbőr helyreállító sampon, 275 ml",12345.46,14527.28,17.673,0,0,12345.46,14527.28,17.673
+2026-12-21,2026-12-20,141,changed,Müller,5900249012350,The Silky Way Repair sampon 275 ml,10345.46,12163.64,17.575,0,0,10345.46,12163.64,17.575
+2026-12-21,2026-12-20,141,changed,Spar,9000101201222,Gliss Supreme Length sampon 250 ml,4596.0,4160.0,-9.487,0,0,4596.0,4160.0,-9.487
+2026-12-21,2026-12-20,141,gone,Auchan,3600542431170,"Garnier Fructis Vitamin & Strength sampon, 400 ml",4748.0,,,0,,4748.0,,
+2026-12-21,2026-12-20,141,gone,Müller,5900249013524,The Silky Way hajnövesztő sampon 275 ml,12400.0,,,0,,12400.0,,
+2026-12-21,2026-12-20,141,gone,Penny,8710447462782,Baba sampon minden hajtípusra gyógynövényekkel 400 ml,2747.5,,,0,,2747.5,,
+2026-12-21,2026-12-20,141,gone,Spar,8700216305303,Head&Shoulders sampon 500 ml,4780.0,,,0,,4780.0,,
+2026-12-21,2026-12-20,141,gone,Spar,8700216938808,Pantene Pro-V sampon Hydration 400 ml,3225.0,,,0,,3225.0,,
+2026-12-21,2026-12-20,141,gone,Tesco,5999565231149,WU2 sampon normál és zsíros hajra 1000 ml,999.0,,,0,,999.0,,
+2026-12-21,2026-12-20,141,new,Lidl,3600524153755,"Elseve Sampon, 700 ml",,3492.86,,,0,,3492.86,
+2026-12-21,2026-12-20,141,new,Lidl,3600542431170,"Garnier Fructis Vitamin & Strength sampon, 400 ml",,3347.5,,,0,,3347.5,
+2026-12-21,2026-12-20,141,new,Lidl,5998889508432,Kjmn Keratin sampon keratin-tejproteinnel 1 l,,1199.0,,,0,,1199.0,
+2026-12-21,2026-12-20,141,new,Lidl,5999565231149,WU2 sampon normál és zsíros hajra 1000 ml,,995.0,,,0,,995.0,
+2026-12-21,2026-12-20,141,new,Lidl,8700216305303,Head&Shoulders sampon 500 ml,,4438.0,,,0,,4438.0,
+2026-12-21,2026-12-20,141,new,Lidl,8700216938808,Pantene Pro-V sampon Hydration 400 ml,,3322.5,,,0,,3322.5,
+2026-12-21,2026-12-20,141,new,Lidl,8710447462782,Baba sampon minden hajtípusra gyógynövényekkel 400 ml,,2497.5,,,0,,2497.5,
+2026-12-21,2026-12-20,141,new,Lidl,9000100999922,"Schauma Sampon többféle, 400ml",,2472.5,,,0,,2472.5,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0031111,"Cien Krémsampon többféle, SK6, 500ml",,810.0,,,0,,810.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0152045,"Cien Men Koffein sampon, 250ml",,1996.0,,,0,,1996.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0157246,"Cien Szárazsampon 2, 200ml",,3645.0,,,0,,3645.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0189434,"Cien Családi Sampon SK3, 1l",,549.0,,,0,,549.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0206574,"Cien Korpásodás elleni sampon , 400ml",,1497.5,,,0,,1497.5,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0210534,"Cien Sampon, 1l",,499.0,,,0,,499.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-0210659,"Cien Férfi tusfürdő és sampon 3in1 , 400ml",,737.5,,,0,,737.5,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-1007628,"Cien Professzionális Sampon, , 250ml",,1756.0,,,0,,1756.0,
+2026-12-21,2026-12-20,141,new,Lidl,lidl-1008851,"Cien Sampon , 500ml",,1098.0,,,0,,1098.0,
+2026-12-21,2026-12-20,141,new,Spar,5900249013524,The Silky Way hajnövesztő sampon 275 ml,,13236.36,,,0,,13236.36,
+2026-12-21,2026-12-20,143,changed,Müller,8714789732947,Palmolive Naturals Orchid & Milk tusfürdő 250 ml,1540.0,1820.0,18.182,0,0,1540.0,1820.0,18.182
+2026-12-21,2026-12-20,143,changed,Müller,8720181325380,DUSCHDAS FÉRFI TUSFÜRDŐ NOIRE 3IN1 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181333996,DUSCHDAS FÉRFI TUSFÜRDŐ ICE KICK 3IN1 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181334030,DUSCHDAS NŐI TUSFÜRDŐ MAGNÓLIA 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181334108,DUSCHDAS NŐI TUSFÜRDŐ LIME ÉS MENTA 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181334122,DUSCHDAS NŐI TUSFÜRDŐ CITROM-ROZMAR 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181334580,DUSCHDAS FÉRFI TUSFÜRDŐ FOR MEN 3IN1 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181334597,DUSCHDAS FÉRFI TUSFÜRDŐ SPORT 3IN1 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,8720181400254,DUSCHDAS NŐI TUSFÜRDŐ KÓKUSZ SHEAVAJ 225ML ÁR,2111.12,2488.89,17.894,0,0,2111.12,2488.89,17.894
+2026-12-21,2026-12-20,143,changed,Müller,5996175232313,Palmolive Naturals Milk & Honey tusfürdő 250 ml,1720.0,2020.0,17.442,0,0,1720.0,2020.0,17.442
+2026-12-21,2026-12-20,143,changed,Müller,8714789732886,PALMOLIVE NATURALS TUSFÜRD. OLÍVÁS 250ML,1720.0,2020.0,17.442,0,0,1720.0,2020.0,17.442
+2026-12-21,2026-12-20,143,changed,Müller,8714789732916,PALMOLIVE NATURALS TUSF. TEJPROTEIN 250ML,1720.0,2020.0,17.442,0,0,1720.0,2020.0,17.442
+2026-12-21,2026-12-20,143,changed,Müller,8714789732923,Palmolive Naturals Coconut & Milk tusfürdő 250 ml,1720.0,2020.0,17.442,0,0,1720.0,2020.0,17.442
+2026-12-21,2026-12-20,143,changed,Spar,9000101091458,Fa tusfürdő Fiji Dream 400 ml,2850.0,3247.5,13.947,0,0,2850.0,3247.5,13.947
+2026-12-21,2026-12-20,143,changed,Spar,9000101709605,Fa Men Xtra Cool 2 az 1-ben tusfürdő és sampon 400 ml,3247.5,2850.0,-12.24,0,0,3247.5,2850.0,-12.24
+2026-12-21,2026-12-20,143,changed,Auchan,8720181608315,Dove Advanced Care Dragon Fruit & Coconut krémtusfürdő 400 ml,4698.0,4698.0,0.0,1,0,4998.0,4698.0,-6.002
+2026-12-21,2026-12-20,143,changed,Auchan,9000100194419,Fa tusfürdő 250ml,2596.0,2596.0,0.0,0,1,2596.0,3796.0,46.225
+2026-12-21,2026-12-20,143,changed,Auchan,9000101054897,Fa krémtusfürdő Divine Moments 250 ml,2596.0,2596.0,0.0,1,0,3796.0,2596.0,-31.612
+2026-12-21,2026-12-20,143,gone,Auchan,8720181313448,"Dove Men+Care Hydrating Clean Comfort tusfürdő testre, arcra, hajra 400 ml",4173.0,,,0,,4173.0,,
+2026-12-21,2026-12-20,143,gone,Rossmann,8008970052021,Tesori d'Oriente Persian Dream tusfürdő 250 ml,4396.0,,,0,,4396.0,,
+2026-12-21,2026-12-20,143,gone,Rossmann,8711600359659,"AXE Excite 3 in 1 tusfürdő testre, arcra, hajra 400 ml",4220.0,,,0,,4220.0,,
+2026-12-21,2026-12-20,143,gone,Spar,8006540280195,"Old Spice Whitewater Férfi 3 az 1-ben Sampon és Tusfürdő, 675 ml",3170.37,,,0,,3170.37,,
+2026-12-21,2026-12-20,143,gone,Spar,8410190585980,Lactovit Lactourea regeneráló tusfürdő rendkívül száraz bőrre 600 ml,1915.0,,,0,,1915.0,,
+2026-12-21,2026-12-20,143,gone,Spar,8720181608261,Dove Advanced Care Dragon Fruit & Coconut krémtusfürdő 225 ml,4844.44,,,0,,4844.44,,
+2026-12-21,2026-12-20,143,gone,dm,5901887044000,Ziaja kecsketejes krémtusfürdő 500 ml,2198.0,,,0,,2198.0,,
+2026-12-21,2026-12-20,143,gone,dm,8720181471599,Dove Petal Soft krémtusfürdő 450 ml,3354.0,,,0,,3354.0,,
+2026-12-21,2026-12-20,143,gone,dm,9005800282503,NIVEA Creme Soft krémtusfürdő 500 ml,3018.0,,,0,,3018.0,,
+2026-12-21,2026-12-20,143,new,Lidl,5901887044000,Ziaja kecsketejes krémtusfürdő 500 ml,,2178.0,,,0,,2178.0,
+2026-12-21,2026-12-20,143,new,Lidl,8006540280195,"Old Spice Whitewater Férfi 3 az 1-ben Sampon és Tusfürdő, 675 ml",,2961.48,,,0,,2961.48,
+2026-12-21,2026-12-20,143,new,Lidl,8008970052021,Tesori d'Oriente Persian Dream tusfürdő 250 ml,,4196.0,,,0,,4196.0,
+2026-12-21,2026-12-20,143,new,Lidl,8410190585980,Lactovit Lactourea regeneráló tusfürdő rendkívül száraz bőrre 600 ml,,1631.67,,,0,,1631.67,
+2026-12-21,2026-12-20,143,new,Lidl,8711600359659,"AXE Excite 3 in 1 tusfürdő testre, arcra, hajra 400 ml",,3372.5,,,0,,3372.5,
+2026-12-21,2026-12-20,143,new,Lidl,8718951270022,Palmolive tusfürdő 650ml,,2290.77,,,0,,2290.77,
+2026-12-21,2026-12-20,143,new,Lidl,8720181313448,"Dove Men+Care Hydrating Clean Comfort tusfürdő testre, arcra, hajra 400 ml",,3222.5,,,0,,3222.5,
+2026-12-21,2026-12-20,143,new,Lidl,8720181471599,Dove Petal Soft krémtusfürdő 450 ml,,2864.44,,,0,,2864.44,
+2026-12-21,2026-12-20,143,new,Lidl,8720181962813,Baba tusfürdő 675ml,,2146.67,,,0,,2146.67,
+2026-12-21,2026-12-20,143,new,Lidl,9005800282503,NIVEA Creme Soft krémtusfürdő 500 ml,,2478.0,,,0,,2478.0,
+2026-12-21,2026-12-20,143,new,Lidl,lidl-0154016,"Cien Med Tusfürdő pH 5.5, 500ml",,930.0,,,0,,930.0,
+2026-12-21,2026-12-20,143,new,Lidl,lidl-0203833,Cien Tusfürdő  500 ml,,650.0,,,0,,650.0,
+2026-12-21,2026-12-20,143,new,Lidl,lidl-1008921,"Cien Krémtusfürdő, , 500ml",,758.0,,,0,,758.0,
+2026-12-21,2026-12-20,143,new,Lidl,lidl-5559508,"Cien Tusfürdő férfiaknak , XXL , 1000ml",,649.0,,,0,,649.0,
+2026-12-21,2026-12-20,143,new,Rossmann,8720181608261,Dove Advanced Care Dragon Fruit & Coconut krémtusfürdő 225 ml,,6377.77,,,0,,6377.77,
+2026-12-21,2026-12-20,145,changed,Müller,4053776072609,SENSIDENT MŰFOGSOR TISZT FOGKRÉM 75ML,3666.67,4333.34,18.182,0,0,3666.67,4333.34,18.182
+2026-12-21,2026-12-20,145,changed,Auchan,5054563186881,Sensodyne fluoridos fogkrém 75 ml,17533.0,17533.0,0.0,1,0,21320.0,17533.0,-17.763
+2026-12-21,2026-12-20,145,changed,Auchan,5054563232953,Sensodyne Repair & Protect Extra Fresh fogkrém 75 ml,23973.0,23973.0,0.0,0,1,23973.0,30653.0,27.865
+2026-12-21,2026-12-20,145,changed,Auchan,5054563233844,Sensodyne Repair & Protect Mint fogkrém 75 ml,23973.0,23973.0,0.0,1,0,30653.0,23973.0,-21.792
+2026-12-21,2026-12-20,145,changed,Auchan,8006530254779,Oral-B Complete Extra White Fogkrém Antibakteriális Cinkkel és Hosszan Tartó Frissesség Technológiával 75 ml,11320.0,11320.0,0.0,0,1,11320.0,14653.0,29.443
+2026-12-21,2026-12-20,145,changed,Spar,4016369626016,Lacalut aktiv speciális fogkrém 75 ml,16986.67,16986.67,0.0,0,1,16986.67,19986.67,17.661
+2026-12-21,2026-12-20,145,changed,Spar,4016369626924,LACALUT WHI. FOGKR. 75ML,18120.0,18120.0,0.0,1,0,21320.0,18120.0,-15.009
+2026-12-21,2026-12-20,145,gone,dm,5054563948328,Parodontax Complete Protection Extra Fresh fluoridos fogkrém 75 ml,23587.0,,,0,,23587.0,,
+2026-12-21,2026-12-20,145,new,Lidl,5054563186966,Sensodyne fogkr.75ml többféle,,15853.33,,,0,,15853.33,
+2026-12-21,2026-12-20,145,new,Lidl,5054563948328,Parodontax Complete Protection Extra Fresh fluoridos fogkrém 75 ml,,22653.33,,,0,,22653.33,
+2026-12-21,2026-12-20,145,new,Lidl,5999518572060,"COREGA műfogsorrögzítő krém, , 40 g",,42475.0,,,0,,42475.0,
+2026-12-21,2026-12-20,145,new,Lidl,8006530453455,Blend a med  125ml 2 féle,,7992.0,,,0,,7992.0,
+2026-12-21,2026-12-20,145,new,Lidl,8710604754248,"Signal Family Fogkrém BA,  125ml",,4392.0,,,0,,4392.0,
+2026-12-21,2026-12-20,145,new,Lidl,8718951718432,Colgate Max fogkrém 100ml,,8990.0,,,0,,8990.0,
+2026-12-21,2026-12-20,145,new,Lidl,8718951761759,"Colgate Max White Purple Reveal fogkrém, 125ml",,13592.0,,,0,,13592.0,
+2026-12-21,2026-12-20,145,new,Lidl,lidl-0002630,"Dentalux Fogkrém SK6, 125ml",,1752.0,,,0,,1752.0,
+2026-12-21,2026-12-20,145,new,Lidl,lidl-0167549,"Dentalux Fogkrém trend , 100ml",,3990.0,,,0,,3990.0,
+2026-12-21,2026-12-20,146,changed,Müller,2200300790832,SENSIDENT FOGKRÉM GYERM. BARBIE 75ML,3666.67,5666.67,54.545,0,0,3666.67,5666.67,54.545
+2026-12-21,2026-12-20,146,changed,Müller,4053776019017,SENSIDENT FOGKRÉM EGYSZARVÚ 6ÉV+ 75ML,4133.34,4333.34,4.839,0,0,4133.34,4333.34,4.839
+2026-12-21,2026-12-20,146,gone,Auchan,5995000220846,Ovenall Huncut fluoridmentes rágógumi ízű gyermek fogkrém - 50 ml,5380.0,,,0,,5380.0,,
+2026-12-21,2026-12-20,146,gone,Rossmann,4007965508004,Elmex Kids gyerek fogkrém 0-6 éves gyermekeknek 50 ml,23080.0,,,0,,23080.0,,
+2026-12-21,2026-12-20,146,new,Lidl,4007965508004,Elmex Kids gyerek fogkrém 0-6 éves gyermekeknek 50 ml,,21780.0,,,0,,21780.0,
+2026-12-21,2026-12-20,147,gone,Auchan,8714789139791,Colgate Twister közepes fogkefe 2 db,510.0,,,0,,510.0,,
+2026-12-21,2026-12-20,147,gone,Müller,8718951305212,Colgate Zig Zag Charcoal közepes fogkefe 3 db,341.67,,,0,,341.67,,
+2026-12-21,2026-12-20,147,gone,Rossmann,8718951518759,Colgate Ultra Soft lágy fogkefe 2 db,780.5,,,0,,780.5,,
+2026-12-21,2026-12-20,147,new,Lidl,4016369506271,Lacalut aktiv fogkefe,,1199.0,,,0,,1199.0,
+2026-12-21,2026-12-20,147,new,Lidl,8714789139791,Colgate Twister közepes fogkefe 2 db,,329.5,,,0,,329.5,
+2026-12-21,2026-12-20,147,new,Lidl,8718951305212,Colgate Zig Zag Charcoal közepes fogkefe 3 db,,333.0,,,0,,333.0,
+2026-12-21,2026-12-20,147,new,Lidl,8718951518759,Colgate Ultra Soft lágy fogkefe 2 db,,749.5,,,0,,749.5,
+2026-12-21,2026-12-20,147,new,Lidl,8718951650275,"ELMEX COMPACT SOFT Fogkefe, 1db",,1099.0,,,0,,1099.0,
+2026-12-21,2026-12-20,147,new,Lidl,lidl-0002628,"Dentalux Fogkefe classic SK6, 2db",,87.5,,,0,,87.5,
+2026-12-21,2026-12-20,148,new,Lidl,lidl-0137950,"Dentalux Fogkefe junior/gyerek , 2db",,159.5,,,0,,159.5,
+2026-12-21,2026-12-20,149,gone,Auchan,8008970062327,Tesori d'Oriente Ayurveda hidratáló testápoló 400 ml,8923.0,,,0,,8923.0,,
+2026-12-21,2026-12-20,149,gone,Auchan,9005800406909,NIVEA Aloe & Hydration Testápoló tej 625 ml,6430.0,,,0,,6430.0,,
+2026-12-21,2026-12-20,149,gone,Müller,8411660650771,Lactovit Lactourea regeneráló testápoló rendkívül száraz bőrre 400 ml,3862.5,,,0,,3862.5,,
+2026-12-21,2026-12-20,149,gone,Spar,9005800404158,NIVEA Creme hidratáló krém 150 ml,7933.33,,,0,,7933.33,,
+2026-12-21,2026-12-20,149,new,Lidl,8008970062327,Tesori d'Oriente Ayurveda hidratáló testápoló 400 ml,,7422.5,,,0,,7422.5,
+2026-12-21,2026-12-20,149,new,Lidl,8411660650771,Lactovit Lactourea regeneráló testápoló rendkívül száraz bőrre 400 ml,,3497.5,,,0,,3497.5,
+2026-12-21,2026-12-20,149,new,Lidl,9005800404158,NIVEA Creme hidratáló krém 150 ml,,7860.0,,,0,,7860.0,
+2026-12-21,2026-12-20,149,new,Lidl,9005800406909,NIVEA Aloe & Hydration Testápoló tej 625 ml,,4302.4,,,0,,4302.4,
+2026-12-21,2026-12-20,149,new,Lidl,lidl-0002597,"Cien Bőrápoló krém , 250ml,",,1860.0,,,0,,1860.0,
+2026-12-21,2026-12-20,149,new,Lidl,lidl-0039907,"Cien Testápoló, 500ml",,918.0,,,0,,918.0,
+2026-12-21,2026-12-20,149,new,Lidl,lidl-0098716,"Cien Testápoló SK6, 400ml",,1447.5,,,0,,1447.5,
+2026-12-21,2026-12-20,151,changed,Spar,59092575,Dove Men+Care Clean Comfort izzadásgátló 50 ml,19480.0,19480.0,0.0,1,1,25800.0,29980.0,16.202
+2026-12-21,2026-12-20,151,gone,Rossmann,9005800379265,NIVEA Pearl & Beauty izzadásgátló 50 ml,25140.0,,,0,,25140.0,,
+2026-12-21,2026-12-20,151,new,Lidl,9005800379210,NIVEA MEN Black & White Invisible Fresh izzadásgátló 50 ml,,21300.0,,,0,,21300.0,
+2026-12-21,2026-12-20,151,new,Lidl,9005800379265,NIVEA Pearl & Beauty izzadásgátló 50 ml,,21300.0,,,0,,21300.0,
+2026-12-21,2026-12-20,151,new,Lidl,lidl-0002614,"Cien Deo roll női 7, 50ml",,4580.0,,,0,,4580.0,
+2026-12-21,2026-12-20,151,new,Lidl,lidl-0029463,"Cien Férfi golyós dezodor 6, 50ml",,4580.0,,,0,,4580.0,
+2026-12-21,2026-12-20,151,new,Spar,59083856,Dove Advanced Care Invisible Dry izzadásgátló 50 ml,,15680.0,,,0,,15680.0,
+2026-12-21,2026-12-20,152,changed,Spar,96097335,Rexona Deo. Spr/Stift 150ml,20800.0,21580.0,3.75,0,0,20800.0,21580.0,3.75
+2026-12-21,2026-12-20,152,changed,Spar,8720181594823,Dove Whole Body Raspberry & Rose dezodor stift 75 ml,18262.5,18262.5,0.0,1,1,24250.0,28112.5,15.928
+2026-12-21,2026-12-20,152,new,Lidl,8700216162180,Old spice stift 50ml többféle,,25980.0,,,0,,25980.0,
+2026-12-21,2026-12-20,152,new,Lidl,8700216607360,"Old Spice stift dezodor SK8, 50ml",,25980.0,,,0,,25980.0,
+2026-12-21,2026-12-20,152,new,Lidl,96086230,"Rexona Deo Stick 3-féle,50ml SK8 (229842)",,17580.0,,,0,,17580.0,
+2026-12-21,2026-12-20,153,changed,Spar,8720181292071,DOVE INVIS. CARE IZZA. WATER LILY & ROSE 200 ml,5355.0,5355.0,0.0,1,1,7200.0,8245.0,14.514
+2026-12-21,2026-12-20,153,changed,Spar,8720181443572,Dove Advanced Care Go Fresh Peach & White Blossom Scent izzadásgátló 150 ml,6493.33,6493.33,0.0,1,1,8600.0,9993.33,16.202
+2026-12-21,2026-12-20,153,changed,Spar,8720181595141,Dove Whole Body Lavender & Chamomile dezodor 150 ml,9740.0,9740.0,0.0,1,1,12933.33,14993.33,15.928
+2026-12-21,2026-12-20,153,changed,Spar,8720181596513,Dove Whole Body Raspberry & Rose dezodor krém 75 ml,19480.0,19480.0,0.0,1,1,25866.67,29986.67,15.928
+2026-12-21,2026-12-20,153,gone,Rossmann,8720181334757,Rexona Men Cobalt Dry izzadásgátló 200 ml,6840.0,,,0,,6840.0,,
+2026-12-21,2026-12-20,153,gone,Rossmann,9000101053111,Fa Divine moments deospray 150 ml,5193.33,,,0,,5193.33,,
+2026-12-21,2026-12-20,153,gone,Spar,8720181192166,AXE Epic Fresh dezodor 250 ml,8396.0,,,0,,8396.0,,
+2026-12-21,2026-12-20,153,gone,Spar,8720181450396,Rexona Advanced Protection Bright Bouquet izzadásgátló 150 ml,7600.0,,,0,,7600.0,,
+2026-12-21,2026-12-20,153,gone,dm,8002410040388,Borotalco Original deo spray 150 ml,7994.0,,,0,,7994.0,,
+2026-12-21,2026-12-20,153,gone,dm,9005800301396,Nivea deo spray 200ml női és férfi,6745.0,,,0,,6745.0,,
+2026-12-21,2026-12-20,153,new,Lidl,4084500479821,"Old Spice spray dezodor,SK7, 150ml(Captain, Whitewater, Bearglove)",,8660.0,,,0,,8660.0,
+2026-12-21,2026-12-20,153,new,Lidl,8002410040388,Borotalco Original deo spray 150 ml,,7993.33,,,0,,7993.33,
+2026-12-21,2026-12-20,153,new,Lidl,8720181192166,AXE Epic Fresh dezodor 250 ml,,7156.0,,,0,,7156.0,
+2026-12-21,2026-12-20,153,new,Lidl,8720181334757,Rexona Men Cobalt Dry izzadásgátló 200 ml,,5245.0,,,0,,5245.0,
+2026-12-21,2026-12-20,153,new,Lidl,9005800301396,Nivea deo spray 200ml női és férfi,,6445.0,,,0,,6445.0,
+2026-12-21,2026-12-20,153,new,Lidl,lidl-0062781,"Cien Deospray noi 1, 200ml,",,2145.0,,,0,,2145.0,
+2026-12-21,2026-12-20,153,new,Lidl,lidl-0062785,"Cien Deospray férfi 5, 200ml,",,2145.0,,,0,,2145.0,
+2026-12-21,2026-12-20,153,new,Penny,9000101053111,Fa Divine moments deospray 150 ml,,5193.33,,,0,,5193.33,
+2026-12-21,2026-12-20,153,new,Tesco,8720181450396,Rexona Advanced Protection Bright Bouquet izzadásgátló 150 ml,,9460.0,,,0,,9460.0,
+2026-12-21,2026-12-20,154,changed,Spar,7702018489787,Gillette eldobható borotva 3+1,360.0,422.25,17.292,0,0,360.0,422.25,17.292
+2026-12-21,2026-12-20,154,gone,Auchan,3245678130421,Cosmia eldobható női borotva érzékeny fejjel 3 pengés 4 db,90.0,,,0,,90.0,,
+2026-12-21,2026-12-20,154,gone,Rossmann,7702018615063,VENUS3 ELDOBHATÓ DRAGONFRUIT 6,314.83,,,0,,314.83,,
+2026-12-21,2026-12-20,154,new,Lidl,7702018615063,VENUS3 ELDOBHATÓ DRAGONFRUIT 6,,248.17,,,0,,248.17,
+2026-12-21,2026-12-20,155,gone,Spar,9100000067858,Beauty Kiss Men 5 pengés borotva tartalék pengék 4 db,399.75,,,0,,399.75,,
+2026-12-21,2026-12-20,155,new,Lidl,8700216090254,Venus Smooth Start női borotva Mix SK4  3+1db / 4db (BA: 228355),,1122.25,,,0,,1122.25,
+2026-12-21,2026-12-20,155,new,Lidl,8700216090285,Gillette Mach3 Sport férfi borotva Mix  3+1db/4db,,1124.75,,,0,,1124.75,
+2026-12-21,2026-12-20,155,new,Lidl,lidl-0193291,"Cien Női 5 pengés borotva pótfej, 4 db",,358.75,,,0,,358.75,
+2026-12-21,2026-12-20,155,new,Spar,9100000056944,Beauty Kiss Men 5 pengés borotva tartalék pengék 4 db,,399.75,,,0,,399.75,
+2026-12-21,2026-12-20,156,gone,Spar,8700216497039,"Gillette Classic Sensitive Borotvahab, Érzékeny Bőrre, 400 ml",3372.5,,,0,,3372.5,,
+2026-12-21,2026-12-20,156,new,Lidl,8700216497039,"Gillette Classic Sensitive Borotvahab, Érzékeny Bőrre, 400 ml",,2862.5,,,0,,2862.5,
+2026-12-21,2026-12-20,156,new,Lidl,lidl-0027073,"Cien Men Borotvahab, férfi SK7 , 300ml",,1216.67,,,0,,1216.67,
+2026-12-21,2026-12-20,156,new,Spar,8001090870926,Gillette Series Sensitive borotvahab - 200 ml,,2185.0,,,0,,2185.0,
+2026-12-21,2026-12-20,157,gone,Spar,7702018982011,"Gillette Series Nyugtató Hatású Borotvazselé Aloe Verával, 240ml",6245.83,,,0,,6245.83,,
+2026-12-21,2026-12-20,157,new,Lidl,7702018982011,"Gillette Series Nyugtató Hatású Borotvazselé Aloe Verával, 240ml",,5204.17,,,0,,5204.17,
+2026-12-21,2026-12-20,157,new,Lidl,lidl-0116573,"Cien Borotvazselé női, 200ml",,2495.0,,,0,,2495.0,
+2026-12-21,2026-12-20,158,new,Lidl,lidl-0002706,"Siempre Egészégügyi betét Aloe Vera SK6, 14/20db",,11.95,,,0,,11.95,
+2026-12-21,2026-12-20,158,new,Lidl,lidl-0029423,"Siempre szárnyas betét Aloe Verával 7, 24/30 db",,15.63,,,0,,15.63,
+2026-12-21,2026-12-20,158,new,Lidl,lidl-0202000,"Siempre szárnyas betét Aloe Verával (hosszú/éjszakai)  8, 15/18 db",,26.06,,,0,,26.06,
+2026-12-21,2026-12-20,159,new,Lidl,lidl-0029444,"Siempre Tisztasági betét, aloe vera SK8, 26/32/45 db",,11.76,,,0,,11.76,
+2026-12-21,2026-12-20,159,new,Lidl,lidl-5555975,"Siempre Tisztasági betét FSC , 50db",,11.78,,,0,,11.78,
+2026-12-21,2026-12-20,160,gone,Müller,3574661900353,O.B Tampon 32db,60.16,,,0,,60.16,,
+2026-12-21,2026-12-20,160,new,Lidl,3574661900353,O.B Tampon 32db,,59.03,,,0,,59.03,
+2026-12-21,2026-12-20,160,new,Lidl,lidl-0038769,"Siempre Tampon SK8, 56-80 db",,11.56,,,0,,11.56,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-0167181,"Lupilu Nature Pelenka 3-as méret Midi, 36db",,77.75,,,0,,77.75,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-0208361,"Lupilu Pelenka 4 maxi, 9-14 kg, 84db",,46.96,,,0,,46.96,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-0208362,"Lupilu Pelenka 5 junior, 11-16 kg, 72db",,54.79,,,0,,54.79,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-0208363,"Lupilu Pelenka 6 XL, 13-18 kg, 64db",,61.64,,,0,,61.64,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-1002600,"Lupilu Premium Pelenka 1-es méret, 26db",,38.42,,,0,,38.42,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-1002631,"Lupilu Premium Pelenka 2 -es méret, 44db",,39.52,,,0,,39.52,
+2026-12-21,2026-12-20,161,new,Lidl,lidl-1002657,"Lupilu Soft & Dry Pelenka Gr. 3 Stop Pocket, 92 db",,42.88,,,0,,42.88,
+2026-12-21,2026-12-20,162,changed,Spar,8006540069233,"Pampers Active Baby Bugyipelenka, Méret 3, 62 Bugyipelenka, 6kg-11kg",112.89,95.81,-15.13,0,0,112.89,95.81,-15.13
+2026-12-21,2026-12-20,162,new,Lidl,lidl-1002654,"Lupilu Soft & Dry Baby bugyipelenka 7-es méretű Stop Pocket, 36db",,71.25,,,0,,71.25,
+2026-12-21,2026-12-20,162,new,Lidl,lidl-1002655,"Lupilu Soft & Dry Baby bugyipelenka 5-ös méret, 40db",,64.13,,,0,,64.13,
+2026-12-21,2026-12-20,162,new,Lidl,lidl-1002656,"Lupilu Soft & Dry Baby bugyipelenka 6-os méret Stop Pocket, 36db",,71.25,,,0,,71.25,
