@@ -1,0 +1,485 @@
+date,prev_date,category_id,status,chain,ean,name,prev_price,price,change_pct,prev_discounted,discounted,prev_normal,normal,normal_change_pct
+2026-12-26,2026-12-25,14,changed,Tesco,5998244711095,SZERENCSI MÉLYA. 10DB TOJÁS 530G M,83.9,83.9,0.0,1,1,91.9,92.9,1.088
+2026-12-26,2026-12-25,14,changed,Tesco,5998244711125,SZERENCSI EXTRA SÁRGA 10DB TOJÁS 530G M MÉRET,78.9,78.9,0.0,1,1,84.9,87.9,3.534
+2026-12-26,2026-12-25,50,changed,Auchan,5999086458186,Auchan Kedvenc spagetti száraztészta 4 tojásos 500 g,978.0,978.0,0.0,0,1,978.0,1098.0,12.27
+2026-12-26,2026-12-25,62,changed,Tesco,0000090087011,Rauch Happy Day 100% almalé 1 l,629.0,629.0,0.0,1,1,1069.0,1029.0,-3.742
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505321127,Gárdonyi Teaház gyümölcstea erdei gyümölcs ízesítéssel és bodzával - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505321134,Gárdonyi Teaház gyümölcstea vadcseresznye ízesítéssel és csipkebogyóval - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505321400,Gárdonyi Teaház gyümölcstea válogatás - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505321554,Gárdonyi Teaház gyümölcstea eper és narancs ízesítéssel és citromfűvel - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505321608,Gárdonyi Teaház gyümölcstea válogatás II. - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5997505330051,Gárdony Teaház gyümölcstea bodzás limonádé ízesítéssel - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999082130178,Gárdonyi Teaház gyümölcstea málnás és szamócás ízesítéssel - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999082130185,Gárdonyi Teaház gyümölcstea őszibarack és mangós ízesítéssel és csipkebogyóval - 40 g,19225.0,26225.0,36.411,1,0,26225.0,26225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5998794304945,Naturland natúr zöld tea 20 filter 30 g,19300.0,24300.0,25.907,1,0,24300.0,24300.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999561010724,Naturland Premium tőzegáfonya-gyömbér-narancshéj teakeverék - 40 g,21725.0,27225.0,25.316,1,0,27225.0,27225.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5998794308110,Naturland gyümölcstea tőzegáfonya echinacea - 20 filter - 40 g,17975.0,22475.0,25.035,1,0,22475.0,22475.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5998794308332,"Naturland gyümölcstea gránátalma csipkebogyó, 20 filter - 40 g",18975.0,23725.0,25.033,1,0,23725.0,23725.0,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999561010731,Naturland Premium hársfa-gránátalma-csipkebogyó teakeverék - 24 g,34958.33,43708.33,25.03,1,0,43708.33,43708.33,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999561010748,Naturland Premium csalánlevél-tőzegáfonya teakeverék - 24 g,34958.33,43708.33,25.03,1,0,43708.33,43708.33,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999561010878,"Naturland prémium zöld tea levendulavirág - 20x1,5 g",27966.66,34966.66,25.03,1,0,34966.66,34966.66,0.0
+2026-12-26,2026-12-25,102,changed,Rossmann,5999561010519,Naturland homoktövis - méz - narancs ízesítésu tea - 40 g,21975.0,27475.0,25.028,1,0,27475.0,27475.0,0.0
+2026-12-26,2026-12-25,104,changed,Tesco,5997381357678,Dr. Oetker Holland Kakaópor sütéshez 70 g,11557.1,11557.1,0.0,0,1,11557.1,12271.4,6.181
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300266483,HiPP bio sárgarépa főzelék 4 hónapos kortól 125 g,3792.0,4632.0,22.152,1,0,4632.0,4632.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300390997,HIPP BIO FŐZELÉK BABÁKNAK BROK. 125 g QQ,3792.0,4632.0,22.152,1,0,4632.0,4632.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300025318,HiPP bio rizses zöldségkrém csirkehússal bébiétel 5 hónapos kortól 190 g,3357.89,4100.0,22.1,1,0,4100.0,4100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300266230,"Hipp bébiétel burgonyával, kukoricakrémmel és pulykahússal 5 hónapos kortól - 190 g",3357.89,4100.0,22.1,1,0,4100.0,4100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943025515,HiPP bio sárgarépa-rizs borjúhússal bébiétel 5 hónapos kortól 190 g,3357.89,4100.0,22.1,1,0,4100.0,4100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943618328,HiPP bio sütőtök almával és pulykahússal bébiétel 5 hónapos kortól 190 g,3357.89,4100.0,22.1,1,0,4100.0,4100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,9062300128595,HiPP sárgarépa burgonyával és vadlazaccal bébiétel 5 hónapos kortól 190 g,3357.89,4100.0,22.1,1,0,4100.0,4100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300270572,HiPP BIO zöldséges tészta sonkával bébiétel 8 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300275652,HiPP tészta tengeri hallal és brokkolival bébiétel 10 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300278431,HiPP bio céklafőzelék almával és marhahússal bébiétel 8 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943033312,HiPP bio zöldségkrém rizzsel és borjúhússal bébiétel 8 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943680318,HiPP bio zöldséges tészta csirkehússal bébiétel 12 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,9062300137115,HiPP bio spagetti paradicsommal és mozzarellával bébiétel 8 hónapos kortól 220 g,3236.36,3950.0,22.051,1,0,3950.0,3950.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300278011,"Bio bébimenü tészta paradicsommal és cukkinivel 6 hónapos kortól, 190 g",3273.68,3994.73,22.026,1,0,3994.73,3994.73,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300375215,HIPP BIO TÉSZTA ABC BOLOGNAI SZÓSSZAL 250g QQ,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300375246,HiPP burgonya sárgarépával és vadlazaccal menü gyermekeknek 1 éves kortól 250 g,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300375253,HiPP bio zöldséges húsragu burgonyakockával és zöldborsóval 1 éves kortól 250 g,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300375307,HIPP RIZS ZÖLDS. ÉS CSIRKEHÚSSAL 12 HÓ+ 250 g QQ,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300426962,Hipp tészta marhahússal és paprikás zöldségekkel 1 éves kortól - 250 g,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,4062300465329,HiPP bio zöldséges lasagne 1 éves kortól 250 g,4588.0,5596.0,21.97,1,0,5596.0,5596.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943133814,KK.ŐSZIBAR.DESSZ ERT 4HÓ 190GR QQ,2542.1,2994.73,17.805,1,0,2994.73,2994.73,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943160216,KK SZILVA DESSZ 190G 4HÓ QQ,2542.1,2994.73,17.805,1,0,2994.73,2994.73,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943168922,KECSKEM ALMA BAN BA.PÜ 190G 4H QQ,2542.1,2994.73,17.805,1,0,2994.73,2994.73,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943167024,KK SÁRGABARACK KEKSZ 190G6HÓ QQ,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943202121,KK GYÜMÖLCSÖK MŰZLI 190G 6H QQ,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943999663,Kecskeméti bébiétel alma - eper joghurt ízesítéssel 7 hónapos kortól - 190 g,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943999816,KK ŐSZIBAR.MARAC JOGH. 190G 7H QQ,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,5995943999847,KKALM BAN TÚRÓ 190g 7H QQ,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,9007253102650,KK BANÁN ALMA 190G 4HÓ QQ,2631.57,3100.0,17.8,1,0,3100.0,3100.0,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201141,LoveMade Bio Bolognai teszta kakukkfűvel 6 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201158,LoveMade Bio Currys csirke rizzsel 6 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201165,LoveMade Bio zöldséges tészta cukkinivel 8 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201172,LoveMade Bio burgur rizottó sütőtökkel 8 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201189,LOVE MADE O. BIO TEX-MEX BUR. KU. KÖM. 8 HÓ+ 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201196,LoveMade Bio Lasagne oregánóval 8 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,changed,Rossmann,3444570201202,LoveMade Bio marharagu kakukkfűvel 8 hónapos kortól - 185 g,5967.56,7021.62,17.663,1,0,7021.62,7021.62,0.0
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300129443,HiPP sütőtök burgonyával főzelék a babának 4 hónapos kortól 190 g,3273.68,,,1,,3994.73,,
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300266247,HiPP bio bolognai spagetti bébiétel 5 hónapos kortól 190 g,3357.89,,,1,,4100.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300278288,HiPP bio burgonya csirkehússal paradicsommártásban bébiétel 8 hónapos kortól 220 g,3236.36,,,1,,3950.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300316072,HiPP bio sárgarépa rizzsel és pulykahússal bébiétel 8 hónapos kortól 220 g,3236.36,,,1,,3950.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300375178,Hipp bio bolognai spagetti mediterrán fűszerekkel 1 éves kortól 250 g,4588.0,,,1,,5596.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,4062300381971,HIPP BIO SÜTŐTÖK FŐZELÉK BABÁKNAK 125 g QQ,3792.0,,,1,,4632.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,5995943681315,HiPP bio zöldségtál rizzsel és pulykahússal bébiétel 12 hónapos kortól 220 g,3236.36,,,1,,3950.0,,
+2026-12-26,2026-12-25,123,gone,Rossmann,5995943683319,HiPP bio paradicsomos tészta borjúhússal bébiétel 12 hónapos kortól 220 g,3236.36,,,1,,3950.0,,
+2026-12-26,2026-12-25,123,new,Auchan,4062300266247,HiPP bio bolognai spagetti bébiétel 5 hónapos kortól 190 g,,3600.0,,,0,,3600.0,
+2026-12-26,2026-12-25,123,new,Lidl,5995943681315,HiPP bio zöldségtál rizzsel és pulykahússal bébiétel 12 hónapos kortól 220 g,,3431.82,,,0,,3431.82,
+2026-12-26,2026-12-25,123,new,Tesco,4062300316072,HiPP bio sárgarépa rizzsel és pulykahússal bébiétel 8 hónapos kortól 220 g,,3472.73,,,0,,3472.73,
+2026-12-26,2026-12-25,123,new,Tesco,4062300375178,Hipp bio bolognai spagetti mediterrán fűszerekkel 1 éves kortól 250 g,,4888.0,,,0,,4888.0,
+2026-12-26,2026-12-25,123,new,Tesco,4062300381971,HIPP BIO SÜTŐTÖK FŐZELÉK BABÁKNAK 125 g QQ,,3968.0,,,0,,3968.0,
+2026-12-26,2026-12-25,123,new,Tesco,5995943683319,HiPP bio paradicsomos tészta borjúhússal bébiétel 12 hónapos kortól 220 g,,3472.73,,,0,,3472.73,
+2026-12-26,2026-12-25,123,new,dm,4062300129443,HiPP sütőtök burgonyával főzelék a babának 4 hónapos kortól 190 g,,3679.0,,,0,,3679.0,
+2026-12-26,2026-12-25,123,new,dm,4062300278288,HiPP bio burgonya csirkehússal paradicsommártásban bébiétel 8 hónapos kortól 220 g,,3450.0,,,0,,3450.0,
+2026-12-26,2026-12-25,125,changed,Rossmann,8445291964488,"Nestlé Beba Optipro 3 Junior Triopack tejalapú anyatej-kiegészítő tápszer 12 hónapos kortól 1,5 kg",6666.0,7332.66,10.001,1,0,7332.66,7332.66,0.0
+2026-12-26,2026-12-25,125,changed,Rossmann,8445291964495,"Nestlé Beba Optipro 4 Junior Triopack tej alapú italpor 2 éves kortól 1,5 kg",6666.0,7332.66,10.001,1,0,7332.66,7332.66,0.0
+2026-12-26,2026-12-25,129,changed,Rossmann,5902841450035,Quickpack viGO! alumínium fólia 20 m,32.1,39.8,23.988,1,0,39.8,39.8,0.0
+2026-12-26,2026-12-25,130,changed,Rossmann,9000101802641,"Persil Color mosópor 30 mosás 1,65 kg",1811.51,2704.24,49.281,1,0,2704.24,2704.24,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101561845,"Persil mosógél 88 mosás 3,96 l",1565.15,2759.09,76.283,1,0,2759.09,2759.09,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101566291,"Persil Expert Sensitive mosógél 30 mosás 1,35 l",2214.07,3305.18,49.281,1,0,3305.18,3305.18,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101598933,"Persil mosógél 33 mosás 1,485 l",2012.79,3004.71,49.281,1,0,3004.71,3004.71,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101599039,"Persil Color mosógél 33 mosás 1,485 l",2012.79,3004.71,49.281,1,0,3004.71,3004.71,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101562750,"Mosógél Max Power Amazónia Frissessége 88 mosás, 3,96 l",1211.61,1802.27,48.75,1,0,1802.27,1802.27,0.0
+2026-12-26,2026-12-25,131,changed,Rossmann,9000101563832,"Mosógél színes ruhákhoz Mega 88 mosás, 3,96 l",1211.61,1802.27,48.75,1,0,1802.27,1802.27,0.0
+2026-12-26,2026-12-25,131,changed,Tesco,9000101599176,"Persil Color mosógél 55 mosás 2,475 l",1534.95,1534.95,0.0,1,1,3349.49,3147.47,-6.031
+2026-12-26,2026-12-25,131,gone,Rossmann,9000101566086,"Persil Color mosógél 88 mosás 3,96 l",1565.15,,,1,,2759.09,,
+2026-12-26,2026-12-25,131,gone,Rossmann,9000101806458,"Persil Expert Sensitive folyékony mosószer 80 mosás 3,60 l",1721.66,,,1,,3035.0,,
+2026-12-26,2026-12-25,131,new,Tesco,9000101566086,"Persil Color mosógél 88 mosás 3,96 l",,2522.73,,,0,,2522.73,
+2026-12-26,2026-12-25,131,new,Tesco,9000101806458,"Persil Expert Sensitive folyékony mosószer 80 mosás 3,60 l",,2775.0,,,0,,2775.0,
+2026-12-26,2026-12-25,132,changed,Rossmann,9000101830880,Persil Discs Color mosókapszula 60 mosás,103.3,182.1,76.283,1,0,182.1,182.1,0.0
+2026-12-26,2026-12-25,132,changed,Rossmann,9000101830910,Persil Discs mosókapszula 60 mosás,103.3,182.1,76.283,1,0,182.1,182.1,0.0
+2026-12-26,2026-12-25,132,changed,Rossmann,9000101829099,Persil Discs Color mosószer koncentrátum gépi mosáshoz színes ruhadarabokhoz 22 mosás 363 g,135.86,202.81,49.279,1,0,202.81,202.81,0.0
+2026-12-26,2026-12-25,132,changed,Rossmann,9000101829303,"Persil Discs Universal mosószer gépi mosáshoz fehér, világos ruhadarabokhoz 22 mosás 363 g",135.86,202.81,49.279,1,0,202.81,202.81,0.0
+2026-12-26,2026-12-25,132,changed,Rossmann,9000101802191,Tomi Orchidea mosókapszula 60 mosás,79.96,118.95,48.762,1,0,118.95,118.95,0.0
+2026-12-26,2026-12-25,132,changed,Tesco,9000101830736,Persil Discs Expert Stain Removal mosókapszula 29 mosás,131.0,131.0,0.0,1,1,285.86,289.31,1.206
+2026-12-26,2026-12-25,132,changed,Tesco,9000101845532,Persil Discs Universal Deep Clean mosókapszula 34 mosás,111.73,111.73,0.0,1,1,229.12,246.76,7.702
+2026-12-26,2026-12-25,132,changed,Tesco,9000101845815,Persil Discs Color Deep Clean mosókapszula 34 mosás,111.73,111.73,0.0,1,1,229.12,246.76,7.702
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101584080,SILAN AROMATHER. ÖBLÍTŐ FASC. FR. 50 MOSÁS 1100 ml,1090.0,1510.0,38.532,1,0,1510.0,1510.0,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101584608,SILAN AROMATHER. ÖBL. MAGIC MAGN. 50 MOSÁS 1100 ml,1090.0,1510.0,38.532,1,0,1510.0,1510.0,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101800852,Silan Relaxing Maldives öblítő 50 mosás 1100 ml,1090.0,1510.0,38.532,1,0,1510.0,1510.0,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101801064,"Silan öblítő 1,408l",851.56,1179.68,38.532,1,0,1179.68,1179.68,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101834468,Silan Fresh Control Fresh Ocean öblítő 50 mosás 1100 ml,1090.0,1510.0,38.532,1,0,1510.0,1510.0,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,9000101858235,Silan Aromatherapy Cape Town öblítő 50 mosás 1100 ml,1090.0,1510.0,38.532,1,0,1510.0,1510.0,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,8700216723206,"Lenor Fresh Air Öblítő 86 Mosáshoz, Fresh Wind",2225.91,2618.77,17.649,1,0,2618.77,2618.77,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,8700216809795,"Lenor Fresh Air Öblítő 86 Mosáshoz, Pink Blossom",2225.91,2618.77,17.649,1,0,2618.77,2618.77,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128035294,Violeta Ultra Intense Gold öblítőszer 62 mosás 1550 ml,773.54,832.25,7.59,1,0,832.25,832.25,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128035324,Violeta Ultra Intense Lux öblítőszer 62 mosás 1550 ml,773.54,832.25,7.59,1,0,832.25,832.25,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128039810,"VIOLETA öblítő koncentrátum mikrokapszulákkal mystic 62 mosás 1,55 l",773.54,832.25,7.59,1,0,832.25,832.25,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128034563,Violeta Lagoon öblítő koncentrátum mikrokapszulákkal - 1610 ml,744.72,801.24,7.589,1,0,801.24,801.24,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128034655,Violeta Paradise öblítő koncentrátum mikrokapszulákkal 68 mosás - 1710 ml,701.17,754.38,7.589,1,0,754.38,754.38,0.0
+2026-12-26,2026-12-25,133,changed,Rossmann,3870128034686,VIOLETA ÖBLÍTŐ SENSITIVE SOFT. 68 MOSÁS 1710 ml,701.17,754.38,7.589,1,0,754.38,754.38,0.0
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101581256,Silan Fresh Sky öblítő 130 mosás 2860 ml,803.14,,,1,,1462.93,,
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101581508,Silan Magic Magnolia öblítő 126 mosás 2772 ml,828.64,,,1,,1509.38,,
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101590128,Silan Sensitive öblítő 130 mosás 2860 ml,803.14,,,1,,1462.93,,
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101800883,Silan Fascinating Jungle öblítő 50 mosás 1100 ml,1090.0,,,1,,1510.0,,
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101801125,"Silan öblítő 1,408l",851.56,,,1,,1179.68,,
+2026-12-26,2026-12-25,133,gone,Rossmann,9000101858358,Silan Aromatherapy Marrakesh öblítő 126 mosás  2772 ml,828.64,,,1,,1509.38,,
+2026-12-26,2026-12-25,133,new,Lidl,9000101800883,Silan Fascinating Jungle öblítő 50 mosás 1100 ml,,1308.18,,,0,,1308.18,
+2026-12-26,2026-12-25,133,new,Tesco,9000101581256,Silan Fresh Sky öblítő 130 mosás 2860 ml,,1153.5,,,0,,1153.5,
+2026-12-26,2026-12-25,133,new,Tesco,9000101581508,Silan Magic Magnolia öblítő 126 mosás 2772 ml,,1190.12,,,0,,1190.12,
+2026-12-26,2026-12-25,133,new,Tesco,9000101590128,Silan Sensitive öblítő 130 mosás 2860 ml,,1153.5,,,0,,1153.5,
+2026-12-26,2026-12-25,133,new,Tesco,9000101801125,"Silan öblítő 1,408l",,1022.02,,,0,,1022.02,
+2026-12-26,2026-12-25,133,new,Tesco,9000101858358,Silan Aromatherapy Marrakesh öblítő 126 mosás  2772 ml,,1190.12,,,0,,1190.12,
+2026-12-26,2026-12-25,134,changed,Rossmann,9000101386356,PUR mosogatószer 750ml,964.0,1242.66,28.907,1,0,1242.66,1242.66,0.0
+2026-12-26,2026-12-25,134,changed,Rossmann,9000101386745,PUR mosogatószer 750ml,964.0,1242.66,28.907,1,0,1242.66,1242.66,0.0
+2026-12-26,2026-12-25,134,changed,Rossmann,9000101386837,Pur Hands 750ml,964.0,1242.66,28.907,1,0,1242.66,1242.66,0.0
+2026-12-26,2026-12-25,134,changed,Rossmann,9000101386295,Pur Lemon kézi mosogatószer 1200 ml,901.66,1160.0,28.652,1,0,1160.0,1160.0,0.0
+2026-12-26,2026-12-25,134,changed,Rossmann,9000101386448,Pur Raspberry & Red Currant kézi mosogatószer 1200 ml,901.66,1160.0,28.652,1,0,1160.0,1160.0,0.0
+2026-12-26,2026-12-25,134,changed,Rossmann,8006530087247,JAR POWER SPRAY LEMON 800 ml,2498.75,2998.75,20.01,1,0,2998.75,2998.75,0.0
+2026-12-26,2026-12-25,134,gone,Rossmann,9000101386080,Pur Balsam Aloe Vera mosogatószer 1200 ml,901.66,,,1,,1160.0,,
+2026-12-26,2026-12-25,134,new,Lidl,9000101386080,Pur Balsam Aloe Vera mosogatószer 1200 ml,,1082.5,,,0,,1082.5,
+2026-12-26,2026-12-25,135,changed,Rossmann,9000101852011,Somat All in One Extra Lemon & Lime mosogatógép tabletta 75 db,58.62,87.7,49.608,1,0,87.7,87.7,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,9000101807998,Somat Excellence 4in1 mosogatógép kapszula 50 db,87.94,131.56,49.602,1,0,131.56,131.56,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,9000101809053,Somat 5in1 mosogatógép kapszula 42 db,104.69,156.61,49.594,1,0,156.61,156.61,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5908252004904,"Finish Powerball Quantum All in 1 Regular mosogatógép kapszula 72 db  748,8 g",57.34,81.93,42.885,1,0,81.93,81.93,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5908252001217,Finish Powerball Ultimate All in 1 Fresh mosogatógép kapszula 60 db 774 g,68.81,98.31,42.872,1,0,98.31,98.31,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5999109582478,Finish Ultimate Plus 45 db,81.64,116.64,42.871,1,0,116.64,116.64,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5908252004829,Finish Powerball Ultimate All in 1 Regular mosogatógép kapszula 50 db 645 g,73.48,104.98,42.869,1,0,104.98,104.98,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5999109582454,"Finish Powerball Ultimate Plus All in 1 Fresh mosogatógép kapszula 54 db 658,8 g",75.16,107.38,42.869,1,0,107.38,107.38,0.0
+2026-12-26,2026-12-25,135,changed,Rossmann,5997321733562,Finish All In 1 tabletta - 80 db,46.36,66.23,42.86,1,0,66.23,66.23,0.0
+2026-12-26,2026-12-25,135,gone,Rossmann,9000101832136,Somat Excellence Lemon Fresh gépi mosogatószer kapszula 60 db 1086 g,73.28,,,1,,109.63,,
+2026-12-26,2026-12-25,135,new,dm,9000101832136,Somat Excellence Lemon Fresh gépi mosogatószer kapszula 60 db 1086 g,,81.0,,,0,,81.0,
+2026-12-26,2026-12-25,138,changed,Rossmann,8720181032905,Baba kamilla folyékony krémszappan 250 ml,2056.0,2744.0,33.463,1,0,2744.0,2744.0,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,8720181109201,"Baba folyékony krémszappan, antibakteriális összetevővel, lime és koriander 250 ml",2056.0,2744.0,33.463,1,0,2744.0,2744.0,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,8720181740367,Baba folyékony szappan Antibakteriális Eukaliptusz 250 ml,2056.0,2744.0,33.463,1,0,2744.0,2744.0,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,8711700677219,Baba tej és gyümölcs illatú folyékony krémszappan utántöltő 500 ml,1380.0,1840.0,33.333,1,0,1840.0,1840.0,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,8720181109218,"Baba folyékony krémszappan utántöltő, antibakteriális összetevővel, lime és koriander 500 ml",1380.0,1840.0,33.333,1,0,1840.0,1840.0,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,5900095039464,Cleanic Cream & Fresh Cotton folyékony szappan utántöltő - 900 ml,698.88,776.66,11.129,1,0,776.66,776.66,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,5900095039501,Cleanic Cream & Fresh Linen folyékony szappan utántöltő - 900 ml,698.88,776.66,11.129,1,0,776.66,776.66,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,4743318105031,Organic Shop Mediterrán szellő illatos folyékony szappan narancsvirággal és C-vitaminnal - 400 ml,2577.5,2802.5,8.729,1,0,2802.5,2802.5,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,4743318105048,Organic Shop Citromos macaron tápláló folyékony szappan édes citrusfélékkel és növényi olajokkal - 400 ml,2577.5,2802.5,8.729,1,0,2802.5,2802.5,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,4743318105055,Organic Shop Levendula harmónia gyendég folyékony szappan levendulaolajjal és bio kamillával - 400ml,2577.5,2802.5,8.729,1,0,2802.5,2802.5,0.0
+2026-12-26,2026-12-25,138,changed,Rossmann,4744183011656,Organic Shop Tápláló folyékony szappan rózsával és őszibarackkal - 500ml,2062.0,2242.0,8.729,1,0,2242.0,2242.0,0.0
+2026-12-26,2026-12-25,138,gone,Rossmann,8720181032912,Baba kamilla folyékony krémszappan utántöltő 500 ml,1380.0,,,1,,1840.0,,
+2026-12-26,2026-12-25,138,gone,Rossmann,8720181740343,Baba folyékony szappan utántöltő Antibakteriális 500 ml,1380.0,,,1,,1840.0,,
+2026-12-26,2026-12-25,138,gone,Rossmann,8720181741067,Baba folyékony szappan utántöltő Antibakteriális Eukaliptusz 750 ml,1108.0,,,1,,1478.66,,
+2026-12-26,2026-12-25,138,new,Lidl,8720181740343,Baba folyékony szappan utántöltő Antibakteriális 500 ml,,1638.0,,,0,,1638.0,
+2026-12-26,2026-12-25,138,new,dm,8720181032912,Baba kamilla folyékony krémszappan utántöltő 500 ml,,1778.0,,,0,,1778.0,
+2026-12-26,2026-12-25,138,new,dm,8720181741067,Baba folyékony szappan utántöltő Antibakteriális Eukaliptusz 750 ml,,1434.0,,,0,,1434.0,
+2026-12-26,2026-12-25,139,changed,Rossmann,5600310315976,Essencias de Portugal szappan gyöngyvirág illattal - 200 g,7930.0,8810.0,11.097,1,0,8810.0,8810.0,0.0
+2026-12-26,2026-12-25,139,changed,Rossmann,5600310319561,Essencias de Portugal szappan barack és kardamom illattal - 200 g,7930.0,8810.0,11.097,1,0,8810.0,8810.0,0.0
+2026-12-26,2026-12-25,139,changed,Rossmann,5600310319585,Essencias de Portugal szappan frézia és körte illattal - 200 g,7930.0,8810.0,11.097,1,0,8810.0,8810.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8710522323007,TRESemmé Keratin Smooth sampon keratinnal 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8710522323120,TRESemmé Biotin Repair sampon károsodott hajra 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8710847974427,TRESemmé Hydrate & Purify sampon zsíros hajra 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446818,TRESemmé Flawless Waves sampon hullámos és göndör hajra 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446849,TRESemmé Color Revitalize sampon festett hajra 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446863,TRESemmé 24H Volume sampon vékony szálú hajra 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181538988,TRESemmé Lamellar Shine sampon 400 ml,2797.5,3745.0,33.87,1,0,3745.0,3745.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446023,TRESemmé Keratin Smooth sampon gubancolódásra hajlamos hajra 685 ml,1983.94,2655.47,33.848,1,0,2655.47,2655.47,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446054,TRESemmé Biotin Repair sampon száraz és károsodott hajra 685 ml,1983.94,2655.47,33.848,1,0,2655.47,2655.47,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8720181446092,TRESemmé Hydrate & Purify sampon zsírosodó hajra 685 ml,1983.94,2655.47,33.848,1,0,2655.47,2655.47,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101749298,Schwarzkopf Gliss Full Hair Wonder sampon koffeinnel + peptidekkel 400 ml,2972.5,3975.0,33.726,1,0,3975.0,3975.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100549493,Gliss Total Repair sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100549592,Gliss Liquid Silk sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100549691,Gliss Color Perfector sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100549837,Gliss tápláló olaj sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100663410,Gliss Ultimate Repair sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101201147,Gliss Supreme Length sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101287431,Gliss Split Ends Miracle sampon 400 ml,2972.5,3972.5,33.642,1,0,3972.5,3972.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5900249012350,The Silky Way Repair sampon 275 ml,9669.09,12901.81,33.434,1,0,12901.81,12901.81,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,4015000195317,Gliss Total Repair sampon 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,4015000195324,Gliss Color Perfector sampon 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000100398435,Gliss Tápláló olaj hajregeneráló sampon 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101201222,Gliss Supreme Length sampon 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101287332,Gliss Split Ends Miracle sampon 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101749175,Schwarzkopf Gliss Full Hair Wonder sampon koffeinnel + peptidekkel 250 ml,3112.0,4152.0,33.419,1,0,4152.0,4152.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5900249013524,The Silky Way hajnövesztő sampon 275 ml,10570.9,14098.18,33.368,1,0,14098.18,14098.18,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5997591702237,BioContour Fibreplex kötéserősítő-hajfiatalító sampon - 200 ml,15795.0,21065.0,33.365,1,0,21065.0,21065.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,9000101617481,Gliss Blonde Perfector hamvasító sampon 250 ml,4896.0,6528.0,33.333,1,0,6528.0,6528.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5999561011004,NL HERBÁL SAMPON SVÉDCSEPPES 200ML,4195.0,5285.0,25.983,1,0,5285.0,5285.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5999561011158,NL HERBÁL SAMPON KOFFEINES 200ML,4195.0,5285.0,25.983,1,0,5285.0,5285.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,5998794307472,Naturland kénes krémsampon 125 ml,5592.0,7040.0,25.894,1,0,7040.0,7040.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600520809175,"ĽOréal Paris Elseve Color Vive sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600521705827,"ĽOréal Paris Elseve Total Repair 5 sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600522086543,"ĽOréal Paris Elseve Full Resist sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600522894995,"ĽOréal Paris Elseve Extraordinary Oil sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600523524792,BALS ELSEV OIL COCO 400ml,3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600523741885,"ĽOréal Paris Elseve Dream Long sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524029913,"L´oréal Paris Elseve Hyaluron Plump akár 72 órán át hidratáló sampon hialuronsavval, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524135072,"ĽOréal Paris Elseve Hyaluron Pure sampon, 400 ml",3687.5,4340.0,17.695,1,0,4340.0,4340.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524068301,L'Oréal Paris Elseve Color Vive színvédő sampon 1 l,3209.0,3776.0,17.669,1,0,3776.0,3776.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524068318,"Sampon Dream Long, 1 l",3209.0,3776.0,17.669,1,0,3776.0,3776.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524105280,L'Oréal Paris Elseve Hyaluron Plump sampon 1 l,3209.0,3776.0,17.669,1,0,3776.0,3776.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524074760,"Sampon Bond Repair, 200 ml",10585.0,12455.0,17.667,1,0,12455.0,12455.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524127886,L'Oréal Paris Elseve glycolic gloss sampon glikolsavval 200 ml,10585.0,12455.0,17.667,1,0,12455.0,12455.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,3600524196585,"Elseve Growth Booster sampon a hajnövekedés támogatásáért, 200 ml",10585.0,12455.0,17.667,1,0,12455.0,12455.0,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216156134,"Head & Shoulders Classic Clean korpásodás elleni sampon 800ml pumpás, napi használatra",4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216156172,Head & Shoulders Citrus Fresh korpa elleni sampon zsíros hajra 800ml pumpás. Naponta,4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216156196,Head & Shoulders Menthol Fresh korpásodás elleni sampon 800ml pumpás napi használatra,4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216306782,"Head & Shoulders Apple Fresh korpásodás elleni sampon 800ml pumpás, napi használatra",4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216658317,HEAD & SHOULDERS KORP. ELL. SAMP. OLD SPICE 800 ml,4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,changed,Rossmann,8700216658614,HEAD & SHOULDERS KORP. ELL. SAMP. ALMAEC. 800 ml,4260.0,5012.5,17.664,1,0,5012.5,5012.5,0.0
+2026-12-26,2026-12-25,141,gone,Rossmann,9000100801416,Gliss Ultimate Repair hajregeneráló sampon 250 ml,3112.0,,,1,,4152.0,,
+2026-12-26,2026-12-25,141,new,Lidl,9000100801416,Gliss Ultimate Repair hajregeneráló sampon 250 ml,,3996.0,,,0,,3996.0,
+2026-12-26,2026-12-25,143,changed,Rossmann,8584057045105,Baba ajándékcsomag - 1 db,1873.0,2676.0,42.872,1,0,2676.0,2676.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5900017062266,"NIVEA MEN Deep Clean 3 az 1-ben tusfürdő testre, arcra, hajra 500 ml",2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5900017116402,Nivea Men Protect & Care tusfürdő - 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800243306,NIVEA MEN Active Clean Tusfürdő 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800263601,NIVEA Rose & Almond Oil krémtusfürdő 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800286570,"NIVEA MEN Sensitive tusfürdő tusoláshoz, arc- és hajmosáshoz 500 ml",2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800307510,NIVEA Hawaii Flower & Oil tusfürdő 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800389967,NIVEA DERMA CONTROL TUSFÜRDŐ RESTORE 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800397450,NIVEA CARE&STAR  F KRÉMT.500ML,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,9005800397528,Nivea tusfürdő apricot & apricot seed oil - 500 ml,2538.0,3604.0,42.002,1,0,3604.0,3604.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561021883,Baba frissítő tusfürdő zöldcitrom és menta illat 750 ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561399159,Baba sheavaj és narancsvirág illat krémtusfürdő 750 ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561773072,Baba 2in1 tengeri ásvány férfi tusfürdő 750 ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8717644192948,Baba kamilla és méz krémtusfürdő 750 ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181144592,BABA TUSF. BODZA ÉS RÓZSAV. 750ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181209567,Baba tusfürdő málna és rózsafa illattal 750 ml,1777.33,2370.66,33.383,1,0,2370.66,2370.66,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8414135045690,Nike hidratáló tusfürdő - 650 ml,2301.53,3069.23,33.356,1,0,3069.23,3069.23,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8414135045706,Nike Prebiotic Balance tusfürdő - 650 ml,2301.53,3069.23,33.356,1,0,3069.23,3069.23,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8414135045713,Nike Nutritive tusfürdő - 650 ml,2301.53,3069.23,33.356,1,0,3069.23,3069.23,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561398893,Baba 2in1 férfi tusfürdő vadszeder és gyömbér illat 400 ml,2147.5,2772.5,29.104,1,0,2772.5,2772.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561399074,Baba krémtusfürdő sheavaj és narancsvirág illattal 400 ml,2147.5,2772.5,29.104,1,0,2772.5,2772.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8712561399234,Baba krémtusfürdő gyöngyvirág és viola illattal 400 ml,2147.5,2772.5,29.104,1,0,2772.5,2772.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8717644485910,Baba 2in1 frissítő menta férfi tusfürdő 400 ml,2147.5,2772.5,29.104,1,0,2772.5,2772.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181637964,Baba 3in1 férfi tusfürdő érzékeny bőrre 400 ml,2147.5,2772.5,29.104,1,0,2772.5,2772.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5999561012308,Naturland Hydrophilicum fürdőkrém citromfű illattal - 180 ml,5827.77,7300.0,25.262,1,0,7300.0,7300.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,3616305448422,BRUNO BANANI TUSFÜRDŐ MAGIC MAN 250ML,3336.0,4172.0,25.06,1,0,4172.0,4172.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,3616305448521,Bruno Banani Man's Best férfi tusfürdő - 250 ml,3336.0,4172.0,25.06,1,0,4172.0,4172.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181466465,Dove Hydrate krémtusfürdő 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181468360,Dove Fruity Nourish krémtusfürdő 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181468469,Dove Silky Velvet krémtusfürdő 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181471575,Dove Petal Soft krémtusfürdő 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181471711,Dove Fresh Care krémtusfürdő  720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181608414,Dove Creamy Indulge tusfürdő - 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8720181848872,Dove Juicy Hydrate női krémtusfürdő görög- és sárgadinnye illattal 720 ml,2543.05,2993.05,17.695,1,0,2993.05,2993.05,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8006540280140,OS TUSFÜRDŐ CAPTAIN 675ml,2813.33,3293.33,17.062,1,0,3293.33,3293.33,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8006540280195,"Old Spice Whitewater Férfi 3 az 1-ben Sampon és Tusfürdő, 675 ml",2813.33,3293.33,17.062,1,0,3293.33,3293.33,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8006540651063,OS BEARGL TUSF,2813.33,3293.33,17.062,1,0,3293.33,3293.33,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8700216011341,"Old Spice Night Panther Férfi 3 az 1-ben Sampon és Tusfürdő, 675 ml",2813.33,3293.33,17.062,1,0,3293.33,3293.33,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,8700216011365,"Old Spice Deep Sea Férfi Sampon és Tusfürdő, Hosszan Tartó Frissesség, 675 ml",2813.33,3293.33,17.062,1,0,3293.33,3293.33,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410641410,Lavish Banana Split tusfürdő banán illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410641427,Lavish Velvet Rose tusfürdő virágos illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410641434,Lavish Sugar Toffee Crush tusfürdő lágy karamell illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410641472,Lavish Purple Musk tusfürdő pézsma virág illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410662569,Lavish Peachy Sunset tusfürdő barack illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410663245,Lavish Melon bites tusfürdő sárgadinnye illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,5200410663900,Lavish Pistachio Gelato tusfürdő pisztácia illattal - 500 ml,3294.0,3660.0,11.111,1,0,3660.0,3660.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4069474000103,Barnängen Sensitive tusfürdő 400 ml,4047.5,4477.5,10.624,1,0,4477.5,4477.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4069474000134,Barnängen Oil Intense tusfürdő 400 ml,4047.5,4477.5,10.624,1,0,4477.5,4477.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4069474000172,Barnängen Berry Boost tus- és habfürdő - 400 ml,4047.5,4477.5,10.624,1,0,4477.5,4477.5,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4743318103938,Organic Shop Lemon macaron feszesítő tusfürdő citrommal és mentával - 280 ml,3564.28,3875.0,8.718,1,0,3875.0,3875.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4743318103969,ORGANIC SHOP BELLINI PLE HYDR. TUSFÜR. BARACK&DIN,3564.28,3875.0,8.718,1,0,3875.0,3875.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4743318106403,Organic Shop sportolás utáni sampon és tusfürdő mandulával és fehérjével - 200 ml,5310.0,5770.0,8.663,1,0,5770.0,5770.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4743318106410,Organic Shop sportolás utáni sampon és tusfürdő papayával és kollagénnel - 200 ml,5310.0,5770.0,8.663,1,0,5770.0,5770.0,0.0
+2026-12-26,2026-12-25,143,changed,Rossmann,4743318106427,Organic Shop “Cool down” sampon és tusfürdő naranccsal és mentával  - 200 ml,5310.0,5770.0,8.663,1,0,5770.0,5770.0,0.0
+2026-12-26,2026-12-25,143,gone,Rossmann,5996037081394,Baba lanolin krémtusfürdő 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,5996358011865,Baba kamilla és méz krémtusfürdő 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8710847953798,Baba frissítő tusfürdő bodza és rózsavíz illattal 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8711600390140,Baba 2in1 frissítő menta férfi tusfürdő 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8711600748934,Baba krémtusfürdő kakaóvajjal 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8712561772983,Baba kakaóvaj krémtusfürdő 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8717644192917,Baba krémtusfürdő lanolinnal 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181209550,Baba kényeztető tusfürdő málna és rózsafa illattal 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181464171,Baba Jóéjtpuszi nyugtató tusfürdő levendula és vanília illat 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181464188,Baba Jóéjtpuszi nyugtató tusfürdő levendula és vanília illat 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181464195,BABA TUSFÜRDŐ 2IN1 VADSZEDER GYÖMBÉR 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181637957,Baba Gyümölcsöskert frissítő tusfürdő bogyósgyümölcs illattal 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181637971,Baba Gyümölcsöskert frissítő tusfürdő bogyósgyümölcs illattal 750 ml,1657.33,,,1,,2210.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181925986,Baba Pink Limonádé tusfürdő Grapefruit és gyömbér illat 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181926006,Baba Trópusi Limonádé tusfürdő kókusz és ananász illat 400 ml,2147.5,,,1,,2772.5,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181926013,Baba Pink Limonádé tusfürdő Grapefruit és gyömbér illat 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,8720181926020,BabaTrópusi Limonádé tusfürdő Kókusz és ananász illat 750 ml,1777.33,,,1,,2370.66,,
+2026-12-26,2026-12-25,143,gone,Rossmann,9005800282497,NIVEA Creme Care krémtusfürdő 500 ml,2538.0,,,1,,3604.0,,
+2026-12-26,2026-12-25,143,gone,Rossmann,9005800282503,NIVEA Creme Soft krémtusfürdő 500 ml,2538.0,,,1,,3604.0,,
+2026-12-26,2026-12-25,143,gone,Rossmann,9005800376783,Nivea Men Total Relax tusfürdő 3in1 500 ml,2538.0,,,1,,3604.0,,
+2026-12-26,2026-12-25,143,gone,Rossmann,9005800379401,"Nivea Men Deep Sport 3 az 1-ben tusfürdő testre, arcra és hajra 500 ml",2538.0,,,1,,3604.0,,
+2026-12-26,2026-12-25,143,gone,Rossmann,9005800390000,Nivea Derma Control Defend tusfürdő 500 ml,2538.0,,,1,,3604.0,,
+2026-12-26,2026-12-25,143,new,Auchan,9005800282497,NIVEA Creme Care krémtusfürdő 500 ml,,3558.0,,,0,,3558.0,
+2026-12-26,2026-12-25,143,new,Auchan,9005800376783,Nivea Men Total Relax tusfürdő 3in1 500 ml,,3558.0,,,0,,3558.0,
+2026-12-26,2026-12-25,143,new,Auchan,9005800379401,"Nivea Men Deep Sport 3 az 1-ben tusfürdő testre, arcra és hajra 500 ml",,3598.0,,,0,,3598.0,
+2026-12-26,2026-12-25,143,new,Auchan,9005800390000,Nivea Derma Control Defend tusfürdő 500 ml,,3558.0,,,0,,3558.0,
+2026-12-26,2026-12-25,143,new,Müller,5996037081394,Baba lanolin krémtusfürdő 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,5996358011865,Baba kamilla és méz krémtusfürdő 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8710847953798,Baba frissítő tusfürdő bodza és rózsavíz illattal 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8711600390140,Baba 2in1 frissítő menta férfi tusfürdő 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8711600748934,Baba krémtusfürdő kakaóvajjal 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8712561772983,Baba kakaóvaj krémtusfürdő 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8717644192917,Baba krémtusfürdő lanolinnal 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8720181209550,Baba kényeztető tusfürdő málna és rózsafa illattal 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8720181464171,Baba Jóéjtpuszi nyugtató tusfürdő levendula és vanília illat 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8720181464188,Baba Jóéjtpuszi nyugtató tusfürdő levendula és vanília illat 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8720181464195,BABA TUSFÜRDŐ 2IN1 VADSZEDER GYÖMBÉR 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8720181637957,Baba Gyümölcsöskert frissítő tusfürdő bogyósgyümölcs illattal 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8720181637971,Baba Gyümölcsöskert frissítő tusfürdő bogyósgyümölcs illattal 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8720181925986,Baba Pink Limonádé tusfürdő Grapefruit és gyömbér illat 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8720181926006,Baba Trópusi Limonádé tusfürdő kókusz és ananász illat 400 ml,,2237.5,,,0,,2237.5,
+2026-12-26,2026-12-25,143,new,Müller,8720181926013,Baba Pink Limonádé tusfürdő Grapefruit és gyömbér illat 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,Müller,8720181926020,BabaTrópusi Limonádé tusfürdő Kókusz és ananász illat 750 ml,,2080.0,,,0,,2080.0,
+2026-12-26,2026-12-25,143,new,dm,9005800282503,NIVEA Creme Soft krémtusfürdő 500 ml,,3018.0,,,0,,3018.0,
+2026-12-26,2026-12-25,144,changed,Rossmann,5999561012285,Naturland Hydrophilicum illatmentes fürdőkrém 180 ml,5827.77,7300.0,25.262,1,0,7300.0,7300.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369540626,"Fogkrém a fogíny & fogzománc védelem érdekében, 75 ml",20240.0,23826.66,17.721,1,0,23826.66,23826.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369546062,Lacalut aktiv gum protection & sensitivity fogkrém - 75 ml,20240.0,23826.66,17.721,1,0,23826.66,23826.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369546819,Lacalut sensitive remineralisation & gentle white fogkrém - 75 ml,20240.0,23826.66,17.721,1,0,23826.66,23826.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369626924,LACALUT WHI. FOGKR. 75ML,17533.33,20640.0,17.719,1,0,20640.0,20640.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369542460,"fogkrém, aktiv PLUS, 75 ml",16106.66,18960.0,17.715,1,0,18960.0,18960.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,5054563200020,Aquafresh Active Fresh fluoridos fogkrém 125 ml,4200.0,4944.0,17.714,1,0,4944.0,4944.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369542910,Lacalut Sensitive Plus fogkrém - 75 ml,16786.66,19760.0,17.713,1,0,19760.0,19760.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369623435,Lacalut aktiv gum protection & gentle white fogkrém 75 ml,19666.66,23146.66,17.695,1,0,23146.66,23146.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369626375,Lacalut White & Repair fogkrém 75 ml,18613.33,21906.66,17.693,1,0,21906.66,21906.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,5054563205964,Aquafresh Active White fluoridos fogkrém 125 ml,4160.0,4896.0,17.692,1,0,4896.0,4896.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,5054563205490,Aquafresh White & Shine fluoridos fogkrém 100 ml,4410.0,5190.0,17.687,1,0,5190.0,5190.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369546215,Lacalut Black & White fogkrém - 75 ml,14400.0,16946.66,17.685,1,0,16946.66,16946.66,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369624333,Lacalut flora fogkrém 75 ml,17040.0,20053.33,17.684,1,0,20053.33,20053.33,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369626122,LACALUT SENS. FOGKRÉM 75ML,16146.66,19000.0,17.671,1,0,19000.0,19000.0,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369473405,"Fogkrém aktiv, 75 ml",15786.66,18573.33,17.652,1,0,18573.33,18573.33,0.0
+2026-12-26,2026-12-25,145,changed,Rossmann,4016369546550,Lacalut aktiv Herbal fogkrém - 75 ml,15786.66,18573.33,17.652,1,0,18573.33,18573.33,0.0
+2026-12-26,2026-12-25,146,changed,Rossmann,4016369546444,Lacalut gyermek fogkrém 4-8 éves korig - 50 ml,17000.0,20000.0,17.647,1,0,20000.0,20000.0,0.0
+2026-12-26,2026-12-25,148,changed,Rossmann,7038516220202,Jordan gyermek fogkefe 3-5 év,409.0,454.0,11.002,1,0,454.0,454.0,0.0
+2026-12-26,2026-12-25,148,changed,Rossmann,7038516220301,Jordan gyermek fogkefe 6-9 év,409.0,454.0,11.002,1,0,454.0,454.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406916,NIVEA Rose Touch testápoló 400 ml,3547.5,4732.5,33.404,1,0,4732.5,4732.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574661821269,"CICA krém arcra és testre Intense Repair, 400 ml",3750.0,5002.5,33.4,1,0,5002.5,5002.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800392769,"Testápoló Repair & Care Sensitive, 400 ml",3795.0,5062.5,33.399,1,0,5062.5,5062.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,4006000340746,NIVEA TESTAP COCOA TOFFEE LIMITED EDITION 400ML,4050.0,5402.5,33.395,1,0,5402.5,5402.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574660527452,Neutrogena Norvég Formula Deep Moisture Sensitive testápoló 400 ml,3557.5,4745.0,33.38,1,0,4745.0,4745.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574660527810,Neutrogena Norvég Formula Deep Moisture azonnal beszívódó testápoló 400 ml,3557.5,4745.0,33.38,1,0,4745.0,4745.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574660653151,NEUTR CREAMY OIL  TESTAP 400ml,3557.5,4745.0,33.38,1,0,4745.0,4745.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800403533,"Testápoló Repair & Care, 400 ml",5677.5,7572.5,33.377,1,0,7572.5,7572.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800286785,NIVEA Repair & Care regeneráló testápoló 400 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800363455,"Testápoló citromfűvel, 400 ml",4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800383941,Nivea Men Cool Kick testápoló férfiaknak 400 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406701,NIVEA intenzív testápoló tej 400 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406725,NIVEA Derma Control Maximum izzadásgátló stift 50 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406824,NIVEA Express Hydration testápoló 400 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406886,NIVEA Aloe & Hydration testápoló 400 ml,4052.5,5405.0,33.374,1,0,5405.0,5405.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574660533576,Neutrogena Norvég Formula Deep Moisture hidratáló balzsam 300 ml,5076.66,6770.0,33.355,1,0,6770.0,6770.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800388465,Nivea Q10 Bőrfeszesítő Testápoló + C-vitamin 400 ml,4722.5,6297.5,33.351,1,0,6297.5,6297.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800388441,Nivea Q10 Bőrfeszesítő Testápoló Tej + C-vitamin 400 ml,5510.0,7347.5,33.348,1,0,7347.5,7347.5,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406732,NIVEA Intenzív Testápoló Tej 625 ml,3526.4,4702.4,33.348,1,0,4702.4,4702.4,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406855,NIVEA Smooth Sensation Testápoló Tej 625 ml,3526.4,4702.4,33.348,1,0,4702.4,4702.4,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,9005800406909,NIVEA Aloe & Hydration Testápoló tej 625 ml,3526.4,4702.4,33.348,1,0,4702.4,4702.4,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574660549065,Neutrogena Norvég Formula Intense Repair CICA testápoló 400 ml,3742.5,4990.0,33.333,1,0,4990.0,4990.0,0.0
+2026-12-26,2026-12-25,149,changed,Rossmann,3574661199283,Neutrogena Norvég Formula Visibly Firming bőrfeszesítő testápoló 400 ml,3742.5,4990.0,33.333,1,0,4990.0,4990.0,0.0
+2026-12-26,2026-12-25,149,gone,Rossmann,3574661391366,Neutrogena Hydro Boost ultrakönnyű testápoló gél 400 ml,3742.5,,,1,,4990.0,,
+2026-12-26,2026-12-25,149,new,dm,3574661391366,Neutrogena Hydro Boost ultrakönnyű testápoló gél 400 ml,,4498.0,,,0,,4498.0,
+2026-12-26,2026-12-25,151,changed,Rossmann,5999561011691,Naturland Antisudor izzadásgátló oldat - 50 ml,16780.0,21140.0,25.983,1,0,21140.0,21140.0,0.0
+2026-12-26,2026-12-25,151,changed,Rossmann,4743318143323,Dr.Konopka's Men izzadásgátló roll-on - 50 ml,30840.0,33520.0,8.69,1,0,33520.0,33520.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4005808723256,NIVEA Fresh Natural dezodor 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4005808729746,NIVEA Black & White Invisible Clear izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4005808729951,NIV.INV.POW.SPR 150ML,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4005808733880,NIVEA MEN Deo spray Silver Protect - 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4005808734528,NIVEA Pearl & Beauty izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800250328,"Deo spray Fresh Comfort, 150 ml",6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800262048,NIVEA Protect & Care izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800280400,NIVEA Black & White Invisible Fresh deo spray 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800280707,NM DEO BW FRES 150ML,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800297354,NIVEA MEN Deep Darkwood izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800302072,NIVEA Black & White Invisible Silky Smooth izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800333595,NIVEA Fresh Blossom izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800341262,NIVEA Fresh Rose Touch izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800342634,NIVEA MEN Fresh Kick izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800356112,NIVEA Pearl & Beauty Fine Fragrance izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800365749,NIVEA Fresh Sensation izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800373331,NIVEA MEN Fresh Active dezodor 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800379852,NIVEA MEN Deep Sport izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800389943,NIVEA MEN Derma Control Sensitive deo spray 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800389974,Nivea Derma Control Defend dezodor 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800389981,Nivea Deo Spray Derma Control Restore 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800390017,Nivea Men Derma Control Defend dezodor 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800396415,NIVEA MEN Deo spray Cool Kick - 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400099,Nivea Men Black & White Invisible Epic Night deo spray - 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400198,NIVEA BL. & WH. INV. IZZADÁSGÁT. AUTHENTIC 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800407531,NIVEA Caramel Fudge izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800407548,NIVEA Dark Chocolate Cookie izzadásgátló 150 ml,6280.0,8380.0,33.439,1,0,8380.0,8380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400150,NIVEA MEN Black & White Invisible Original izzadásgátló spray 100 ml,7780.0,10380.0,33.419,1,0,10380.0,10380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800401256,NIVEA Black & White Invisible Clear izzadásgátló 100 ml,7780.0,10380.0,33.419,1,0,10380.0,10380.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400174,"Deo spay Derma Control Ultra Comfort, 150 ml",8053.33,10740.0,33.361,1,0,10740.0,10740.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800401331,NIVEA MEN Derma Dry Control izzadásgátló 150 ml,8053.33,10740.0,33.361,1,0,10740.0,10740.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,5900017076904,NIVEA PROTECT & CARE IZZ. SPR. 200 ml,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800282664,Nivea deo spray 200ml női és férfi,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800384658,NIVEA Pearl & Beauty izzadásgátló 200 ml,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800389851,NIVEA Derma Control Defend deo spray 200 ml,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400112,Nivea Men deo spray Black & White Invisible Epic Night 200 ml,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,9005800400204,Nivea deo spray Black & White Invisible Authentic 200 ml,5700.0,7600.0,33.333,1,0,7600.0,7600.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,3616302035434,Bruno Banani Magic férfi deo spray - 150 ml,6980.0,8726.66,25.024,1,0,8726.66,8726.66,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,3616302035458,Bruno Banani Loyal Man deo 150 ml,6980.0,8726.66,25.024,1,0,8726.66,8726.66,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,3616302035465,Bruno Banani Man's best deo 150 ml,6980.0,8726.66,25.024,1,0,8726.66,8726.66,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,4045612011279,CD DEZODOR FRESH BLOSSOM 75ML,22786.66,25320.0,11.118,1,0,25320.0,25320.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,5201314112419,STR8 Ahead dezodor 200 ml,4995.0,5110.0,2.302,1,0,5110.0,5110.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,5201314153689,STR8 Original dezodor 200 ml,4995.0,5110.0,2.302,1,0,5110.0,5110.0,0.0
+2026-12-26,2026-12-25,153,changed,Rossmann,5201314163787,STR8 Red Code dezodor 200 ml,4995.0,5110.0,2.302,1,0,5110.0,5110.0,0.0
+2026-12-26,2026-12-25,153,gone,Rossmann,9005800280721,Nivea deo spray 200ml női és férfi,5700.0,,,1,,7600.0,,
+2026-12-26,2026-12-25,153,gone,Rossmann,9005800282688,Nivea deo spray 200ml női és férfi,5700.0,,,1,,7600.0,,
+2026-12-26,2026-12-25,153,gone,Rossmann,9005800282695,Nivea deo spray 200ml női és férfi,5700.0,,,1,,7600.0,,
+2026-12-26,2026-12-25,153,gone,Rossmann,9005800301396,Nivea deo spray 200ml női és férfi,5700.0,,,1,,7600.0,,
+2026-12-26,2026-12-25,153,new,Lidl,9005800282695,Nivea deo spray 200ml női és férfi,,6445.0,,,0,,6445.0,
+2026-12-26,2026-12-25,153,new,dm,9005800280721,Nivea deo spray 200ml női és férfi,,6875.0,,,0,,6875.0,
+2026-12-26,2026-12-25,153,new,dm,9005800282688,Nivea deo spray 200ml női és férfi,,6745.0,,,0,,6745.0,
+2026-12-26,2026-12-25,153,new,dm,9005800301396,Nivea deo spray 200ml női és férfi,,6745.0,,,0,,6745.0,
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800348503,Wilkinson Sword Extra Essential 2 Sensitive 2 rugalmas pengével ellátott borotva 15 db,69.0,92.06,33.42,1,0,92.06,92.06,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800510702,Wilkinson Xtreme 3 Comfort női eldobható borotva - 6 db,213.0,284.16,33.408,1,0,284.16,284.16,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800551101,WILKINSON ELDOBH BOROTVA ESS.PREC.STYLER3DB ÁR,321.33,428.66,33.402,1,0,428.66,428.66,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800180202,"Wilkinson Sword Hydro 3 férfi borotvabetét, 3 pengés, 4 db",508.0,677.5,33.366,1,0,677.5,677.5,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800429103,Wilkinson Sword Quattro myIntuition Smooth Sensitive eldobható borotva 3 db,363.66,485.0,33.366,1,0,485.0,485.0,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800108404,WILKINSON SWORD MY INTUIT. COMF. BOROTVA 12 db,185.41,247.25,33.353,1,0,247.25,247.25,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800237203,Wilkinson Sword Xtreme3 Sensitive hárompengés borotva 12 db,190.41,253.91,33.349,1,0,253.91,253.91,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,0000040278063,WILKINSON SWORD DUO BOROTVA 5 db,58.2,77.6,33.333,1,0,77.6,77.6,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800383207,Wilkinson Sword Xtreme 3 Sensitive eldobható borotva 3 pengés - 1 db,192.0,256.0,33.333,1,0,256.0,256.0,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800383900,Wilkinson Sword Xtreme hárompengés borotva 4 db,224.25,299.0,33.333,1,0,299.0,299.0,0.0
+2026-12-26,2026-12-25,154,changed,Rossmann,4027800710409,Wilkinson Sword 3 rugalmas pengével ellátott borotva,224.25,299.0,33.333,1,0,299.0,299.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8710103997153,Philips OneBlade QP420/50 360 penge - 2 db,3499.5,4999.5,42.863,1,0,4999.5,4999.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8720689003087,Philips OneBlade cserélhető anti-frikciós pengék - 2 db,3849.5,5499.5,42.863,1,0,5499.5,5499.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8720689031639,Philips OneBlade Intimate QP229/50 intim férfi penge - 2 db,4199.5,5999.5,42.862,1,0,5999.5,5999.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8720689034692,Philips OneBlade Intimate QP229/52 intim női penge - 2 db,4549.5,6499.5,42.862,1,0,6499.5,6499.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8710103997177,Philips OneBlade 360 penge QP430/50 - 3 db,3499.66,4999.66,42.861,1,0,4999.66,4999.66,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8720689045612,Philips OneBlade QP235/50 penge - 3 db,3616.33,5166.33,42.861,1,0,5166.33,5166.33,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8710103941941,Philips OneBlade penge QP240/50 - 4 db,3499.75,4999.75,42.86,1,0,4999.75,4999.75,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800095933,Wilkinson Sword Classic borotvapenge 5 db,40.4,54.0,33.663,1,0,54.0,54.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800178605,XTREME3 BEAUTY S ENSITIVE 3+1DB,198.0,264.25,33.46,1,0,264.25,264.25,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800175505,Wilkinson Sword Hydro ötpengés borotvabetét hidratáló zselével 4 db,676.75,902.5,33.358,1,0,902.5,902.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800175604,Wilkinson Hydro5 Advanced borotvabetét 5 pengés - 4 db,676.75,902.5,33.358,1,0,902.5,902.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800177103,Wilkinson Sword Intuition 2in1 Sensitive Care 4 pengével ellátott borotvafej 3 db,657.66,877.0,33.352,1,0,877.0,877.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800006007,Wilkinson sword hydro silk 5 borotvapengés borotvafej 3 db,774.66,1033.0,33.349,1,0,1033.0,1033.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800175406,WILKINSON BOROTVAPENGE HYDRO5 8db ÁR,575.37,767.25,33.349,1,0,767.25,767.25,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800176502,Wilkinson Sword Intuition Complete 5 pengével ellátott borotvafej 3 db,774.66,1033.0,33.349,1,0,1033.0,1033.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,4027800176700,WILKINSON SWORD INTUITION COMPL. BOROTVAFEJ 6 db,688.5,918.0,33.333,1,0,918.0,918.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8006540989197,"Gillette Fusion5 Pótfejek Férfi Borotvához, 8 db Borotvabetét",1374.87,1452.62,5.655,1,0,1452.62,1452.62,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8700216066587,"Gillette ProGlide Borotvabetétek Férfi Borotvához, 8 db Borotvabetét",1624.87,1707.0,5.055,1,0,1707.0,1707.0,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8700216066556,"Gillette Mach3 Borotvabetétek Férfi Borotvához, 8 db Borotvabetét",912.37,950.5,4.179,1,0,950.5,950.5,0.0
+2026-12-26,2026-12-25,155,changed,Rossmann,8700216085472,"Gillette Mach3 Charcoal Borotvabetétek Férfiaknak, , 8 db Borotvabetét",912.37,950.5,4.179,1,0,950.5,950.5,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,4005808310715,NIVEA MEN Sensitive borotvahab 200 ml,4350.0,5440.0,25.057,1,0,5440.0,5440.0,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,9005800249209,NIVEA MEN Sensitive Cool borotvahab 200 ml,4350.0,5440.0,25.057,1,0,5440.0,5440.0,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,9005800294759,NIVEA MEN Sensitive Recovery borotvahab 200 ml,4350.0,5440.0,25.057,1,0,5440.0,5440.0,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,9005800394725,Nivea Men Hydro Care borotvahab 200 ml,4350.0,5440.0,25.057,1,0,5440.0,5440.0,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,5995000310400,Caola Barbon Classic borotvahab 200 ml,3020.0,3360.0,11.258,1,0,3360.0,3360.0,0.0
+2026-12-26,2026-12-25,156,changed,Rossmann,5995000310509,Babon Sport borotvahab - 300 ml,3476.66,3863.33,11.122,1,0,3863.33,3863.33,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,4005808265312,NIVEA MEN Sensitive borotvagél 200 ml,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,4005900613103,NIVEA MEN Sensitive Cool borotvagél 200 ml,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,9005800294209,NIVEA FÉRFI BOROTVAZSELÉ RECOVERY 200ML*OE ÁR,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,9005800297156,NIVEA MEN Deep borotvagél 200 ml,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,9005800308432,NIVEA MEN Sensitive 3-Day Beard Borotvagél 200 ml,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,9005800342627,NIVEA MEN Fresh Kick Borotvagél 200 ml,6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,9005800394732,"Borotvazselé, Hydrocare, 200 ml",6155.0,7695.0,25.02,1,0,7695.0,7695.0,0.0
+2026-12-26,2026-12-25,157,changed,Rossmann,8001090410887,Gillette Venus Satin Care 2 az 1-ben bőrtisztító + borotvazselé - 190 ml,11642.1,14552.63,25.0,1,0,14552.63,14552.63,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,3574661661988,CAREFREE PL. LA. TISZTASÁGI BETÉT ENYHE ILL. 48 db,23.41,31.22,33.362,1,0,31.22,31.22,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8001090586032,"Naturella Ultra Szárnyas Betét, Maxi méret Méret, 16 db",43.68,55.25,26.488,1,0,55.25,55.25,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8001090585394,"Naturella Ultra Szárnyas Betét, Night (4-es méret) Méret, 14 db",49.92,63.14,26.482,1,0,63.14,63.14,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8001090585592,"Naturella Ultra Szárnyas Betét, Normal (1-es méret) Méret, 20 db",34.95,44.2,26.466,1,0,44.2,44.2,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8006540098257,"Naturella Ultra Szárnyas Betét, Normal Plus (2-es méret) Méret, 18 db",38.83,49.05,26.32,1,0,49.05,49.05,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8006540399569,"Naturella Ultra Szárnyas Betét, Maxi méret Méret, 32 db",37.46,47.12,25.788,1,0,47.12,47.12,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8006540981092,"Naturella Ultra Szárnyas Betét, Normal Plus (2-es méret) Méret, 36 db",33.3,41.88,25.766,1,0,41.88,41.88,0.0
+2026-12-26,2026-12-25,158,changed,Rossmann,8006540399521,"Naturella Ultra Szárnyas Betét, Night (4-es méret) Méret, 28 db",42.82,53.85,25.759,1,0,53.85,53.85,0.0
+2026-12-26,2026-12-25,159,changed,Rossmann,3574661482187,Carefree tiszt.betét 56db,18.73,24.98,33.369,1,0,24.98,24.98,0.0
+2026-12-26,2026-12-25,159,changed,Rossmann,3574661482194,Carefree tiszt.betét 56db,18.73,24.98,33.369,1,0,24.98,24.98,0.0
+2026-12-26,2026-12-25,159,changed,Rossmann,3574660464337,Carefree Cotton Feel Normal tisztasági betét friss illattal 76 db,15.77,21.03,33.354,1,0,21.03,21.03,0.0
+2026-12-26,2026-12-25,159,gone,Rossmann,3574660464368,Carefree Cotton Feel Normal tisztasági betét aloe vera illattal 76 db,15.77,,,1,,21.03,,
+2026-12-26,2026-12-25,159,gone,Rossmann,3574660464429,Carefree Cotton Feel Normal illatanyagmentes tisztasági betét 76 db,15.77,,,1,,21.03,,
+2026-12-26,2026-12-25,159,gone,Rossmann,3574660709216,Carefree Plus Large tisztasági betét aloe vera illattal 48 db,24.97,,,1,,33.31,,
+2026-12-26,2026-12-25,159,gone,Rossmann,3574661486307,Carefree tiszt.betét 56db,18.73,,,1,,24.98,,
+2026-12-26,2026-12-25,159,gone,Rossmann,3574661661995,Carefree tiszt.betét 56db,24.97,,,1,,33.31,,
+2026-12-26,2026-12-25,159,gone,Rossmann,3574661681238,Carefree Cotton Feel Flexiform tisztasági betét friss illattal 76 db,15.77,,,1,,21.03,,
+2026-12-26,2026-12-25,159,new,Auchan,3574660464368,Carefree Cotton Feel Normal tisztasági betét aloe vera illattal 76 db,,21.0,,,0,,21.0,
+2026-12-26,2026-12-25,159,new,Auchan,3574660464429,Carefree Cotton Feel Normal illatanyagmentes tisztasági betét 76 db,,21.0,,,0,,21.0,
+2026-12-26,2026-12-25,159,new,Auchan,3574660709216,Carefree Plus Large tisztasági betét aloe vera illattal 48 db,,33.0,,,0,,33.0,
+2026-12-26,2026-12-25,159,new,Auchan,3574661661995,Carefree tiszt.betét 56db,,31.0,,,0,,31.0,
+2026-12-26,2026-12-25,159,new,Auchan,3574661681238,Carefree Cotton Feel Flexiform tisztasági betét friss illattal 76 db,,21.0,,,0,,21.0,
+2026-12-26,2026-12-25,159,new,Lidl,3574661486307,Carefree tiszt.betét 56db,,23.55,,,0,,23.55,
+2026-12-26,2026-12-25,161,changed,Rossmann,8006540857717,"Pampers Premium Care pelenka 4-8 kg, méret: 2 - 88 db",85.21,101.12,18.672,1,0,101.12,101.12,0.0
+2026-12-26,2026-12-25,161,changed,Rossmann,8001841104959,"Pelenka maxi, 4-es méret, 9-14kg, 68 db",110.27,122.04,10.674,1,0,122.04,122.04,0.0
+2026-12-26,2026-12-25,161,changed,Rossmann,8700216865029,"Pelenka 6-os méret, 13-18 kg, 50 db",149.98,165.98,10.668,1,0,165.98,165.98,0.0
+2026-12-26,2026-12-25,161,changed,Rossmann,8001841104997,"Pelenka junior, 5-ös méret, 11-16kg, 58 db",129.29,143.08,10.666,1,0,143.08,143.08,0.0
+2026-12-26,2026-12-25,161,changed,Rossmann,8006540857755,"Pelenka midi, 3-as méret, 6-10 kg, 78 db",96.14,106.39,10.662,1,0,106.39,106.39,0.0
