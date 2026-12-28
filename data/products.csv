@@ -1262,7 +1262,7 @@ ean,name,unit,packaging,category_id,first_seen
 3574661900476,o.b. Original Normal tampon 16 db,db,16,160,2026-12-14
 3574661900490,O.B. EXTRA PROT. SUPER PLUS TAMPON 16 db,db,16,160,2026-12-14
 3574661932217,NEUTROGENA TESTÁPOLÓ GÉL HYDRO BOOST 250ML ÁR,l,0.25,149,2026-12-14
-3574669907002,Johnson's Bedtime babatusfürdő  - 500 ml,l,0.5,144,2026-12-14
+3574669907002,Johnson´s Bedtime babatusfürdő 500 ml,l,0.5,144,2026-12-14
 3574669907200,JH SHINY DROPS SAMPON 500ml,l,0.5,142,2026-12-14
 3574669907385,Johnson's babasampon 500 ml,l,0.5,142,2026-12-14
 3574669907620,Johnson's kamillás babasampon 500 ml,l,0.5,142,2026-12-14
@@ -1910,7 +1910,7 @@ ean,name,unit,packaging,category_id,first_seen
 3838824142296,Fa tusfürdő Sport 400 ml,l,0.4,143,2026-12-14
 3838824193106,Schauma sampon 400ml,l,0.4,141,2026-12-14
 3838824208930,Schauma Korpásodás elleni intenzív sampon 250 ml,l,0.25,141,2026-12-14
-3838824208985,Schauma Korpásodás elleni intenzív sampon 400 ml,l,0.4,141,2026-12-14
+3838824208985,Schauma korpásodás elleni intenzív sampon - 400 ml,l,0.4,141,2026-12-14
 3838824293813,Schauma Fresh it UP! sampon 400 ml,l,0.4,141,2026-12-14
 3838905554468,Schauma Hamvas Csillogás sampon 250ml,l,0.25,141,2026-12-14
 3838952022507,PALOMA PAPÍRZSEBKENDŐ 4 RÉTEG 10 db,db,10,128,2026-12-14
@@ -5513,7 +5513,7 @@ ean,name,unit,packaging,category_id,first_seen
 4305615620459,Isana bőrápoló krém E-vitamin - 200 ml,l,0.2,149,2026-12-14
 4305615620466,Isana Soft hidratáló krém - 200 ml,l,0.2,149,2026-12-14
 4305615620879,Isana bhab sensitiv 150ml,l,0.15,156,2026-12-14
-4305615623221,Isana Invisible 5in1 izzadásgátló 150 ml,l,0.15,153,2026-12-14
+4305615623221,Isana deo invisible női - 150 ml,l,0.15,153,2026-12-14
 4305615623283,Isana Soft Blossom mini deo spray - 50 ml,l,0.05,153,2026-12-14
 4305615624877,Isana Professional Arganöl & Pflege sampon - 250 ml,l,0.25,141,2026-12-14
 4305615624921,Isana Professional Silber & Glanz sampon - 250 ml,l,0.25,141,2026-12-14
@@ -8733,6 +8733,7 @@ ean,name,unit,packaging,category_id,first_seen
 5999033872591,"S-Budget Zsíros, félkemény szeletelt trappista sajt 100 g",kg,0.1,106,2026-12-14
 5999033873819,S-Budget Jojoba testápoló minden bőrtípusra 300 ml,l,0.3,149,2026-12-14
 5999033873970,S-Budget étkezési burgonya 2 kg,kg,2,41,2026-12-14
+5999033874946,S-Budget szeletelt fehér kenyér 1 kg,kg,1,46,2026-12-28
 5999033879309,SPAR élőflórás kaukázusi kefir 450 g,kg,0.45,8,2026-12-14
 5999033879828,SPAR spagetti négytojásos száraztészta 500 g,kg,0.5,50,2026-12-14
 5999033879835,SPAR makaróni négytojásos száraztészta 500 g,kg,0.5,50,2026-12-14
@@ -14908,6 +14909,7 @@ ean,name,unit,packaging,category_id,first_seen
 9100000720784,"SPAR free from Fusilli kukorica- és rizslisztből készült, gluténmentes száraztészta 500 g",kg,0.5,80,2026-12-14
 9100000720807,SPAR free from penne gluténmentes száraztészta 500 g,kg,0.5,80,2026-12-14
 9100000756325,S-Budget zsírszegény kakaópor 100 g,kg,0.1,103,2026-12-14
+9100000757377,S-Budget 100% narancslé 1 l,l,1,61,2026-12-28
 9100000757971,Splendid Lemon Power mosogatószer 500 ml,l,0.5,134,2026-12-14
 9100000757995,Splendid mosogatószer balzsam levendula & kamilla illattal 500 ml,l,0.5,134,2026-12-14
 9100000758015,Splendid mosogatószer balzsam aloe vera illattal 500 ml,l,0.5,134,2026-12-14
@@ -15669,6 +15671,7 @@ lidl-0137390,"Milbona Gouda sajt,  250g",kg,0.25,109,2026-12-14
 lidl-0137950,"Dentalux Fogkefe junior/gyerek , 2db",db,2,148,2026-12-14
 lidl-0140459,Milbona Mozzarella Classic OGT  2x125 g,kg,0.25,114,2026-12-14
 lidl-0146969,"Vita D'or olívaolajos margarin  D vitaminnal, 39%, 250g",kg,0.25,11,2026-12-14
+lidl-0147330,"Floralys Papír zsebkendő 3-rétegű, aloe vera, 100db",db,100,128,2026-12-28
 lidl-0150472,Bellarom Kaffee Gold Crema kávébab  1000g,kg,1,122,2026-12-14
 lidl-0151203,"W5 Nature Ecetes tisztítószer, 1l",l,1,137,2026-12-14
 lidl-0151372,"Formil Mosószer koncentrátum SK5, 1l, 28 mosás",l,1,131,2026-12-14
