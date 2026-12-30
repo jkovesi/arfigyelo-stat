@@ -1,0 +1,229 @@
+date,prev_date,category_id,status,chain,ean,name,prev_price,price,change_pct,prev_discounted,discounted,prev_normal,normal,normal_change_pct
+2026-12-30,2026-12-29,1,changed,Auchan,5998200560347,"Riska ESL tej 2,8% 1 l",265.0,311.0,17.358,0,0,265.0,311.0,17.358
+2026-12-30,2026-12-29,3,changed,Auchan,5999086453136,"Auchan Kedvenc UHT tej 2,8% 1 l",277.0,289.0,4.332,0,0,277.0,289.0,4.332
+2026-12-30,2026-12-29,5,changed,Tesco,5998200487064,Mizo tejföl 20% 400 g,1497.5,997.5,-33.389,0,1,1497.5,1497.5,0.0
+2026-12-30,2026-12-29,5,gone,Auchan,5999885078141,Pusztaszabolcsi tejföl 20% 230 g,2609.0,,,0,,2609.0,,
+2026-12-30,2026-12-29,7,changed,Tesco,5998200462382,Mizo natúr joghurt 330 g,933.33,906.06,-2.922,0,1,933.33,933.33,0.0
+2026-12-30,2026-12-29,12,changed,Tesco,4001954160266,Kerrygold eredeti ír vaj 200 g,6790.0,5195.0,-23.49,0,1,6790.0,6790.0,0.0
+2026-12-30,2026-12-29,14,changed,Auchan,5997877301505,Farm Tojás farm tojás S 10 db,54.0,50.0,-7.407,0,0,54.0,50.0,-7.407
+2026-12-30,2026-12-29,14,changed,Tesco,5998244711125,SZERENCSI EXTRA SÁRGA 10DB TOJÁS 530G M MÉRET,78.9,78.9,0.0,1,1,85.9,79.9,-6.985
+2026-12-30,2026-12-29,16,gone,Auchan,2197070000004,"Sertés Karaj bőrös, szeletelt Ft/kg",2399.0,,,0,,2399.0,,
+2026-12-30,2026-12-29,23,changed,Tesco,5996227001492,Wiesbauer Prémium bécsi sertésvirsli 400 g,3747.5,4997.5,33.356,1,0,5147.5,4997.5,-2.914
+2026-12-30,2026-12-29,23,changed,Lidl,lidl-5509051,"Pikok Pure Füstölt pulykavirsli,  200g",2745.0,1995.0,-27.322,0,0,2745.0,1995.0,-27.322
+2026-12-30,2026-12-29,23,new,Aldi,aldi-321029001,Frankfurti virsli 400g,,2122.5,,,0,,2122.5,
+2026-12-30,2026-12-29,23,new,Aldi,aldi-321029002,Frankfurti virsli 400g,,2122.5,,,0,,2122.5,
+2026-12-30,2026-12-29,25,changed,Auchan,5998003166029,PICK eredeti téliszalámi + ajándék zokni 800 g,8113.0,7488.0,-7.704,0,0,8113.0,7488.0,-7.704
+2026-12-30,2026-12-29,28,changed,Auchan,5901085028208,Piros alma csomagolt 2 kg,412.0,398.0,-3.398,0,0,412.0,398.0,-3.398
+2026-12-30,2026-12-29,29,changed,Spar,5999139401367,s-budget körte 1 kg,536.0,596.0,11.194,0,0,536.0,596.0,11.194
+2026-12-30,2026-12-29,32,changed,Lidl,lidl-0080170,Citrom 500g,1198.0,898.0,-25.042,0,1,1198.0,1198.0,0.0
+2026-12-30,2026-12-29,33,changed,Penny,penny-301,Narancs lédig kg,599.0,699.0,16.694,1,0,699.0,699.0,0.0
+2026-12-30,2026-12-29,34,changed,Spar,5999559680304,Fürtös paradicsom lédig,1199.0,1399.0,16.681,0,0,1199.0,1399.0,16.681
+2026-12-30,2026-12-29,34,changed,Auchan,5998985599686,Paradicsom 1 kg,684.0,796.0,16.374,0,0,684.0,796.0,16.374
+2026-12-30,2026-12-29,34,changed,Auchan,2182560000008,Fürtös paradicsom Ft/kg,991.0,1144.0,15.439,0,0,991.0,1144.0,15.439
+2026-12-30,2026-12-29,35,changed,Auchan,5996095000368,Étkezési fehér paprika 500 g,1172.0,1536.0,31.058,0,0,1172.0,1536.0,31.058
+2026-12-30,2026-12-29,35,changed,Auchan,5999886964221,Étkezési paprika 1 kg,1131.0,1346.0,19.01,0,0,1131.0,1346.0,19.01
+2026-12-30,2026-12-29,35,changed,Auchan,5999886010133,Étkezési paprika 5 db/csomag,101.0,107.0,5.941,0,0,101.0,107.0,5.941
+2026-12-30,2026-12-29,36,changed,Penny,penny-432,Sárgarépa lédig kg,399.0,499.0,25.063,1,0,499.0,499.0,0.0
+2026-12-30,2026-12-29,37,changed,Lidl,lidl-0082800,Petrezselyemgyökér lédig,799.0,599.0,-25.031,0,1,799.0,799.0,0.0
+2026-12-30,2026-12-29,38,changed,Penny,penny-471,Kígyóuborka db,349.0,399.0,14.327,1,0,399.0,399.0,0.0
+2026-12-30,2026-12-29,39,changed,Auchan,2182440000005,Fokhagyma lédig Ft/kg,1606.0,1299.0,-19.116,0,0,1606.0,1299.0,-19.116
+2026-12-30,2026-12-29,40,changed,Auchan,5999860959144,Vöröshagyma hálóban 2 kg,237.0,190.0,-19.831,0,0,237.0,190.0,-19.831
+2026-12-30,2026-12-29,50,changed,Tesco,8076800105032,Barilla Spaghettini szálas durum száraztészta 1000 g,1399.0,899.0,-35.74,0,1,1399.0,1399.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076800105056,Barilla Spaghetti szálas durum száraztészta 1000 g,1399.0,899.0,-35.74,0,1,1399.0,1399.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076800105735,Barilla Penne Rigate apró durum száraztészta 1 kg,1399.0,899.0,-35.74,0,1,1399.0,1399.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076800105988,Barilla Fusilli apró durum száraztészta 1 kg,1399.0,899.0,-35.74,0,1,1399.0,1399.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076809514422,BARILLA APRÓ DURUM SZ.TÉSZTA MACCHERONI 1 kg,1399.0,899.0,-35.74,0,1,1399.0,1399.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076809529419,BARILLA T.KIŐR. SPAGHETTI 500G,2998.0,2098.0,-30.02,0,1,2998.0,2998.0,0.0
+2026-12-30,2026-12-29,50,changed,Tesco,8076809529433,BARILLA T.KIŐRL. PENNETTE 500G,2998.0,2098.0,-30.02,0,1,2998.0,2998.0,0.0
+2026-12-30,2026-12-29,50,changed,Auchan,5997490111710,Dunakeszi spagetti 2 tojásos száraztészta 500 g,1258.0,1258.0,0.0,0,1,1258.0,1398.0,11.129
+2026-12-30,2026-12-29,50,changed,Auchan,5999086458179,"Auchan Kedvenc orsó száraztészta, 4 tojásos 500 g",978.0,978.0,0.0,0,1,978.0,1098.0,12.27
+2026-12-30,2026-12-29,50,gone,Aldi,aldi-321359,Makaróni 4 tojásos 500g,870.0,,,0,,870.0,,
+2026-12-30,2026-12-29,53,new,Spar,5998403162041,Hajdú búzarétesliszt BFF 55 1 kg,,230.0,,,0,,230.0,
+2026-12-30,2026-12-29,56,gone,Lidl,lidl-0002262,"Freshona Morzsolt szuperédes kukorica, (6410434)( 285g) TZ, 425ml,",1154.39,,,0,,1154.39,,
+2026-12-30,2026-12-29,57,changed,Auchan,3083680579698,Bonduelle csemegeuborka 3-6 cm 550g,3330.0,3330.0,0.0,0,1,3330.0,3530.0,6.006
+2026-12-30,2026-12-29,59,changed,Auchan,5999086462138,"Auchan Kedvenc extra zsenge zöldborsó I. osztály, gyorsfagyasztott 450 g",767.0,751.0,-2.086,0,0,767.0,751.0,-2.086
+2026-12-30,2026-12-29,60,changed,Auchan,5999863431104,"StarBRO félkész hasábburgonya elősütött, gyorsfagyasztott 1 kg",669.0,619.0,-7.474,0,0,669.0,619.0,-7.474
+2026-12-30,2026-12-29,61,changed,Auchan,5999086469106,Auchan Tipp narancslé 100% 1 l,549.0,529.0,-3.643,0,0,549.0,529.0,-3.643
+2026-12-30,2026-12-29,63,changed,Tesco,8719200255104,Rama Buttery Taste 70% zsírtartalmú margarin 250 g,1976.0,1476.0,-25.304,0,1,1976.0,1976.0,0.0
+2026-12-30,2026-12-29,63,gone,Auchan,8719200198869,Rama 70% zsírtartalmú margarin 250 g,1600.0,,,0,,1600.0,,
+2026-12-30,2026-12-29,63,new,Tesco,8719200198869,Rama 70% zsírtartalmú margarin 250 g,,1476.0,,,1,,1976.0,
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801925,MI VIDA BIO ZABITAL 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801932,MI VIDA BIO MANDULAITAL BARISTA 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801949,MI VIDA BIO RIZSITAL KÓKUSSZAL 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801956,MI VIDA BIO RIZSITAL NATURAL 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801963,MI VIDA BIO RIZSITAL MANDULÁVAL 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,68,changed,Tesco,5940540801970,MI VIDA BIO SZÓJA ITAL 1 L,849.0,729.0,-14.134,0,1,849.0,849.0,0.0
+2026-12-30,2026-12-29,69,changed,Auchan,5998200564789,"Riska UHT laktózmentes tej 2,8% 1 l",499.0,441.0,-11.623,0,0,499.0,441.0,-11.623
+2026-12-30,2026-12-29,69,changed,Tesco,5998200564789,"Riska UHT laktózmentes tej 2,8% 1 l",549.0,499.0,-9.107,0,1,549.0,549.0,0.0
+2026-12-30,2026-12-29,77,changed,Auchan,5998200474101,Mizo laktózmentes magyaros vajkrém 200 g,4895.0,4435.0,-9.397,0,0,4895.0,4435.0,-9.397
+2026-12-30,2026-12-29,80,changed,Tesco,5999568625044,It's Us Penne gluténmentes csicseriborsó száraztészta 250 g,3956.0,3556.0,-10.111,0,1,3956.0,3956.0,0.0
+2026-12-30,2026-12-29,80,changed,Tesco,5999568626263,IT'S US KIT. PR. SÁRGABO. FUSILLI TÉSZTA GM 200 g,4995.0,4495.0,-10.01,0,1,4995.0,4995.0,0.0
+2026-12-30,2026-12-29,80,changed,Tesco,5999568626270,IT'S US KITTI'S PROT. SÁRGABORSÓ PENNE GLU. 200 g,4995.0,4495.0,-10.01,0,1,4995.0,4995.0,0.0
+2026-12-30,2026-12-29,82,changed,Auchan,8585002520067,Meggle UHT habtejszín 30% 1 l,1839.0,1795.0,-2.393,0,0,1839.0,1795.0,-2.393
+2026-12-30,2026-12-29,84,changed,Lidl,lidl-5510756,"Pilos Gyümölcsjoghurt müzlivel  SK5, 215g",1930.23,1623.26,-15.903,0,0,1930.23,1623.26,-15.903
+2026-12-30,2026-12-29,84,gone,Auchan,5999568280038,"Darassa Tej Réteges Gyümölcsjoghurt Fahéjas-Almás, élőflórás, homogénezett savanyú tejkészítmény 175 g",1880.0,,,0,,1880.0,,
+2026-12-30,2026-12-29,84,gone,Auchan,5999885078196,"Pusztaszabolcsi Rétegelt gyümölcs joghurt epres 2,8% 230 g",1326.0,,,0,,1326.0,,
+2026-12-30,2026-12-29,85,changed,Lidl,lidl-6405201,"Húsfarm Sertés darálthús 20 %, 1kg",1499.0,1799.0,20.013,0,0,1499.0,1799.0,20.013
+2026-12-30,2026-12-29,85,changed,Lidl,lidl-0201483,"Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",1732.67,1466.0,-15.391,0,0,1732.67,1466.0,-15.391
+2026-12-30,2026-12-29,90,gone,Auchan,2184300000002,Babati füstölt nyers kolozsvári szalonna Ft/kg,5590.0,,,0,,5590.0,,
+2026-12-30,2026-12-29,93,changed,Tesco,5999548674888,Classic gyorsfagyasztott csendes-óceáni lazac 540 g,8701.85,6664.81,-23.409,0,1,8701.85,8701.85,0.0
+2026-12-30,2026-12-29,93,changed,Tesco,5051007101080,TESCO ALASZKAI T OKEHAL 400G,4047.5,3622.5,-10.5,0,1,4047.5,4047.5,0.0
+2026-12-30,2026-12-29,95,changed,Auchan,5999086469731,"Auchan Tipp ""B"" minőségű rizs 1 kg",409.0,399.0,-2.445,0,0,409.0,399.0,-2.445
+2026-12-30,2026-12-29,96,changed,Auchan,5997975394348,Paco Crimson lencse 500 g,370.0,370.0,0.0,0,1,370.0,738.0,99.459
+2026-12-30,2026-12-29,99,changed,Tesco,5999568626195,It's Us Éva gluténmentes önkelesztő lisztkeverék süteményekre és pékárukra 1 kg,2399.0,1799.0,-25.01,0,1,2399.0,2399.0,0.0
+2026-12-30,2026-12-29,99,changed,Tesco,5999568625969,It's us Mimen cirok lisztkeverék gluténmentes 1 kg,3299.0,2799.0,-15.156,0,1,3299.0,3299.0,0.0
+2026-12-30,2026-12-29,99,changed,Tesco,8008698004845,Schär Mix B gluténmentes kenyérliszt 1 kg,1949.0,1799.0,-7.696,0,1,1949.0,1949.0,0.0
+2026-12-30,2026-12-29,99,changed,Tesco,8008698004852,Schär Mix C gluténmentes lisztkeverék süteményekhez és kekszekhez 1 kg,1949.0,1849.0,-5.131,0,1,1949.0,1949.0,0.0
+2026-12-30,2026-12-29,100,changed,Auchan,5997347541073,"Mogyi pörkölt, sózott földimogyoró 300 g",3330.0,3330.0,0.0,0,1,3330.0,4663.0,40.03
+2026-12-30,2026-12-29,101,changed,Auchan,3596710530540,Auchan Tipp őrölt kávé 250 g,2996.0,2916.0,-2.67,0,0,2996.0,2916.0,-2.67
+2026-12-30,2026-12-29,101,changed,Spar,5999885987603,Cafe Frei meggyes csokoládétorta ízű pörkölt őrölt kávékeverék 200 g,5700.0,5745.0,0.789,0,0,5700.0,5745.0,0.789
+2026-12-30,2026-12-29,101,changed,Auchan,8711000499030,Karaván őrölt-pörkölt kávé 225 g,5996.0,5996.0,0.0,0,1,5996.0,6662.0,11.107
+2026-12-30,2026-12-29,102,changed,Spar,8720608016242,"Lipton Earl Grey ízesített fekete tea 25 teafilter 37,5 g",499.0,499.0,0.0,1,0,899.0,499.0,-44.494
+2026-12-30,2026-12-29,103,changed,Auchan,5999086465887,Auchan Tipp kakaópor zsírszegény 100 g,4550.0,4470.0,-1.758,0,0,4550.0,4470.0,-1.758
+2026-12-30,2026-12-29,104,changed,Tesco,5997176765480,Tutti eredeti holland kakaópor 100 g,8490.0,8490.0,0.0,0,1,8490.0,8990.0,5.889
+2026-12-30,2026-12-29,104,changed,Tesco,5997381357678,Dr. Oetker Holland Kakaópor sütéshez 70 g,11557.1,11557.1,0.0,0,1,11557.1,12414.3,7.417
+2026-12-30,2026-12-29,105,changed,Tesco,2839010000000,MAGYAR TRAPPISTA KORONG,3490.0,2290.0,-34.384,0,1,3490.0,3490.0,0.0
+2026-12-30,2026-12-29,105,changed,Auchan,5998201201911,Tolle Trappista felezett zsíros félkemény sajt 700 g,3096.0,3517.0,13.598,0,0,3096.0,3517.0,13.598
+2026-12-30,2026-12-29,105,changed,Auchan,5999086450593,Auchan Kedvenc felezett trappista sajt 700 g,3201.0,2910.0,-9.091,0,0,3201.0,2910.0,-9.091
+2026-12-30,2026-12-29,106,changed,Tesco,5998200481840,"MIZO TRAPPISTA SAJT FÜSTÖLT, SZEL. 100 g QQ",4980.0,4590.0,-7.831,0,1,4980.0,4980.0,0.0
+2026-12-30,2026-12-29,106,changed,Tesco,5998200481888,MIZO TRAPPISTA SAJT SZELETELT 100 g QQ,4980.0,4590.0,-7.831,0,1,4980.0,4980.0,0.0
+2026-12-30,2026-12-29,111,changed,Auchan,3596710442379,"Auchan Tipp Le Champ Joli nemespenésszel érlelt, zsíros, lágy sajt 200 g",3395.0,3295.0,-2.946,0,0,3395.0,3295.0,-2.946
+2026-12-30,2026-12-29,114,changed,Auchan,5904215132783,Auchan Tipp mozzarella sajt 100 g,2750.0,2240.0,-18.545,0,0,2750.0,2240.0,-18.545
+2026-12-30,2026-12-29,115,changed,Lidl,lidl-6413162,"Pilos tömlős sajt, sonkás , 100g",1240.0,1350.0,8.871,0,0,1240.0,1350.0,8.871
+2026-12-30,2026-12-29,115,changed,Lidl,lidl-6413163,"Pilos tömlős sajt, natúr 100g",1240.0,1350.0,8.871,0,0,1240.0,1350.0,8.871
+2026-12-30,2026-12-29,115,changed,Lidl,lidl-6413230,"Pilos tömlős sajt, paprikás,  100g",1240.0,1350.0,8.871,0,0,1240.0,1350.0,8.871
+2026-12-30,2026-12-29,116,changed,Tesco,4014500519173,ZOTT PROTEIN PUDING KAKAÓS 200 g,2645.0,1995.0,-24.575,0,1,2645.0,2645.0,0.0
+2026-12-30,2026-12-29,116,changed,Lidl,lidl-7600006,"Pilos Túródesszert málnás/pisztáciás, SK9  40g",4225.0,3725.0,-11.834,0,0,4225.0,3725.0,-11.834
+2026-12-30,2026-12-29,116,changed,Lidl,5998200486166,Mizo Túró Rudi citrom-áfonya túródesszert kakaós bevonattal 5x45 g,4440.0,4884.44,10.01,0,0,4440.0,4884.44,10.01
+2026-12-30,2026-12-29,120,changed,Tesco,5051007099684,TS EXTRA VIRGIN OLIVE OIL 750 ml,4398.67,4265.33,-3.031,0,1,4398.67,4398.67,0.0
+2026-12-30,2026-12-29,120,gone,Auchan,8041790200203,Bertolli Originale extra szűz olívaolaj 500 ml,9558.0,,,0,,9558.0,,
+2026-12-30,2026-12-29,120,gone,Lidl,80053828,Monini Classico extra szűz olívaolaj 500 ml,7998.0,,,0,,7998.0,,
+2026-12-30,2026-12-29,120,new,Auchan,8002470032378,Bertolli Originale extra szűz olívaolaj 500 ml,,9558.0,,,0,,9558.0,
+2026-12-30,2026-12-29,123,changed,Auchan,5995943103213,Kecskeméti zöldséges rizottó csirkehússal bébiétel 5 hónapos kortól 190 g,2584.0,2874.0,11.223,0,0,2584.0,2874.0,11.223
+2026-12-30,2026-12-29,123,changed,Auchan,5995943130615,Kecskeméti alma-banánpüré csirkehússal bébiétel 5 hónapos kortól 190 g,2584.0,2874.0,11.223,0,0,2584.0,2874.0,11.223
+2026-12-30,2026-12-29,123,changed,Auchan,5995943173223,Kecskeméti sütőtök almával és csirkehússal bébiétel 5 hónapos kortól 190 g,2584.0,2874.0,11.223,0,0,2584.0,2874.0,11.223
+2026-12-30,2026-12-29,123,changed,Auchan,5995943175418,Kecskeméti vadas marhahús rizzsel bébiétel 8 hónapos kortól 220 g,2368.0,2632.0,11.149,0,0,2368.0,2632.0,11.149
+2026-12-30,2026-12-29,123,changed,Auchan,5995943103411,Kecskeméti zöldséges spagetti pulykahússal bébiétel 6 hónapos kortól 190 g,2874.0,2584.0,-10.09,0,0,2874.0,2584.0,-10.09
+2026-12-30,2026-12-29,123,changed,Auchan,5995943185417,Kecskeméti őszibarack pulykahússal bébiétel 5 hónapos kortól 190 g,2874.0,2584.0,-10.09,0,0,2874.0,2584.0,-10.09
+2026-12-30,2026-12-29,123,changed,Auchan,5999086465771,Auchan Kedvenc bébiétel zöldségpüré pulykahússal 8 hónapos kortól 190 g,2626.0,2532.0,-3.58,0,0,2626.0,2532.0,-3.58
+2026-12-30,2026-12-29,123,changed,Auchan,5999086467249,Auchan Kedvenc bébiétel zöldségfőzelék csirkehússal 8 hónapos kortól 190 g,2626.0,2532.0,-3.58,0,0,2626.0,2532.0,-3.58
+2026-12-30,2026-12-29,123,gone,Spar,5997010313327,UNIVER BIO SZILVA BAN 163g8HÓ QQ,2601.23,,,0,,2601.23,,
+2026-12-30,2026-12-29,126,changed,Auchan,7322542678121,Zewa Smart Coreless toalettpapír 3 rétegű 4 tekercs,307.0,307.0,0.0,0,1,307.0,475.0,54.723
+2026-12-30,2026-12-29,126,gone,dm,8004260014960,"Big Pack toalettpapír, 32 tekercs, 3 rétegű, 32 db",91.0,,,0,,91.0,,
+2026-12-30,2026-12-29,128,changed,Spar,7322540926279,Zewa Softis Soft & Sensitive illatmentes dobozos papír zsebkendő 4 rétegű 80 db,9.11,7.74,-15.038,0,0,9.11,7.74,-15.038
+2026-12-30,2026-12-29,128,changed,Auchan,5999086462251,Auchan Kedvenc Travel Collection 4 rétegű papír zsebkendő 10 x 10 db/ csomag,6.0,6.0,0.0,0,1,6.0,7.0,16.667
+2026-12-30,2026-12-29,128,gone,Lidl,lidl-0147330,"Floralys Papír zsebkendő 3-rétegű, aloe vera, 100db",2.65,,,0,,2.65,,
+2026-12-30,2026-12-29,128,gone,Rossmann,5998648703207,Ooops! Papírzsebkendő kocka dobozos 3 rétegű - 54 db,1.83,,,0,,1.83,,
+2026-12-30,2026-12-29,131,changed,Auchan,5998147323968,"Floren XXXL Color folyékony mosószer 70 mosás 4,75 l",341.0,526.0,54.252,0,0,341.0,526.0,54.252
+2026-12-30,2026-12-29,131,changed,Spar,9000101839333,"Tomi Sensitive & Pure mosógél 50 mosás 2,25 l",1910.67,2008.44,5.117,0,0,1910.67,2008.44,5.117
+2026-12-30,2026-12-29,131,changed,Auchan,5998147323975,"Floren XXXL Floren Universal folyékony mosószer 70 mosás 4,75 l",537.0,526.0,-2.048,0,0,537.0,526.0,-2.048
+2026-12-30,2026-12-29,131,changed,Auchan,5999086450630,"Auchan Kedvenc mosógél gyapjú ruhákhoz 20 mosás 1,5 l",659.0,659.0,0.0,0,1,659.0,733.0,11.229
+2026-12-30,2026-12-29,131,changed,Auchan,5999086450654,"Auchan Kedvenc univerzális mosógél 20 mosás 1,5 l",659.0,659.0,0.0,0,1,659.0,733.0,11.229
+2026-12-30,2026-12-29,132,changed,Auchan,9000101802078,Tomi Orchidea mosókapszula 44 mosás,86.0,86.0,0.0,1,0,118.0,86.0,-27.119
+2026-12-30,2026-12-29,133,changed,Auchan,4009175941787,Frosch Baby textilöblítő 31 mosás 750 ml,1599.0,1599.0,0.0,1,0,2012.0,1599.0,-20.527
+2026-12-30,2026-12-29,133,gone,dm,5999887544538,"Eco textilöblítő, hipoallergén, púder illattal, 3 l",1200.0,,,0,,1200.0,,
+2026-12-30,2026-12-29,135,changed,Auchan,3596710507962,Auchan Tipp mosogatógép tabletta 50 db,19.0,18.0,-5.263,0,0,19.0,18.0,-5.263
+2026-12-30,2026-12-29,135,changed,Auchan,5998466119440,Fine 5in1 Mosogatógép tabletta 40 db,47.0,47.0,0.0,1,0,55.0,47.0,-14.545
+2026-12-30,2026-12-29,136,changed,Auchan,3596710532926,Auchan Tipp súrolókrém citrom 750 ml,465.0,337.0,-27.527,0,0,465.0,337.0,-27.527
+2026-12-30,2026-12-29,137,changed,Tesco,8720181531194,FLÓRASZEPT TISZT ÍTÓSZER 1L CLA,859.0,699.0,-18.626,0,1,859.0,859.0,0.0
+2026-12-30,2026-12-29,137,changed,Auchan,8000680540775,Cif Cream Univerzális zsíroldó és tisztító Spray citrom illattal 700 ml,1713.0,1713.0,0.0,1,0,2570.0,1713.0,-33.346
+2026-12-30,2026-12-29,138,changed,Spar,9001531968495,"Folyékony szappan utántöltő Sensitive, 500 ml",1998.0,1698.0,-15.015,0,0,1998.0,1698.0,-15.015
+2026-12-30,2026-12-29,138,changed,Spar,8714789991993,PALMOLIVE LHS ALM R 1L,1799.0,1540.0,-14.397,0,0,1799.0,1540.0,-14.397
+2026-12-30,2026-12-29,138,gone,Rossmann,3549620006001,Le Petit Olivier folyékony szappan levendula illattal - 300 ml,496.66,,,0,,496.66,,
+2026-12-30,2026-12-29,138,new,Spar,5999033894364,S-Budget méz & vanília illatú folyékony szappan utántöltő 750 ml,,373.33,,,0,,373.33,
+2026-12-30,2026-12-29,139,gone,Rossmann,5213002841754,Olive Spa Santorini Kaktusz masszázs szappan - 110 g,2718.18,,,0,,2718.18,,
+2026-12-30,2026-12-29,141,changed,Tesco,3838824086675,Schauma férfi sampon 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,3838824086736,Schauma Fényes haj sampon 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,3838824086750,Schauma 7 gyógynövény sampon 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,3838824138923,Schauma sampon Repair & Care 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,3838824193106,Schauma Q10 sampon 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000100860246,SCHAUMA SAMP.SPORT POWER 400ML,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101284690,Schauma Men Naturals sampon 3in1 Charcoal 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101627428,Schauma Everyday Chamomile sampon 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101653045,Schauma sampon Argán olajjal 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101656695,Schauma 2 az 1-ben sampon Rózsaolajjal 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101750058,Schauma sampon hibiszkusszal & rozmaringgal erős & hosszú hajra 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Tesco,9000101765540,Schauma sampon Frissítő Csalán 400 ml,2472.5,2247.5,-9.1,0,1,2472.5,2472.5,0.0
+2026-12-30,2026-12-29,141,changed,Auchan,5998147321605,Floren Romantic hajsampon minden hajtípusra bőrbarát pH 1 l,509.0,499.0,-1.965,0,0,509.0,499.0,-1.965
+2026-12-30,2026-12-29,143,changed,Spar,8411135007239,Lactovit Lactourea1° feszesítő tusfürdő rendkívül száraz bőrre 600 ml,1631.67,1915.0,17.364,0,0,1631.67,1915.0,17.364
+2026-12-30,2026-12-29,143,changed,Spar,8720181477577,Dove Advanced Care Nourishing Care krémtusfürdő 400 ml,5622.5,4850.0,-13.739,0,0,5622.5,4850.0,-13.739
+2026-12-30,2026-12-29,143,changed,Tesco,3838824142173,Fa krémtusfürdő Joghurt&Aloe vera 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,3838824142296,Fa tusfürdő Sport 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,4015100723823,Fa Cream & Oil Cacao krémtusfürdő kakaóvaj illattal 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000100781374,Fa Men tusfürdő Energy Boost 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000100798563,Fa Men tusfürdő Attraction Force 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000100935531,Fa tusfürdő Magic Oil Pink Jázmin 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101009576,Fa tusfürdő Coconut Milk 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101054941,Fa tusfürdő Divine Moments 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101091458,Fa tusfürdő Fiji Dream 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101641073,Fa Men tusfürdő Red Cedarwood 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101704211,Fa Men Kick Off 2 az 1-ben tusfürdő és sampon 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101704372,Fa Yoghurt Blueberry krémtusfürdő 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101704457,Fa Mystic Moments krémtusfürdő 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101709605,Fa Men Xtra Cool 2 az 1-ben tusfürdő és sampon 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101710762,Fa Men Speedster 2 az 1-ben tusfürdő és sampon 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101720679,Fa Men Spicy Bergamot tusfürdő 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Tesco,9000101726817,Fa Passionfruit tusfürdő 400 ml,2572.5,2497.5,-2.915,0,1,2572.5,2572.5,0.0
+2026-12-30,2026-12-29,143,changed,Auchan,4084500978973,"Old Spice Wolfthorn Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8001841326153,"Old Spice Deep Sea Férfi Sampon és Tusfürdő, Hosszan Tartó Frissesség, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8006530139311,"Old Spice Cold Spice Férfi 3 az 1-ben Arcmosó, Tusfürdő és Sampon 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8006540456484,"Old Spice Tiger Claw Férfi Sampon és Tusfürdő, Hosszan Tartó Frissesség, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8006540838761,"Old Spice Oasis Férfi Sampon és Tusfürdő, Hosszan Tartó Frissesség, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8700216232746,"Old Spice Rockstar Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8700216611046,"Old Spice Epic Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8700216856812,"Old Spice Whitewater Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,changed,Auchan,8700216859820,"Old Spice Captain Férfi 3 az 1-ben Sampon és Tusfürdő, 400 ml",2998.0,2998.0,0.0,1,0,4123.0,2998.0,-27.286
+2026-12-30,2026-12-29,143,gone,Auchan,3574661774169,Le Petit Marseillais tusfürdő mimóza és organikus citrom illattal - 250 ml,2400.0,,,0,,2400.0,,
+2026-12-30,2026-12-29,143,gone,Auchan,9000101704297,Fa Cream & Oil Magnolia krémtusfürdő 400 ml,1748.0,,,0,,1748.0,,
+2026-12-30,2026-12-29,143,gone,Rossmann,4260491222510,Ben&Anna tusfürdő pehely menta citrommal 2x20 g - 40 g,4975.0,,,0,,4975.0,,
+2026-12-30,2026-12-29,143,gone,Rossmann,4260491222527,Ben&Anna tusfürdő pehely gyümölcsös 2x20 g - 40 g,4975.0,,,0,,4975.0,,
+2026-12-30,2026-12-29,143,gone,Rossmann,8720181608261,Dove Advanced Care Dragon Fruit & Coconut krémtusfürdő 225 ml,6715.55,,,0,,6715.55,,
+2026-12-30,2026-12-29,143,gone,Spar,5901832062325,La rive tusfürdő frozen 2in1  250ml,2236.0,,,0,,2236.0,,
+2026-12-30,2026-12-29,143,gone,dm,8411135008229,Lactovit Lactourea tusfürdő - 1000 ml,1899.0,,,0,,1899.0,,
+2026-12-30,2026-12-29,143,new,Spar,8720181608261,Dove Advanced Care Dragon Fruit & Coconut krémtusfürdő 225 ml,,4844.44,,,0,,4844.44,
+2026-12-30,2026-12-29,144,gone,Rossmann,8720701036338,Disney Frozen tusfürdő - 300 ml,330.0,,,0,,330.0,,
+2026-12-30,2026-12-29,145,changed,Auchan,8590338905327,Rebi Dental Whitening fogkrém 100 g,1790.0,1750.0,-2.235,0,0,1790.0,1750.0,-2.235
+2026-12-30,2026-12-29,145,gone,Auchan,8718951516014,"Fogkrém caries plus complete protection, 75 ml",43453.0,,,0,,43453.0,,
+2026-12-30,2026-12-29,145,gone,dm,70942304795,"Fogkrém fogszabályzóhoz  spearmint, 75 ml",34200.0,,,0,,34200.0,,
+2026-12-30,2026-12-29,145,new,Auchan,8718951862487,elmex Caries Protection Plus Complete Care fogkrém a teljes körű védelemért 75 ml,,43453.0,,,0,,43453.0,
+2026-12-30,2026-12-29,147,gone,Lidl,8006530224307,ORAL-B DUAL CLEAN FOGKEFE MEDIUM 3 db,236.33,,,0,,236.33,,
+2026-12-30,2026-12-29,147,gone,Müller,4053776034133,SENSIDENT FOGKEFE BAMBUSZ PUHA 3DB,235.0,,,0,,235.0,,
+2026-12-30,2026-12-29,147,gone,Tesco,5054563030993,Sensodyne Expert Soft fogkefe triopack - 3 db,999.67,,,0,,999.67,,
+2026-12-30,2026-12-29,147,new,Müller,4053776092768,SENSIDENT FOGKEFE BAMBUSZ PUHA 3DB,,235.0,,,0,,235.0,
+2026-12-30,2026-12-29,149,gone,Spar,8720181015137,Baba kakaóvajas kényeztető testápoló 400 ml,1605.0,,,0,,1605.0,,
+2026-12-30,2026-12-29,150,changed,Auchan,5997250501737,Dino gyermek testápoló 300 ml,2130.0,2113.0,-0.798,0,0,2130.0,2113.0,-0.798
+2026-12-30,2026-12-29,151,changed,Tesco,9005800390161,NIVEA MEN Derma Control Sensitive golyós dezodor 50 ml,22380.0,21380.0,-4.468,0,1,22380.0,22380.0,0.0
+2026-12-30,2026-12-29,151,changed,Tesco,9005800390185,Nivea Derma Control Defend golyós dezodor 50 ml,22380.0,21380.0,-4.468,0,1,22380.0,22380.0,0.0
+2026-12-30,2026-12-29,151,changed,Tesco,9005800390239,Nivea Men Derma Control Defend golyós dezodor 50 ml,22380.0,21380.0,-4.468,0,1,22380.0,22380.0,0.0
+2026-12-30,2026-12-29,151,changed,Tesco,9005800401119,Nivea golyós dezodor Black & White Invisible Authentic 50 ml,22380.0,21380.0,-4.468,0,1,22380.0,22380.0,0.0
+2026-12-30,2026-12-29,151,changed,Tesco,9005800401157,Nivea Men golyós dezodor Black & White Invisible Epic Night 50 ml,22380.0,21380.0,-4.468,0,1,22380.0,22380.0,0.0
+2026-12-30,2026-12-29,151,gone,Rossmann,0000059085423,Rexona Invisible Fresh Flower női roll-on - 50 ml,3980.0,,,0,,3980.0,,
+2026-12-30,2026-12-29,151,gone,Rossmann,0000059095583,Rexona Maximum Protection Clean Scent golyós dezodor - 50 ml,1980.0,,,0,,1980.0,,
+2026-12-30,2026-12-29,151,gone,Rossmann,3616303442880,Adidas Active Skin&Mind Energy Kick roll-on dezodor 50 ml,1980.0,,,0,,1980.0,,
+2026-12-30,2026-12-29,152,changed,Tesco,9005800352329,Nivea Deo stift Black & White Invisible Silky Smooth 50 ml,27380.0,21380.0,-21.914,0,1,27380.0,27380.0,0.0
+2026-12-30,2026-12-29,152,gone,Spar,9005800352206,NIVEA MEN STIFT BLACK&WHITE 50ml,22800.0,,,0,,22800.0,,
+2026-12-30,2026-12-29,152,gone,Spar,9005800352244,NIVEA MEN STIFT B&W FRESH 50ml,22800.0,,,0,,22800.0,,
+2026-12-30,2026-12-29,152,gone,Spar,9005800398990,Nivea Pearl & Beauty izzadásgátló 50 ml,22800.0,,,0,,22800.0,,
+2026-12-30,2026-12-29,152,gone,Spar,9005800401126,Nivea deo stift Black & White Invisible Authentic 50 ml,26980.0,,,0,,26980.0,,
+2026-12-30,2026-12-29,152,gone,Spar,9005800401133,Nivea Men deo stift Black & White Invisible Epic Night 50 ml,26980.0,,,0,,26980.0,,
+2026-12-30,2026-12-29,152,gone,Spar,9005800401249,Nivea Black & White Invisible Clear izzadásgátló 50 ml,22800.0,,,0,,22800.0,,
+2026-12-30,2026-12-29,152,new,Tesco,9005800352206,NIVEA MEN STIFT BLACK&WHITE 50ml,,21380.0,,,1,,27580.0,
+2026-12-30,2026-12-29,152,new,Tesco,9005800352244,NIVEA MEN STIFT B&W FRESH 50ml,,21380.0,,,1,,27580.0,
+2026-12-30,2026-12-29,152,new,Tesco,9005800398990,Nivea Pearl & Beauty izzadásgátló 50 ml,,21380.0,,,1,,27380.0,
+2026-12-30,2026-12-29,152,new,Tesco,9005800401126,Nivea deo stift Black & White Invisible Authentic 50 ml,,21380.0,,,1,,27380.0,
+2026-12-30,2026-12-29,152,new,Tesco,9005800401133,Nivea Men deo stift Black & White Invisible Epic Night 50 ml,,21380.0,,,1,,27580.0,
+2026-12-30,2026-12-29,152,new,Tesco,9005800401249,Nivea Black & White Invisible Clear izzadásgátló 50 ml,,21380.0,,,1,,27380.0,
+2026-12-30,2026-12-29,153,changed,Spar,8710447249017,AXE Gold dezodor 150 ml,8266.67,9660.0,16.855,0,0,8266.67,9660.0,16.855
+2026-12-30,2026-12-29,153,changed,Spar,9005800389974,Nivea Derma Control Defend dezodor 150 ml,8993.33,7600.0,-15.493,0,0,8993.33,7600.0,-15.493
+2026-12-30,2026-12-29,155,gone,Rossmann,5060144646361,BULLDOG BOROTVAFEJ ORIGINAL 4DB ÁR,124.75,,,0,,124.75,,
+2026-12-30,2026-12-29,155,gone,Rossmann,7702018486465,Gillette Skinguard Sensitive borotvabetét - 4 db,454.75,,,0,,454.75,,
+2026-12-30,2026-12-29,156,changed,Spar,4305615620879,Isana bhab sensitiv 150ml,3326.67,2826.67,-15.03,0,0,3326.67,2826.67,-15.03
+2026-12-30,2026-12-29,156,changed,Auchan,5997001717219,Bond Sensitive borotvahab 300 ml,1250.0,1217.0,-2.64,0,0,1250.0,1217.0,-2.64
+2026-12-30,2026-12-29,157,gone,Rossmann,8006540150412,Gillette King C.Styling borotvagél - 150 ml,6660.0,,,0,,6660.0,,
+2026-12-30,2026-12-29,158,changed,Spar,8001090444875,"Always Platinum Normal Szárnyas Egészségügyi Betét, 8 db",94.88,49.88,-47.428,0,0,94.88,49.88,-47.428
+2026-12-30,2026-12-29,158,changed,Spar,8700216045346,DEL NATURELLA ULTRA TENDER PROT SUPER BETET 14DB,60.64,49.93,-17.662,0,0,60.64,49.93,-17.662
+2026-12-30,2026-12-29,161,changed,Auchan,5999862553005,"Baby Gold uniszex csecsemőpelenka méret: 3, 5-10 kg 45 db",53.0,53.0,0.0,0,1,53.0,67.0,26.415
+2026-12-30,2026-12-29,161,changed,Auchan,5999862553012,"Baby Gold uniszex csecsemőpelenka méret: 4, 9-13 kg 40 db",60.0,60.0,0.0,0,1,60.0,75.0,25.0
+2026-12-30,2026-12-29,161,changed,Auchan,5999862553029,"Baby Gold Junior uniszex csecsemőpelenka méret: 5, 12-25 kg 38 db",63.0,63.0,0.0,0,1,63.0,78.0,23.81
+2026-12-30,2026-12-29,161,new,Spar,7322541757131,"Libero Comfort pelenka, méret: 7, 16-26 kg, 38 db",,52.61,,,0,,52.61,
+2026-12-30,2026-12-29,163,changed,Auchan,5995000820091,Caola folyékony hintőpor búzavirág és körömvirág kivonattal 300 ml,5630.0,5130.0,-8.881,0,0,5630.0,5130.0,-8.881
